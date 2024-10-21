@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Projectwerk Voetbal", "Projectwerk Voetbal.csproj", "{221F266B-5B7B-40A0-B089-8DC79CE17027}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{221F266B-5B7B-40A0-B089-8DC79CE17027}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{221F266B-5B7B-40A0-B089-8DC79CE17027}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{221F266B-5B7B-40A0-B089-8DC79CE17027}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{221F266B-5B7B-40A0-B089-8DC79CE17027}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F1728FC6-1630-46FA-8BB2-DED7DD2638C9}
+	EndGlobalSection
+EndGlobal
