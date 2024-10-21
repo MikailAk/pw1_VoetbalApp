@@ -6,6 +6,7 @@
         {
             Console.WriteLine("Hello, World!");
             Console.WriteLine("shaun is een bi-");
+            Console.WriteLine("daniel is de goat");
         }
     }
 }
