@@ -1,0 +1,16 @@
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\bin\Debug\net8.0\Voetbal_DL.deps.json
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\bin\Debug\net8.0\Voetbal_DL.dll
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\bin\Debug\net8.0\Voetbal_DL.pdb
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\bin\Debug\net8.0\Voetbal_BL.dll
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\bin\Debug\net8.0\Voetbal_BL.pdb
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\obj\Debug\net8.0\Voetbal_DL.csproj.AssemblyReference.cache
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\obj\Debug\net8.0\Voetbal_DL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\obj\Debug\net8.0\Voetbal_DL.AssemblyInfoInputs.cache
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\obj\Debug\net8.0\Voetbal_DL.AssemblyInfo.cs
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\obj\Debug\net8.0\Voetbal_DL.csproj.CoreCompileInputs.cache
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\obj\Debug\net8.0\Voetbal_DL.sourcelink.json
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\obj\Debug\net8.0\Voetbal_DL.csproj.Up2Date
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\obj\Debug\net8.0\Voetbal_DL.dll
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\obj\Debug\net8.0\refint\Voetbal_DL.dll
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\obj\Debug\net8.0\Voetbal_DL.pdb
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_DL\obj\Debug\net8.0\ref\Voetbal_DL.dll

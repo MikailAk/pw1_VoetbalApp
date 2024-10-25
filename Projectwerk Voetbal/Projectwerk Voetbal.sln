@@ -3,7 +3,13 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.11.35312.102
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Projectwerk Voetbal", "Projectwerk Voetbal.csproj", "{221F266B-5B7B-40A0-B089-8DC79CE17027}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Projectwerk Voetbal", "Projectwerk Voetbal.csproj", "{221F266B-5B7B-40A0-B089-8DC79CE17027}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Voetbal_UI", "..\Voetbal_UI\Voetbal_UI.csproj", "{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Voetbal_DL", "..\Voetbal_DL\Voetbal_DL.csproj", "{628113B1-066A-4357-BD28-A4FABF8749CA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Voetbal_BL", "..\Voetbal_BL\Voetbal_BL.csproj", "{86D4A15E-CADC-4DED-B56D-3B9E09596D43}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +21,18 @@ Global
 		{221F266B-5B7B-40A0-B089-8DC79CE17027}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{221F266B-5B7B-40A0-B089-8DC79CE17027}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{221F266B-5B7B-40A0-B089-8DC79CE17027}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{628113B1-066A-4357-BD28-A4FABF8749CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{628113B1-066A-4357-BD28-A4FABF8749CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{628113B1-066A-4357-BD28-A4FABF8749CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{628113B1-066A-4357-BD28-A4FABF8749CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{86D4A15E-CADC-4DED-B56D-3B9E09596D43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86D4A15E-CADC-4DED-B56D-3B9E09596D43}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86D4A15E-CADC-4DED-B56D-3B9E09596D43}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86D4A15E-CADC-4DED-B56D-3B9E09596D43}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
