@@ -8,6 +8,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using System.Windows.Threading;
 using Voetbal_BL;
 using Voetbal_DL;
 
@@ -18,12 +19,26 @@ namespace Voetbal_UI
     /// </summary>
     public partial class MainWindow : Window
     {
+        private SpelerMapper spelerMapper = new();
         public MainWindow()
         {
             InitializeComponent();
-            SpelerMapper spelerMapper = new();
             List<Speler> spelers = spelerMapper.GetAllPlayer();
-            PlayerRow.ItemsSource = spelers;
+            PlayerList.ItemsSource = spelers;
+        }
+
+        private void AanwezigheidsRadioButtonClicked(object sender, RoutedEventArgs e)
+        {
+            if (sender is RadioButton radioButton)
+            {
+                // Haal het Speler-object op uit de DataContext van de RadioButton (dataContext is voor het object uit de datatemplate te halen)
+                if (radioButton != null && radioButton.DataContext is Speler speler)
+                {
+                    // Toon een MessageBox met de naam en status van de speler
+                    string status = radioButton.Content.ToString();
+                    MessageBox.Show($"Speler {speler.Voornaam} {speler.Achternaam} is {status.ToLower()}.");
+                }
+            }
         }
     }
 }
