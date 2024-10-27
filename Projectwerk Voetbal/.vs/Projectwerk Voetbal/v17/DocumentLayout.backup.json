@@ -1,10 +1,12 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Projectwerk Voetbal\\",
+  "WorkspaceRootPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Projectwerk Voetbal\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{221F266B-5B7B-40A0-B089-8DC79CE17027}|Projectwerk Voetbal.csproj|c:\\users\\lenne\\onedrive\\bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\projectwerk\\projectwerk voetbal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{221F266B-5B7B-40A0-B089-8DC79CE17027}|Projectwerk Voetbal.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{628113B1-066A-4357-BD28-A4FABF8749CA}|..\\Voetbal_DL\\Voetbal_DL.csproj|c:\\users\\shaun\\desktop\\programmeren\\projectwerk\\voetbal_dl\\spelermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}|..\\Voetbal_UI\\Voetbal_UI.csproj|c:\\users\\shaun\\desktop\\programmeren\\projectwerk\\voetbal_ui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,14 +21,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Projectwerk Voetbal\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Projectwerk Voetbal\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAzAAAA",
+              "Title": "SpelerMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_DL\\SpelerMapper.cs",
+              "RelativeDocumentMoniker": "..\\Voetbal_DL\\SpelerMapper.cs",
+              "ToolTip": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_DL\\SpelerMapper.cs",
+              "RelativeToolTip": "..\\Voetbal_DL\\SpelerMapper.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-10-21T11:33:06.592Z",
+              "WhenOpened": "2024-10-27T14:44:44.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_UI\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\Voetbal_UI\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_UI\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\Voetbal_UI\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-27T14:44:24.327Z",
               "EditorCaption": ""
             }
           ]

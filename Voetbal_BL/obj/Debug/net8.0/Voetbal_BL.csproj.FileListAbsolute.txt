@@ -10,3 +10,15 @@ C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal
 C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_BL\obj\Debug\net8.0\refint\Voetbal_BL.dll
 C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.pdb
 C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_BL\obj\Debug\net8.0\ref\Voetbal_BL.dll
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_BL\bin\Debug\net8.0\Voetbal_BL.deps.json
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_BL\bin\Debug\net8.0\Voetbal_BL.dll
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_BL\bin\Debug\net8.0\Voetbal_BL.pdb
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.AssemblyInfoInputs.cache
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.AssemblyInfo.cs
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.csproj.CoreCompileInputs.cache
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.sourcelink.json
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.dll
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_BL\obj\Debug\net8.0\refint\Voetbal_BL.dll
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.pdb
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_BL\obj\Debug\net8.0\ref\Voetbal_BL.dll
