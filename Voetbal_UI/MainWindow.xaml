@@ -40,18 +40,16 @@
                             <ColumnDefinition Width="150"/>
                             <ColumnDefinition Width="1*"/>
                         </Grid.ColumnDefinitions>
-
                         <TextBlock Text="{Binding}" Margin="5,10,0,0" Grid.Column="0"/>
                         <StackPanel Orientation="Vertical" Margin="10,10,0,0" Grid.Column="1" >
-                            <RadioButton Content="Aanwezig" GroupName="{Binding Id}" Margin="5" FontSize="15" Checked="AanwezigheidsRadioButtonClicked"/>
-                            <RadioButton Content="Afwezig" GroupName="{Binding Id}" Margin="5" FontSize="15" Checked="AanwezigheidsRadioButtonClicked"/>
-                            <RadioButton Content="Ongw. afwezig" GroupName="{Binding Id}" Margin="5" FontSize="15" Checked="AanwezigheidsRadioButtonClicked" />
+                            <RadioButton Content="Aanwezig" GroupName="{Binding Id}" Margin="5" FontSize="15" Checked="AanwezigheidsRadioButtonClicked" IsChecked="True"/>
+                            <RadioButton Content="Afwezig" GroupName="{Binding Id}" Margin="5" FontSize="15" Checked="AanwezigheidsRadioButtonClicked" />
                         </StackPanel>
                     </Grid>
                 </DataTemplate>
             </ListBox.ItemTemplate>
         </ListBox>
 
-        <Button Grid.Row="2" Content="Save"/>
+        <Button Grid.Row="2" Content="Save" FontSize="15" Background="LimeGreen" Foreground="White" Click="SavePlayerAanwezighedenButton"/>
     </Grid>
 </Window>

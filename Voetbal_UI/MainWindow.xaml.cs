@@ -27,7 +27,8 @@ namespace Voetbal_UI
             PlayerList.ItemsSource = spelers;
         }
 
-        private void AanwezigheidsRadioButtonClicked(object sender, RoutedEventArgs e)
+        //aanwezig komt autmatic op true dus de radio buttons die al op aanwezig stonden moeten niet geregistreerd worden
+        private void AanwezigheidsRadioButtonClicked(object sender, RoutedEventArgs e) 
         {
             if (sender is RadioButton radioButton)
             {
@@ -39,6 +40,12 @@ namespace Voetbal_UI
                     MessageBox.Show($"Speler {speler.Voornaam} {speler.Achternaam} is {status.ToLower()}.");
                 }
             }
+        }
+
+        private void SavePlayerAanwezighedenButton(object sender, RoutedEventArgs e)
+        {
+            
+            MessageBox.Show("lol");
         }
     }
 }

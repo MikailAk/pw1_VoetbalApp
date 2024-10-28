@@ -12,6 +12,8 @@ namespace Voetbal_BL
         public string Voornaam { get; set; }
         public string Achternaam { get; set; }
         public int RugNummer { get; set; }
+        public bool Aanwezig {  get; set; }
+        public bool Afwezig { get; set; }
 
         public Speler(int id, string voornaam, string achternaam, int rugNummer)
         {
@@ -19,6 +21,8 @@ namespace Voetbal_BL
             Voornaam = voornaam;
             Achternaam = achternaam;
             RugNummer = rugNummer;
+            Aanwezig = true;
+            Afwezig = false;
         }
 
         public override string? ToString()
