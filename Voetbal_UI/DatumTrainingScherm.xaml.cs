@@ -19,9 +19,25 @@ namespace Voetbal_UI
     /// </summary>
     public partial class DatumTrainingScherm : Window
     {
+        MainWindow window = new MainWindow();
         public DatumTrainingScherm()
         {
             InitializeComponent();
+        }
+        private void Calendar_SelectedDatesChanged(object sender, SelectionChangedEventArgs e) 
+            //methode om de datum door tegeven aan de window met spelers & om het te openen
+        {
+            if (sender is Calendar calender)
+            {
+                DateTime? time = calender.SelectedDate;
+                if (time != null)
+                {
+                    string formattedTime = time.Value.ToString("dd-MM-yyyy"); //formatteerd de string in dag/maand/jaar formaat
+                    window.Show();
+                    this.Close();
+                    window.OpenWindowMetDatum(formattedTime);
+                }
+            }
         }
     }
 }

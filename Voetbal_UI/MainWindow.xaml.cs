@@ -47,5 +47,10 @@ namespace Voetbal_UI
             
             MessageBox.Show("lol");
         }
+        internal void OpenWindowMetDatum(string metDatum)
+            //momenteel een methode dat de datum aangeeft van de training
+        {
+            MessageBox.Show(metDatum);
+        }
     }
 }

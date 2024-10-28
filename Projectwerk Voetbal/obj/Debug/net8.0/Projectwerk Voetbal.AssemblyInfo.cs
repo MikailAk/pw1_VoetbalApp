@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Projectwerk Voetbal")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bdedb95614decf5c8d2859216f7fa31d1faeeb0f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2e15348162ed196d8834a2bf591bafa02aa5315c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Projectwerk Voetbal")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Projectwerk Voetbal")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

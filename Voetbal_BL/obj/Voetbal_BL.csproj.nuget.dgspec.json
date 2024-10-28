@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj": {}
+    "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj": {}
   },
   "projects": {
-    "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj": {
+    "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
+        "projectUniqueName": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
         "projectName": "Voetbal_BL",
-        "projectPath": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
-        "packagesPath": "C:\\Users\\lenne\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_BL\\obj\\",
+        "projectPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
+        "packagesPath": "C:\\Users\\Shaun\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_BL\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\lenne\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Shaun\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -60,7 +60,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.202/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

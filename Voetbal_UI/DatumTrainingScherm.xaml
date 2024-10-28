@@ -6,16 +6,19 @@
         xmlns:local="clr-namespace:Voetbal_UI"
         mc:Ignorable="d"
         Title="DatumTrainingScherm" Height="700" Width="350" MinHeight="700"  MinWidth="350">
-    <Grid>
+    <Grid Background="Beige"> 
         <Grid.RowDefinitions>
             <RowDefinition Height="1*"></RowDefinition>
             <RowDefinition Height="1*"></RowDefinition>
             <RowDefinition Height="4*"></RowDefinition>
         </Grid.RowDefinitions>
-        <TextBlock Grid.Row="0" FontSize="30" Text="Gekozen Groep : U13" TextWrapping="Wrap" TextAlignment="Center" HorizontalAlignment="Stretch" VerticalAlignment="bottom"/>
-        <TextBlock Grid.Row="1" FontSize="30" Text="Selecteer Datum Van Training" TextWrapping="Wrap" TextAlignment="Center" HorizontalAlignment="Stretch" VerticalAlignment="Bottom"/>
+        <!-- TextBlocks -->
+        <TextBlock Grid.Row="0" FontSize="30" Text="U13" TextWrapping="Wrap" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="bottom"/>
+        <TextBlock Grid.Row="1" FontSize="30" Text="Selecteer" TextWrapping="Wrap" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <!-- Calender -->
         <Viewbox Grid.Row="2" VerticalAlignment="Top">
-            <Calendar VerticalAlignment="Top" Background="GreenYellow" FontWeight="DemiBold"/>
+            <!-- Moet een viewbox zijn want anders veranderd de calender niet van size & locatie -->
+            <Calendar VerticalAlignment="Top" Background="GreenYellow" FontWeight="DemiBold" SelectedDatesChanged="Calendar_SelectedDatesChanged"/>
         </Viewbox>
     </Grid>
 </Window>
