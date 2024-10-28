@@ -52,3 +52,5 @@ C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\obj\Debug\net8.0-wind
 C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI.pdb
 C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI.genruntimeconfig.cache
 C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\ref\Voetbal_UI.dll
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\DatumTrainingScherm.g.cs
+C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\DatumTrainingScherm.baml

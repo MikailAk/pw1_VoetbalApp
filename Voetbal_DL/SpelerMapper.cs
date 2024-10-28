@@ -21,7 +21,7 @@ namespace Voetbal_DL
             Speler speler6 = new(1, "Superman", "idk", 6);
             Speler speler7 = new(1, "erwin", "smith", 64);
             Speler speler8 = new(1, "Pikachu", "smith", 7);
-            Speler speler9 = new(1, "uvuvwevwevwe onyetenyevwe ugwemuhwem", "osas", 84);
+            Speler speler9 = new(1, "Lufy", "Pirate", 84);
 
             result.Add(speler1);
             result.Add(speler2);
