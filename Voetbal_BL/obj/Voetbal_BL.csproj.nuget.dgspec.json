@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj": {}
+    "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj": {
+    "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
+        "projectUniqueName": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
         "projectName": "Voetbal_BL",
-        "projectPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
-        "packagesPath": "C:\\Users\\Shaun\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_BL\\obj\\",
+        "projectPath": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
+        "packagesPath": "C:\\Users\\souli\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_BL\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Shaun\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\souli\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
