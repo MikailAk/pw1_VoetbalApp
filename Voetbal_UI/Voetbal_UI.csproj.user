@@ -7,11 +7,17 @@
     </ApplicationDefinition>
   </ItemGroup>
   <ItemGroup>
+    <Compile Update="AfwezigheidWindow.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Update="DatumTrainingScherm.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <Page Update="AfwezigheidWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
     <Page Update="DatumTrainingScherm.xaml">
       <SubType>Designer</SubType>
     </Page>

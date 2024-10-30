@@ -46,11 +46,16 @@
     ]
   },
   "packageFolders": {
+<<<<<<< HEAD
     "C:\\Users\\lenne\\.nuget\\packages\\": {}
+=======
+    "C:\\Users\\souli\\.nuget\\packages\\": {}
+>>>>>>> ebae2111701a4de8545821069d5c12f578a49558
   },
   "project": {
     "version": "1.0.0",
     "restore": {
+<<<<<<< HEAD
       "projectUniqueName": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_UI\\Voetbal_UI.csproj",
       "projectName": "Voetbal_UI",
       "projectPath": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_UI\\Voetbal_UI.csproj",
@@ -59,6 +64,16 @@
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\lenne\\AppData\\Roaming\\NuGet\\NuGet.Config",
+=======
+      "projectUniqueName": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_UI\\Voetbal_UI.csproj",
+      "projectName": "Voetbal_UI",
+      "projectPath": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_UI\\Voetbal_UI.csproj",
+      "packagesPath": "C:\\Users\\souli\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_UI\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\souli\\AppData\\Roaming\\NuGet\\NuGet.Config",
+>>>>>>> ebae2111701a4de8545821069d5c12f578a49558
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -72,11 +87,19 @@
         "net8.0-windows7.0": {
           "targetAlias": "net8.0-windows",
           "projectReferences": {
+<<<<<<< HEAD
             "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj": {
               "projectPath": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj"
             },
             "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_DL\\Voetbal_DL.csproj": {
               "projectPath": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_DL\\Voetbal_DL.csproj"
+=======
+            "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj": {
+              "projectPath": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj"
+            },
+            "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_DL\\Voetbal_DL.csproj": {
+              "projectPath": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_DL\\Voetbal_DL.csproj"
+>>>>>>> ebae2111701a4de8545821069d5c12f578a49558
             }
           }
         }
