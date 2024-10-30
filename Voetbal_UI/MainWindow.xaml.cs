@@ -27,7 +27,7 @@ namespace Voetbal_UI
             PlayerList.ItemsSource = spelers;
         }
 
-        //aanwezig komt autmatic op true dus de radio buttons die al op aanwezig stonden moeten niet geregistreerd worden
+        // aanwezig komt autmatic op true dus de radio buttons die al op aanwezig stonden moeten niet geregistreerd worden
         private void AanwezigheidsRadioButtonClicked(object sender, RoutedEventArgs e) 
         {
             if (sender is RadioButton radioButton)
