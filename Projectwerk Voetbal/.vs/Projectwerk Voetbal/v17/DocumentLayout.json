@@ -1,12 +1,162 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Projectwerk Voetbal\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Projectwerk Voetbal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}|..\\Voetbal_UI\\Voetbal_UI.csproj|c:\\users\\adaly\\desktop\\werkveld\\2nd chance\\projectwerk\\voetbal_ui\\groepenselectiescherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}|..\\Voetbal_UI\\Voetbal_UI.csproj|c:\\users\\adaly\\desktop\\werkveld\\2nd chance\\projectwerk\\voetbal_ui\\groepenselectiescherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}|..\\Voetbal_UI\\Voetbal_UI.csproj|c:\\users\\adaly\\desktop\\werkveld\\2nd chance\\projectwerk\\voetbal_ui\\homewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}|..\\Voetbal_UI\\Voetbal_UI.csproj|c:\\users\\adaly\\desktop\\werkveld\\2nd chance\\projectwerk\\voetbal_ui\\homewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}|..\\Voetbal_UI\\Voetbal_UI.csproj|c:\\users\\adaly\\desktop\\werkveld\\2nd chance\\projectwerk\\voetbal_ui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}|..\\Voetbal_UI\\Voetbal_UI.csproj|c:\\users\\adaly\\desktop\\werkveld\\2nd chance\\projectwerk\\voetbal_ui\\datumtrainingscherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}|..\\Voetbal_UI\\Voetbal_UI.csproj|c:\\users\\adaly\\desktop\\werkveld\\2nd chance\\projectwerk\\voetbal_ui\\datumtrainingscherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}|..\\Voetbal_UI\\Voetbal_UI.csproj|c:\\users\\adaly\\desktop\\werkveld\\2nd chance\\projectwerk\\voetbal_ui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}|..\\Voetbal_UI\\Voetbal_UI.csproj|c:\\users\\adaly\\desktop\\werkveld\\2nd chance\\projectwerk\\voetbal_ui\\afwezigheidwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\HomeWindow.xaml",
+              "RelativeDocumentMoniker": "..\\Voetbal_UI\\HomeWindow.xaml",
+              "ToolTip": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\HomeWindow.xaml",
+              "RelativeToolTip": "..\\Voetbal_UI\\HomeWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-01T20:11:46.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GroepenSelectieScherm.xaml",
+              "DocumentMoniker": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\GroepenSelectieScherm.xaml",
+              "RelativeDocumentMoniker": "..\\Voetbal_UI\\GroepenSelectieScherm.xaml",
+              "ToolTip": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\GroepenSelectieScherm.xaml",
+              "RelativeToolTip": "..\\Voetbal_UI\\GroepenSelectieScherm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-01T20:12:01.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GroepenSelectieScherm.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\GroepenSelectieScherm.xaml.cs",
+              "RelativeDocumentMoniker": "..\\Voetbal_UI\\GroepenSelectieScherm.xaml.cs",
+              "ToolTip": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\GroepenSelectieScherm.xaml.cs",
+              "RelativeToolTip": "..\\Voetbal_UI\\GroepenSelectieScherm.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADgvyIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-01T20:10:51.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DatumTrainingScherm.xaml",
+              "DocumentMoniker": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\DatumTrainingScherm.xaml",
+              "RelativeDocumentMoniker": "..\\Voetbal_UI\\DatumTrainingScherm.xaml",
+              "ToolTip": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\DatumTrainingScherm.xaml",
+              "RelativeToolTip": "..\\Voetbal_UI\\DatumTrainingScherm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-01T20:15:46.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\Voetbal_UI\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\Voetbal_UI\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-01T21:10:02.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\HomeWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\Voetbal_UI\\HomeWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\HomeWindow.xaml.cs",
+              "RelativeToolTip": "..\\Voetbal_UI\\HomeWindow.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwC0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-01T20:12:55.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DatumTrainingScherm.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\DatumTrainingScherm.xaml.cs",
+              "RelativeDocumentMoniker": "..\\Voetbal_UI\\DatumTrainingScherm.xaml.cs",
+              "ToolTip": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\DatumTrainingScherm.xaml.cs",
+              "RelativeToolTip": "..\\Voetbal_UI\\DatumTrainingScherm.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwCcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-01T20:12:34.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "..\\Voetbal_UI\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\MainWindow.xaml",
+              "RelativeToolTip": "..\\Voetbal_UI\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-01T20:17:24.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AfwezigheidWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\AfwezigheidWindow.xaml",
+              "RelativeDocumentMoniker": "..\\Voetbal_UI\\AfwezigheidWindow.xaml",
+              "ToolTip": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_UI\\AfwezigheidWindow.xaml",
+              "RelativeToolTip": "..\\Voetbal_UI\\AfwezigheidWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-01T20:17:20.037Z"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
