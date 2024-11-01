@@ -20,9 +20,10 @@ namespace Voetbal_UI
     public partial class DatumTrainingScherm : Window
     {
         MainWindow window = new MainWindow();
-        public DatumTrainingScherm()
+        public DatumTrainingScherm(string Groep)
         {
             InitializeComponent();
+            GroepNaam.Text = Groep;
         }
         private void Calendar_SelectedDatesChanged(object sender, SelectionChangedEventArgs e) 
             //methode om de datum door tegeven aan de window met spelers & om het te openen

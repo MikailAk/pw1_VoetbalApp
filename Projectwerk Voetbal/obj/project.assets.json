@@ -8,34 +8,19 @@
     "net8.0": []
   },
   "packageFolders": {
-<<<<<<< HEAD
-    "C:\\Users\\lenne\\.nuget\\packages\\": {}
-=======
-    "C:\\Users\\souli\\.nuget\\packages\\": {}
->>>>>>> ebae2111701a4de8545821069d5c12f578a49558
+    "C:\\Users\\Shaun\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-<<<<<<< HEAD
-      "projectUniqueName": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Projectwerk Voetbal\\Projectwerk Voetbal.csproj",
+      "projectUniqueName": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Projectwerk Voetbal\\Projectwerk Voetbal.csproj",
       "projectName": "Projectwerk Voetbal",
-      "projectPath": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Projectwerk Voetbal\\Projectwerk Voetbal.csproj",
-      "packagesPath": "C:\\Users\\lenne\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Projectwerk Voetbal\\obj\\",
+      "projectPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Projectwerk Voetbal\\Projectwerk Voetbal.csproj",
+      "packagesPath": "C:\\Users\\Shaun\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Projectwerk Voetbal\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\lenne\\AppData\\Roaming\\NuGet\\NuGet.Config",
-=======
-      "projectUniqueName": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Projectwerk Voetbal\\Projectwerk Voetbal.csproj",
-      "projectName": "Projectwerk Voetbal",
-      "projectPath": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Projectwerk Voetbal\\Projectwerk Voetbal.csproj",
-      "packagesPath": "C:\\Users\\souli\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Projectwerk Voetbal\\obj\\",
-      "projectStyle": "PackageReference",
-      "configFilePaths": [
-        "C:\\Users\\souli\\AppData\\Roaming\\NuGet\\NuGet.Config",
->>>>>>> ebae2111701a4de8545821069d5c12f578a49558
+        "C:\\Users\\Shaun\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -81,8 +66,16 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.202/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Problem reading the cache file C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Projectwerk Voetbal\\obj\\project.nuget.cache : Invalid property identifier character: <. Path 'version', line 3, position 0."
+    }
+  ]
 }

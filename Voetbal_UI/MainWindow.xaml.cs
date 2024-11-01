@@ -44,7 +44,6 @@ namespace Voetbal_UI
 
         private void SavePlayerAanwezighedenButton(object sender, RoutedEventArgs e)
         {
-            
             MessageBox.Show("lol");
         }
         internal void OpenWindowMetDatum(string metDatum)

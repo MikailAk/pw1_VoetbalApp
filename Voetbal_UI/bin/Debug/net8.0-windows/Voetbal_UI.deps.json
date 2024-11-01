@@ -17,7 +17,10 @@
       },
       "Voetbal_BL/1.0.0": {
         "runtime": {
-          "Voetbal_BL.dll": {}
+          "Voetbal_BL.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       },
       "Voetbal_DL/1.0.0": {
@@ -25,7 +28,10 @@
           "Voetbal_BL": "1.0.0"
         },
         "runtime": {
-          "Voetbal_DL.dll": {}
+          "Voetbal_DL.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       }
     }
