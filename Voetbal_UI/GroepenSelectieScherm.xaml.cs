@@ -31,9 +31,9 @@ namespace Voetbal_UI
         {
             if (sender is ListBox list && list.SelectedItem != null)
             {
-                HomeWindow homewindow = new HomeWindow(list.SelectedItem.ToString()); //Maak volgendescherm aan en stuur groep en instantie van deze window door
-                this.Close();
-                homewindow.Show();
+                DatumTrainingScherm datumTrainingScherm = new DatumTrainingScherm(list.SelectedItem.ToString()); //Maak volgendescherm aan en stuur groep door
+                this.Hide();
+                datumTrainingScherm.Show();
             }
         }
     }

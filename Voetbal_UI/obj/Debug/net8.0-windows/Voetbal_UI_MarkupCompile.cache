@@ -4,30 +4,17 @@
 winexe
 C#
 .cs
-<<<<<<< HEAD
-C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\
-=======
-C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\
->>>>>>> b02fee03d3de8078891e286f3792b9e77e0ad77f
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\
 Voetbal_UI
 none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP
-<<<<<<< HEAD
-C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_UI\App.xaml
-3983460234
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\App.xaml
+4-826438854
 
-6-1892428271
-2001867893019
-AfwezigheidWindow.xaml;DatumTrainingScherm.xaml;MainWindow.xaml;
-=======
-C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\App.xaml
-5-1982425181
-
-8778967506
-2001054647153
-AfwezigheidWindow.xaml;DatumTrainingScherm.xaml;GroepenSelectieScherm.xaml;HomeWindow.xaml;MainWindow.xaml;
->>>>>>> b02fee03d3de8078891e286f3792b9e77e0ad77f
+7-105153537
+200-1318478725
+AfwezigheidWindow.xaml;DatumTrainingScherm.xaml;GroepenSelectieScherm.xaml;MainWindow.xaml;
 
 False
 

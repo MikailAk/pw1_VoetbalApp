@@ -8,19 +8,19 @@
     "net8.0": []
   },
   "packageFolders": {
-    "C:\\Users\\lenne\\.nuget\\packages\\": {}
+    "C:\\Users\\Shaun\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
+      "projectUniqueName": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
       "projectName": "Voetbal_BL",
-      "projectPath": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
-      "packagesPath": "C:\\Users\\lenne\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_BL\\obj\\",
+      "projectPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
+      "packagesPath": "C:\\Users\\Shaun\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_BL\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\lenne\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Shaun\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -66,7 +66,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.202/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
       }
     }
   },
@@ -75,7 +75,7 @@
       "code": "Undefined",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "Problem reading the cache file C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_BL\\obj\\project.nuget.cache : Invalid property identifier character: <. Path 'version', line 3, position 0."
+      "message": "Problem reading the cache file C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_BL\\obj\\project.nuget.cache : Invalid property identifier character: <. Path 'version', line 3, position 0."
     }
   ]
 }

@@ -1,11 +1,7 @@
 {
   "format": 1,
   "restore": {
-<<<<<<< HEAD
-    "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Projectwerk Voetbal\\Projectwerk Voetbal.csproj": {}
-=======
     "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Projectwerk Voetbal\\Projectwerk Voetbal.csproj": {}
->>>>>>> b02fee03d3de8078891e286f3792b9e77e0ad77f
   },
   "projects": {
     "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Projectwerk Voetbal\\Projectwerk Voetbal.csproj": {
@@ -18,11 +14,7 @@
         "outputPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Projectwerk Voetbal\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-<<<<<<< HEAD
-          "C:\\Users\\lenne\\AppData\\Roaming\\NuGet\\NuGet.Config",
-=======
           "C:\\Users\\Shaun\\AppData\\Roaming\\NuGet\\NuGet.Config",
->>>>>>> b02fee03d3de8078891e286f3792b9e77e0ad77f
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [

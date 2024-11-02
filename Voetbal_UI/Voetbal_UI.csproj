@@ -9,21 +9,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Remove="images\CreateSpeler.jpg" />
-    <None Remove="images\Export.png" />
-    <None Remove="images\ExportFoto.png" />
-    <None Remove="images\Trainingfoto.png" />
-  </ItemGroup>
-
-  <ItemGroup>
     <ProjectReference Include="..\Voetbal_BL\Voetbal_BL.csproj" />
     <ProjectReference Include="..\Voetbal_DL\Voetbal_DL.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Resource Include="images\CreateSpeler.jpg" />
-    <Resource Include="images\ExportFoto.png" />
-    <Resource Include="images\Trainingfoto.png" />
   </ItemGroup>
 
 </Project>
