@@ -87,5 +87,47 @@ C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_UI\obj\Debug\n
 C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI.pdb
 C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI.genruntimeconfig.cache
 C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\ref\Voetbal_UI.dll
+<<<<<<< HEAD
 C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\AfwezigheidWindow.g.cs
 C:\Users\lenne\OneDrive\Bureaublad\vakken_sem_3\projectwerk1\projectwerk_voetbal\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\AfwezigheidWindow.baml
+=======
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\AfwezigheidWindow.g.cs
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\AfwezigheidWindow.baml
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\GroepenSelectieScherm.g.cs
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\GroepenSelectieScherm.baml
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\bin\Debug\net8.0-windows\Voetbal_UI.exe
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\bin\Debug\net8.0-windows\Voetbal_UI.deps.json
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\bin\Debug\net8.0-windows\Voetbal_UI.runtimeconfig.json
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\bin\Debug\net8.0-windows\Voetbal_UI.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\bin\Debug\net8.0-windows\Voetbal_UI.pdb
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\bin\Debug\net8.0-windows\Voetbal_BL.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\bin\Debug\net8.0-windows\Voetbal_DL.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\bin\Debug\net8.0-windows\Voetbal_BL.pdb
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\bin\Debug\net8.0-windows\Voetbal_DL.pdb
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI.csproj.AssemblyReference.cache
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\AfwezigheidWindow.g.cs
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\DatumTrainingScherm.g.cs
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\GroepenSelectieScherm.g.cs
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\HomeWindow.g.cs
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI_MarkupCompile.cache
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI_MarkupCompile.lref
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\AfwezigheidWindow.baml
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\DatumTrainingScherm.baml
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\GroepenSelectieScherm.baml
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\HomeWindow.baml
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI.g.resources
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI.AssemblyInfoInputs.cache
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI.AssemblyInfo.cs
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI.csproj.CoreCompileInputs.cache
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI.sourcelink.json
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI.csproj.Up2Date
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\refint\Voetbal_UI.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI.pdb
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Voetbal_UI.genruntimeconfig.cache
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\ref\Voetbal_UI.dll
+>>>>>>> b02fee03d3de8078891e286f3792b9e77e0ad77f

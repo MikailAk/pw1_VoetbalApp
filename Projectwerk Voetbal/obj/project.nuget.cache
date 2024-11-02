@@ -1,15 +1,25 @@
 {
   "version": 2,
+<<<<<<< HEAD
   "dgSpecHash": "AjKDsKmhy7Q66ykaVDHPJcUz8MpwIt4OsssN27khERUQdPp6JhSSsbn3ZjzHWzYpMPK9EgrxQ5FxorhXTRBX9g==",
   "success": true,
   "projectFilePath": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Projectwerk Voetbal\\Projectwerk Voetbal.csproj",
+=======
+  "dgSpecHash": "0T8h12YoGVw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Projectwerk Voetbal\\Projectwerk Voetbal.csproj",
+>>>>>>> b02fee03d3de8078891e286f3792b9e77e0ad77f
   "expectedPackageFiles": [],
   "logs": [
     {
       "code": "Undefined",
       "level": "Warning",
       "warningLevel": 1,
+<<<<<<< HEAD
       "message": "Problem reading the cache file C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Projectwerk Voetbal\\obj\\project.nuget.cache : Invalid property identifier character: <. Path 'version', line 3, position 0."
+=======
+      "message": "Problem reading the cache file C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Projectwerk Voetbal\\obj\\project.nuget.cache : Invalid property identifier character: <. Path 'version', line 3, position 0."
+>>>>>>> b02fee03d3de8078891e286f3792b9e77e0ad77f
     }
   ]
 }

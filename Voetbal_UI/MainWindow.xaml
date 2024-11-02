@@ -13,7 +13,7 @@
             <RowDefinition Height="5*"/>
         </Grid.RowDefinitions>
 
-        <!--  NavigatieBar -->
+        <!--  NavigatieBarr  -->
         <Grid Grid.Row="0">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="25*"/>
@@ -22,7 +22,7 @@
                 <ColumnDefinition Width="25*"/>
             </Grid.ColumnDefinitions>
 
-            <Button Content="Home" Background="LimeGreen" Grid.Column="0" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17"/>
+            <Button Content="Home" Background="LimeGreen" Grid.Column="0" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="Button_Click"/>
             <Button Content="Overzicht" Background="LimeGreen" Grid.Column="1" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17"/>
             <Button Content="Spelers" Background="LimeGreen" Grid.Column="2" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17"/>
             <Button Content="Export" Background="LimeGreen" Grid.Column="3" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17"/>

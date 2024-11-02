@@ -20,11 +20,14 @@ namespace Voetbal_UI
     public partial class MainWindow : Window
     {
         private SpelerMapper spelerMapper = new();
-        public MainWindow()
+       
+        string groepNaam = ""; //Voor als je terug wilt gaan naar de homewindow, gaat het de groepnaam terug nodig hebben.
+        public MainWindow(string groep)
         {
             InitializeComponent();
             List<Speler> spelers = spelerMapper.GetAllPlayer();
             PlayerList.ItemsSource = spelers;
+            groepNaam = groep; // Zie commentaar op lijn 24
         }
 
         // aanwezig komt autmatic op true dus de radio buttons die al op aanwezig stonden moeten niet geregistreerd worden
@@ -44,13 +47,24 @@ namespace Voetbal_UI
 
         private void SavePlayerAanwezighedenButton(object sender, RoutedEventArgs e)
         {
-            
             MessageBox.Show("lol");
         }
         internal void OpenWindowMetDatum(string metDatum)
             //momenteel een methode dat de datum aangeeft van de training
         {
             MessageBox.Show(metDatum);
+        }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            
+                if (sender is Button button )
+                {
+                HomeWindow homewindow = new HomeWindow(groepNaam);
+                homewindow.Show();
+                this.Close();
+                }
+            
         }
     }
 }
