@@ -1,14 +1,15 @@
 {
   "version": 2,
-<<<<<<< HEAD
   "dgSpecHash": "sGVfC8y6bEDPiRP8a+qIiwOzp0wVZ15XhWJqCLfbTusw0sGPicp/CKE52sXsPrsx+LjZrObUoqRjCIZzi8Y44A==",
   "success": true,
   "projectFilePath": "C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_UI\\Voetbal_UI.csproj",
-=======
-  "dgSpecHash": "UfPRyT3yTLE=",
-  "success": true,
-  "projectFilePath": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_UI\\Voetbal_UI.csproj",
->>>>>>> ebae2111701a4de8545821069d5c12f578a49558
   "expectedPackageFiles": [],
-  "logs": []
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Problem reading the cache file C:\\Users\\lenne\\OneDrive\\Bureaublad\\vakken_sem_3\\projectwerk1\\projectwerk_voetbal\\Projectwerk\\Voetbal_UI\\obj\\project.nuget.cache : Invalid property identifier character: <. Path 'version', line 3, position 0."
+    }
+  ]
 }
