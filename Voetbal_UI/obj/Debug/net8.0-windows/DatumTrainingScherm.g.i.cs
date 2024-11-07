@@ -53,7 +53,7 @@ namespace Voetbal_UI {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Voetbal_UI;component/datumtrainingscherm.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Voetbal_UI;V1.0.0.0;component/datumtrainingscherm.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\DatumTrainingScherm.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);
