@@ -17,7 +17,7 @@ namespace Voetbal_UI
     /// <summary>
     /// Interaction logic for MainWindow.xaml
     /// </summary>
-    public partial class MainWindow : Window
+    public partial class MainWindow : Window //testtt
     {
         private SpelerMapper spelerMapper = new();
         public MainWindow()
@@ -27,7 +27,7 @@ namespace Voetbal_UI
             PlayerList.ItemsSource = spelers;
         }
 
-        //aanwezig komt autmatic op true dus de radio buttons die al op aanwezig stonden moeten niet geregistreerd worden
+        // aanwezig komt autmatic op true dus de radio buttons die al op aanwezig stonden moeten niet geregistreerd worden
         private void AanwezigheidsRadioButtonClicked(object sender, RoutedEventArgs e) 
         {
             if (sender is RadioButton radioButton)
@@ -44,7 +44,6 @@ namespace Voetbal_UI
 
         private void SavePlayerAanwezighedenButton(object sender, RoutedEventArgs e)
         {
-            
             MessageBox.Show("lol");
         }
         internal void OpenWindowMetDatum(string metDatum)
