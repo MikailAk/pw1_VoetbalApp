@@ -61,7 +61,7 @@ namespace Voetbal_UI {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Voetbal_UI;component/groepenselectiescherm.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Voetbal_UI;V1.0.0.0;component/groepenselectiescherm.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\GroepenSelectieScherm.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

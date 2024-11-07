@@ -17,7 +17,7 @@ namespace Voetbal_UI
     /// <summary>
     /// Interaction logic for MainWindow.xaml
     /// </summary>
-    public partial class MainWindow : Window //test
+    public partial class MainWindow : Window //testtt
     {
         private SpelerMapper spelerMapper = new();
         public MainWindow()
