@@ -20,6 +20,7 @@ namespace Voetbal_UI
     public partial class MainWindow : Window //testtt
     {
         private SpelerMapper spelerMapper = new();
+        private AfwezigheidWindow _afwezigheidWindow;
         public MainWindow()
         {
             InitializeComponent();
@@ -37,7 +38,20 @@ namespace Voetbal_UI
                 {
                     // Toon een MessageBox met de naam en status van de speler
                     string status = radioButton.Content.ToString();
-                    MessageBox.Show($"Speler {speler.Voornaam} {speler.Achternaam} is {status.ToLower()}.");
+                    _afwezigheidWindow = new AfwezigheidWindow();
+                    _afwezigheidWindow.SelectedPlayerText.Text = speler.ToString();
+
+                    this.Hide();
+                    bool? result = _afwezigheidWindow.ShowDialog();
+
+                    if (result == true)
+                    {
+                        MessageBox.Show("goed zo meid");
+                    } else
+                    {
+                        this.Show();
+                    }
+
                 }
             }
         }
