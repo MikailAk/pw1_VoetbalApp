@@ -1,12 +1,35 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Projectwerk Voetbal\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Projectwerk Voetbal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B072C52B-68D7-4040-9BC7-1BD514D7C6AD}|..\\Voetbal_UI\\Voetbal_UI.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_ui\\groepenselectiescherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GroepenSelectieScherm.xaml",
+              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_UI\\GroepenSelectieScherm.xaml",
+              "RelativeDocumentMoniker": "..\\Voetbal_UI\\GroepenSelectieScherm.xaml",
+              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_UI\\GroepenSelectieScherm.xaml",
+              "RelativeToolTip": "..\\Voetbal_UI\\GroepenSelectieScherm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-03T02:26:47.8Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

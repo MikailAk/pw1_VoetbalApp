@@ -34,3 +34,15 @@ C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_BL\obj\Debug\n
 C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_BL\obj\Debug\net8.0\refint\Voetbal_BL.dll
 C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.pdb
 C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_BL\obj\Debug\net8.0\ref\Voetbal_BL.dll
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_BL\bin\Debug\net8.0\Voetbal_BL.deps.json
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_BL\bin\Debug\net8.0\Voetbal_BL.dll
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_BL\bin\Debug\net8.0\Voetbal_BL.pdb
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.GeneratedMSBuildEditorConfig.editorconfig
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.AssemblyInfoInputs.cache
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.AssemblyInfo.cs
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.csproj.CoreCompileInputs.cache
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.sourcelink.json
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.dll
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_BL\obj\Debug\net8.0\refint\Voetbal_BL.dll
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_BL\obj\Debug\net8.0\Voetbal_BL.pdb
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_BL\obj\Debug\net8.0\ref\Voetbal_BL.dll

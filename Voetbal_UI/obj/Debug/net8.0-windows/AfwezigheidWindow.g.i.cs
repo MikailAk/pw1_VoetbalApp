@@ -61,7 +61,7 @@ namespace Voetbal_UI {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Voetbal_UI;V1.0.0.0;component/afwezigheidwindow.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Voetbal_UI;component/afwezigheidwindow.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\AfwezigheidWindow.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);
