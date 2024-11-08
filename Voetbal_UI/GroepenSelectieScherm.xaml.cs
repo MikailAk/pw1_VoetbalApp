@@ -21,6 +21,7 @@ namespace Voetbal_UI
     public partial class GroepenSelectieScherm : Window
     {
         GroepMapper _mapper = new GroepMapper();
+        public static string _currentgroep;
         public GroepenSelectieScherm()
         {
             InitializeComponent();
@@ -31,7 +32,8 @@ namespace Voetbal_UI
         {
             if (sender is ListBox list && list.SelectedItem != null)
             {
-                HomeWindow homewindow = new HomeWindow(list.SelectedItem.ToString(), this); //Maak volgendescherm aan en stuur groep door
+                _currentgroep = list.SelectedItem.ToString();
+                HomeWindow homewindow = new HomeWindow(); //Maak volgendescherm aan en stuur groep door
                 this.Hide();
                 homewindow.Show();
             }

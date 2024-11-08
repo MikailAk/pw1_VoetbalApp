@@ -9,8 +9,26 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Images\AddPlayerImage.png" />
+    <None Remove="Images\ExcelImage.png" />
+    <None Remove="Images\TrainingImage.png" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\Voetbal_BL\Voetbal_BL.csproj" />
     <ProjectReference Include="..\Voetbal_DL\Voetbal_DL.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\AddPlayerImage.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\ExcelImage.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\TrainingImage.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
   </ItemGroup>
 
 </Project>

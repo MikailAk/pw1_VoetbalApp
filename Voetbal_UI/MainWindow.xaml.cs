@@ -64,6 +64,18 @@ namespace Voetbal_UI
             //momenteel een methode dat de datum aangeeft van de training
         {
             MessageBox.Show(metDatum);
+
+        }
+
+        private void HomeButtonClicked(object sender, RoutedEventArgs e)
+            //go back to home window
+        {
+            if (sender is Button button)
+            {
+                HomeWindow homeWindow = new HomeWindow();
+                this.Close();
+                homeWindow.Show();
+            }
         }
     }
 }

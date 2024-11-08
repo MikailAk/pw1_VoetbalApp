@@ -19,21 +19,26 @@ namespace Voetbal_UI
     /// </summary>
     public partial class HomeWindow : Window
     {
-        private GroepenSelectieScherm _groepenwindow;
-        public HomeWindow(string groep, GroepenSelectieScherm groepenscherm)
+        private GroepenSelectieScherm _groepenwindow = new();
+        private DatumTrainingScherm _datumWindow = new();
+        public HomeWindow()
         {
             InitializeComponent();
-            groeplabel.Content = groep;
-            _groepenwindow = groepenscherm;
+            groeplabel.Content = GroepenSelectieScherm._currentgroep;
         }
+        //public HomeWindow(string groep, GroepenSelectieScherm groepenscherm)
+        //{
+        //    InitializeComponent();
+        //    groeplabel.Content = groep;
+        //    _groepenwindow = groepenscherm;
+        //} Wordt momenteel nooit gebruikt
 
         private void TrainingButton_Click(object sender, RoutedEventArgs e)
         {
             if (sender is Button button && groeplabel.Content != null)
             {
-                DatumTrainingScherm datumwindow = new DatumTrainingScherm(groeplabel.Content.ToString());
                 this.Close();
-                datumwindow.Show();
+                _datumWindow.Show();
             }
         }
 
