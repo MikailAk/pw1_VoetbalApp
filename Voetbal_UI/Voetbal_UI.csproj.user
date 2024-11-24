@@ -7,33 +7,45 @@
     </ApplicationDefinition>
   </ItemGroup>
   <ItemGroup>
-    <Compile Update="AfwezigheidWindow.xaml.cs">
+    <Compile Update="Windows\AfwezigheidWindow.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
-    <Compile Update="DatumTrainingScherm.xaml.cs">
+    <Compile Update="Windows\DatumTrainingScherm.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
-    <Compile Update="GroepenSelectieScherm.xaml.cs">
+    <Compile Update="Windows\GroepenSelectieScherm.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
-    <Compile Update="HomeWindow.xaml.cs">
+    <Compile Update="Windows\HomeWindow.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Windows\OverzichtSpelersWindow.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Windows\OverzichtWindow.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
   </ItemGroup>
   <ItemGroup>
-    <Page Update="AfwezigheidWindow.xaml">
+    <Page Update="Windows\AfwezigheidWindow.xaml">
       <SubType>Designer</SubType>
     </Page>
-    <Page Update="DatumTrainingScherm.xaml">
+    <Page Update="Windows\DatumTrainingScherm.xaml">
       <SubType>Designer</SubType>
     </Page>
-    <Page Update="GroepenSelectieScherm.xaml">
+    <Page Update="Windows\GroepenSelectieScherm.xaml">
       <SubType>Designer</SubType>
     </Page>
-    <Page Update="HomeWindow.xaml">
+    <Page Update="Windows\HomeWindow.xaml">
       <SubType>Designer</SubType>
     </Page>
-    <Page Update="MainWindow.xaml">
+    <Page Update="Windows\MainWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Windows\OverzichtSpelersWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Windows\OverzichtWindow.xaml">
       <SubType>Designer</SubType>
     </Page>
   </ItemGroup>

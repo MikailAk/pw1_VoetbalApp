@@ -23,6 +23,8 @@ namespace Voetbal_DL
             Speler speler8 = new(8, "Pikachu", "smith", 7);
             Speler speler9 = new(9, "Lufy", "Pirate", 84);
 
+            speler8.isAanwezig = false;
+
             result.Add(speler1);
             result.Add(speler2);
             result.Add(speler3);
