@@ -23,8 +23,9 @@ namespace Voetbal_UI
             }
             else //open dit scherm indier er minder dan 1 groep is
             {
-                DatumTrainingScherm datumTrainingScherm = new DatumTrainingScherm(groepen[0].GroepNaam);
-                datumTrainingScherm.Show();
+                HomeWindow homewindow = new HomeWindow();
+                homewindow.Show();
+                GroepenSelectieScherm._currentgroep = groepen[0].GroepNaam;
             }
         }
     }

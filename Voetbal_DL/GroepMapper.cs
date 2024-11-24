@@ -23,7 +23,7 @@ namespace Voetbal_DL
                 new Speler(3, "Who", "Cares", 23),
                 new Speler(7, "Nobody", "Asked", 28),
                 new Speler(15, "No", "Clue", 31)
-];
+            ];
 
             List<Groep> groepen = [
                 new Groep("U18", groep1),
