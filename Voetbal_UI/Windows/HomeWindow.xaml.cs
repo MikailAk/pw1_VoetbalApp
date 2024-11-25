@@ -21,8 +21,9 @@ namespace Voetbal_UI
     public partial class HomeWindow : Window
     {
         private GroepenSelectieScherm _groepenwindow = new();
-        private DatumTrainingScherm _datumWindow = new();
+        private DatumTrainingScherm _datumWindow;
         private OverzichtWindow _overzichtwinow;
+        private SpelerAanmakenWindow _aanmaakSpeler;
         public HomeWindow()
         {
             InitializeComponent();
@@ -34,16 +35,13 @@ namespace Voetbal_UI
         //    groeplabel.Content = groep;
         //    _groepenwindow = groepenscherm;
         //} Wordt momenteel nooit gebruikt
-
-        private void TrainingButton_Click(object sender, RoutedEventArgs e)
+        private void OverzichtClick(object sender, RoutedEventArgs e)
         {
-            if (sender is Button button && groeplabel.Content != null)
-            {
-                this.Close();
-                _datumWindow.Show();
-            }
-        }
+            _overzichtwinow = new OverzichtWindow();
 
+            _overzichtwinow.Show();
+            this.Close();
+        }
         private void GaTerugKnop_Click(object sender, RoutedEventArgs e)
         {
             if (sender is Button button)
@@ -52,13 +50,24 @@ namespace Voetbal_UI
                 this.Close();
             }
         }
-
-        private void OverzichtClick(object sender, RoutedEventArgs e)
+        private void TrainingButton_Click(object sender, RoutedEventArgs e)
         {
-            _overzichtwinow = new OverzichtWindow();
-
-            _overzichtwinow.Show();
-            this.Close();
+            if (sender is Button button && groeplabel.Content != null)
+            {
+                _datumWindow = new DatumTrainingScherm();
+                this.Close();
+                _datumWindow.Show();
+            }
+        }
+        private void CreateSpelerWindowOpenen(object sender, RoutedEventArgs e)
+        {
+            if (sender is Button button && groeplabel.Content != null)
+            {
+                _aanmaakSpeler = new SpelerAanmakenWindow();
+                this.Hide();
+                _aanmaakSpeler.ShowDialog();
+                this.Show();
+            }
         }
     }
 }

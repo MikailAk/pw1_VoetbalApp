@@ -10,6 +10,7 @@ namespace Voetbal_DL
 {
     public class SpelerMapper
     {
+        public Speler NieuweSpeler {  get; set; }
         public List<Speler> GetAllPlayer()
         {
             List<Speler> result = new List<Speler>();
@@ -34,6 +35,12 @@ namespace Voetbal_DL
             result.Add(speler7);
             result.Add(speler8);
             result.Add(speler9);
+
+            if (NieuweSpeler != null)
+            {
+                result.Add(NieuweSpeler);
+            }
+
             return result;
         }
     }

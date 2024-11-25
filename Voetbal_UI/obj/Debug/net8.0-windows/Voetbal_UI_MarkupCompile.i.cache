@@ -4,17 +4,17 @@
 winexe
 C#
 .cs
-C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\
 Voetbal_UI
 none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP
-C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_UI\App.xaml
-71596657762
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\App.xaml
+8-183788401
 
-12-1849178955
-200900811721
-Windows\AfwezigheidWindow.xaml;Windows\DatumTrainingScherm.xaml;Windows\GroepenSelectieScherm.xaml;Windows\HomeWindow.xaml;Windows\MainWindow.xaml;Windows\OverzichtSpelersWindow.xaml;Windows\OverzichtWindow.xaml;
+1355209787
+200420561112
+Windows\AfwezigheidWindow.xaml;Windows\DatumTrainingScherm.xaml;Windows\GroepenSelectieScherm.xaml;Windows\HomeWindow.xaml;Windows\MainWindow.xaml;Windows\OverzichtSpelersWindow.xaml;Windows\OverzichtWindow.xaml;Windows\SpelerAanmakenWindow.xaml;
 
-True
+False
 

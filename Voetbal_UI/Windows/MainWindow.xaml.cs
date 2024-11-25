@@ -55,7 +55,6 @@ namespace Voetbal_UI
                 }
             }
         }
-
         private void SavePlayerAanwezighedenButton(object sender, RoutedEventArgs e)
         {
             MessageBox.Show("lol");
@@ -66,7 +65,6 @@ namespace Voetbal_UI
             MessageBox.Show(metDatum);
 
         }
-
         private void HomeButtonClicked(object sender, RoutedEventArgs e)
             //go back to home window
         {

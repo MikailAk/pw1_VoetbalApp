@@ -26,5 +26,16 @@ namespace Voetbal_UI.Windows
 
             SpelerDataGrid.ItemsSource = spelers;
         }
+
+        private void GoToHomeWindow(object sender, RoutedEventArgs e)
+        //go back to home window
+        {
+            if (sender is Button button)
+            {
+                HomeWindow homeWindow = new HomeWindow();
+                this.Close();
+                homeWindow.Show();
+            }
+        }
     }
 }

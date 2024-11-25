@@ -29,9 +29,6 @@ namespace Voetbal_UI.Windows
             List<Training> trainingList = _trainingMapper.GetAllTraining();
             TrainingDataGrid.ItemsSource = trainingList;    
         }
-
-      
-
         private void DoubleClickedTraining(object sender, MouseButtonEventArgs e)
         {
             if (sender is DataGrid dataGrid)
@@ -42,6 +39,16 @@ namespace Voetbal_UI.Windows
                     _overzichtSpelersWindow.Show();
                     this.Close();
                 }
+            }
+        }
+        private void GoToHomeWindow(object sender, RoutedEventArgs e)
+        //go back to home window
+        {
+            if (sender is Button button)
+            {
+                HomeWindow homeWindow = new HomeWindow();
+                this.Close();
+                homeWindow.Show();
             }
         }
     }
