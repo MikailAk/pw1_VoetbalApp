@@ -28,6 +28,9 @@
     <Compile Update="Windows\OverzichtWindow.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Update="Windows\SpelerWindow.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
     <Page Update="Windows\SpelerAanmakenWindow.xaml">
@@ -52,6 +55,9 @@
       <SubType>Designer</SubType>
     </Page>
     <Page Update="Windows\OverzichtWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Windows\SpelerWindow.xaml">
       <SubType>Designer</SubType>
     </Page>
   </ItemGroup>

@@ -24,6 +24,7 @@ namespace Voetbal_UI
         private DatumTrainingScherm _datumWindow;
         private OverzichtWindow _overzichtwinow;
         private SpelerAanmakenWindow _aanmaakSpeler;
+        private SpelerWindow _spelerWindow;
         public HomeWindow()
         {
             InitializeComponent();
@@ -42,6 +43,13 @@ namespace Voetbal_UI
             _overzichtwinow.Show();
             this.Close();
         }
+        public void SpelerClick(object sender, RoutedEventArgs e)
+        {
+            _spelerWindow = new SpelerWindow();
+            _spelerWindow.Show();
+            this.Close();
+        }
+
         private void GaTerugKnop_Click(object sender, RoutedEventArgs e)
         {
             if (sender is Button button)

@@ -138,3 +138,7 @@ C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\obj\Debug\net8.0-wind
 C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Windows\OverzichtWindow.baml
 C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Windows\SpelerAanmakenWindow.g.cs
 C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Windows\SpelerAanmakenWindow.baml
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Windows\SpelerAanmakenWindow.g.cs
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Windows\SpelerAanmakenWindow.baml
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Windows\SpelerWindow.g.cs
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_UI\obj\Debug\net8.0-windows\Windows\SpelerWindow.baml

@@ -35,7 +35,7 @@ namespace Voetbal_UI
             if (!string.IsNullOrWhiteSpace(ingegevenVoornaam) && int.TryParse(IngegevenRugnummer.Text, out ingegevenRugnummer))
             {
                 Speler nieuweSpeler = new Speler(-1, ingegevenVoornaam, ingegevenAchternaam, ingegevenRugnummer);
-                _spelerMapper.NieuweSpeler = nieuweSpeler;
+                _spelerMapper.AddNewPlayer(nieuweSpeler);
                 MessageBox.Show("Speler was aangemaakt", "Success", MessageBoxButton.OK, MessageBoxImage.Information);
                 this.Close();
             }
