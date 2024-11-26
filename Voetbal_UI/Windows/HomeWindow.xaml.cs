@@ -21,10 +21,7 @@ namespace Voetbal_UI
     public partial class HomeWindow : Window
     {
         private GroepenSelectieScherm _groepenwindow = new();
-        private DatumTrainingScherm _datumWindow;
-        private OverzichtWindow _overzichtwinow;
         private SpelerAanmakenWindow _aanmaakSpeler;
-        private SpelerWindow _spelerWindow;
         public HomeWindow()
         {
             InitializeComponent();
@@ -38,34 +35,19 @@ namespace Voetbal_UI
         //} Wordt momenteel nooit gebruikt
         private void OverzichtClick(object sender, RoutedEventArgs e)
         {
-            _overzichtwinow = new OverzichtWindow();
-
-            _overzichtwinow.Show();
-            this.Close();
+            WindowManager.GoToOverzicht(this);
         }
-        public void SpelerClick(object sender, RoutedEventArgs e)
+        public void GoToSpelerWindow(object sender, RoutedEventArgs e)
         {
-            _spelerWindow = new SpelerWindow();
-            _spelerWindow.Show();
-            this.Close();
+            WindowManager.GoToSpelerWindow(this);
         }
-
         private void GaTerugKnop_Click(object sender, RoutedEventArgs e)
         {
-            if (sender is Button button)
-            {
-                _groepenwindow.Show();
-                this.Close();
-            }
+            WindowManager.GoToGroepenSelectieScherm(this);
         }
         private void TrainingButton_Click(object sender, RoutedEventArgs e)
         {
-            if (sender is Button button && groeplabel.Content != null)
-            {
-                _datumWindow = new DatumTrainingScherm();
-                this.Close();
-                _datumWindow.Show();
-            }
+            WindowManager.GoToDatumTrainingScherm(this);
         }
         private void CreateSpelerWindowOpenen(object sender, RoutedEventArgs e)
         {

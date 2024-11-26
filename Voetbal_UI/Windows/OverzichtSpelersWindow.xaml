@@ -23,17 +23,12 @@
 
             <Button Content="Home" Background="LimeGreen" Grid.Column="0" FontFamily="Verdana" BorderThickness="0" Foreground="White"  FontSize="17" Click="GoToHomeWindow"/>
             <Button Content="Overzicht" Background="LimeGreen" Grid.Column="1" FontFamily="Verdana" BorderThickness="0" Foreground="Black" FontSize="17"/>
-            <Button Content="Spelers" Background="LimeGreen" Grid.Column="2" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17"/>
+            <Button Content="Spelers" Background="LimeGreen" Grid.Column="2" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="GotToSpelerWindow"/>
             <Button Content="Export" Background="LimeGreen" Grid.Column="3" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17"/>
         </Grid>
 
-        <DataGrid x:Name="SpelerDataGrid" AutoGenerateColumns="False" Grid.Row="1">
-            <DataGrid.Columns>
-                <DataGridTextColumn Header="Voornaam" Binding="{Binding Voornaam}"  Width="*"/>
-                <DataGridTextColumn Header="Achternaam" Binding="{Binding Achternaam}"  Width="*"/>
-                <DataGridTextColumn Header="RugNummer" Binding="{Binding RugNummer}"  Width="*"/>
-                <DataGridTextColumn Header="Aanwezigheid" Binding="{Binding isAanwezig}"  Width="*"/>
-            </DataGrid.Columns>
-        </DataGrid>
+        <ListBox Grid.Row="1" Name="spelerlist">
+           
+        </ListBox>
     </Grid>
 </Window>

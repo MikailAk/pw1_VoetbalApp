@@ -35,7 +35,7 @@ namespace Voetbal_UI.Windows
             {
                 if (dataGrid.SelectedItem is Training training)
                 {
-                    _overzichtSpelersWindow = new(training.Spelers);
+                    _overzichtSpelersWindow = new(training.AanwezigHeden);
                     _overzichtSpelersWindow.Show();
                     this.Close();
                 }
@@ -44,12 +44,12 @@ namespace Voetbal_UI.Windows
         private void GoToHomeWindow(object sender, RoutedEventArgs e)
         //go back to home window
         {
-            if (sender is Button button)
-            {
-                HomeWindow homeWindow = new HomeWindow();
-                this.Close();
-                homeWindow.Show();
-            }
+            WindowManager.GoToHomeWindow(this);
+        }
+
+        private void GotToSpelerWindow(object sender, RoutedEventArgs e)
+        {
+            WindowManager.GoToSpelerWindow(this);
         }
     }
 }

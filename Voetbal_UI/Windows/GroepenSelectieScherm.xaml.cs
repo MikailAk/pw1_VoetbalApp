@@ -33,9 +33,7 @@ namespace Voetbal_UI
             if (sender is ListBox list && list.SelectedItem != null)
             {
                 _currentgroep = list.SelectedItem.ToString();
-                HomeWindow homewindow = new HomeWindow(); //Maak volgendescherm aan en stuur groep door
-                this.Hide();
-                homewindow.Show();
+                WindowManager.GoToHomeWindow(this);
             }
         }
     }

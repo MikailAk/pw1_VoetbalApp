@@ -5,8 +5,37 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Voetbal_UI.Windows"
         mc:Ignorable="d"
-        Title="SpelerWindow" Height="450" Width="800">
+        Title="SpelerWindow" Height="700" Width="350" MinHeight="700"  MinWidth="350">
     <Grid>
-        <ListBox Name="spelers"/>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="7*"/>
+            <RowDefinition Height="98*"/>
+        </Grid.RowDefinitions>
+
+        <!--  NavigatieBar -->
+        <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="1*"/>
+            </Grid.ColumnDefinitions>
+
+            <Button Content="Home" Background="LimeGreen" Grid.Column="0" FontFamily="Verdana" BorderThickness="0" Foreground="White"  FontSize="17" Click="GoToHomeWindow"/>
+            <Button Content="Overzicht" Background="LimeGreen" Grid.Column="1" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="GoToOverzicht"/>
+            <Button Content="Spelers" Background="LimeGreen" Grid.Column="2" FontFamily="Verdana" BorderThickness="0" Foreground="Black" FontSize="17"/>
+            <Button Content="Export" Background="LimeGreen" Grid.Column="3" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17"/>
+        </Grid>
+
+        <!--  Info over Spelers -->
+        <DataGrid x:Name="SpelerDataGrid" AutoGenerateColumns="False" Grid.Row="1">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Voornaam" Binding="{Binding Voornaam}"  Width="*"/>
+                <DataGridTextColumn Header="Achternaam" Binding="{Binding Achternaam}"  Width="*"/>
+                <DataGridTextColumn Header="Rug Nummer" Binding="{Binding RugNummer}"  Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+
     </Grid>
 </Window>

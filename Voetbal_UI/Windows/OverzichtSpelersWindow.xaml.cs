@@ -20,22 +20,22 @@ namespace Voetbal_UI.Windows
     /// </summary>
     public partial class OverzichtSpelersWindow : Window
     {
-        public OverzichtSpelersWindow(List<Speler> spelers)
+        public OverzichtSpelersWindow(Dictionary<Speler,string> spelers)
         {
             InitializeComponent();
-
-            SpelerDataGrid.ItemsSource = spelers;
+            List<Speler> spelerList = spelers.Keys.ToList();    
+            spelerlist.ItemsSource = spelers;
         }
 
         private void GoToHomeWindow(object sender, RoutedEventArgs e)
         //go back to home window
         {
-            if (sender is Button button)
-            {
-                HomeWindow homeWindow = new HomeWindow();
-                this.Close();
-                homeWindow.Show();
-            }
+            WindowManager.GoToHomeWindow(this);
+        }
+
+        private void GotToSpelerWindow(object sender, RoutedEventArgs e)
+        {
+            WindowManager.GoToSpelerWindow(this);
         }
     }
 }

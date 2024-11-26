@@ -26,7 +26,17 @@ namespace Voetbal_UI.Windows
             InitializeComponent();
             _spelerMapper = new SpelerMapper();
 
-            spelers.ItemsSource = _spelerMapper.GetAllPlayer();
+            SpelerDataGrid.ItemsSource = _spelerMapper.GetAllPlayer();
+        }
+
+        private void GoToHomeWindow(object sender, RoutedEventArgs e)
+        {
+            WindowManager.GoToHomeWindow(this);
+        }
+
+        private void GoToOverzicht(object sender, RoutedEventArgs e)
+        {
+           WindowManager.GoToOverzicht(this);
         }
     }
 }

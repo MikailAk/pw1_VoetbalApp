@@ -11,13 +11,17 @@ namespace Voetbal_BL
         public int Id { get; set; }
         public DateOnly TrainingDatum { get; set; }
         public Thema Thema { get; set; }
-        public List<Speler> Spelers { get; set; }
+        public Dictionary<Speler, string> AanwezigHeden { get; set; } // hier houden we de aanwezigheid van de spelers bij
 
-        public Training(DateOnly trainingDatum, Thema thema, List<Speler> spelers)
+
+        public Training(int id, DateOnly trainingDatum, Thema thema, Dictionary<Speler, string> aanwezigHeden)
         {
+            Id = id;
             TrainingDatum = trainingDatum;
             Thema = thema;
-            Spelers = spelers;
+            AanwezigHeden = aanwezigHeden;
         }
+
+
     }
 }
