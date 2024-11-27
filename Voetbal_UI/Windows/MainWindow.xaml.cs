@@ -9,8 +9,8 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 using System.Windows.Threading;
-using Voetbal_BL;
-using Voetbal_DL;
+using Voetbal_BL.Model;
+using Voetbal_DL.Mappers;
 using Voetbal_UI.Windows;
 
 namespace Voetbal_UI
@@ -57,20 +57,12 @@ namespace Voetbal_UI
         {
             MessageBox.Show("lol");
         }
-        private void HomeButtonClicked(object sender, RoutedEventArgs e)
-            //go back to home window
+        private void NavigateToNextWindow(object sender, RoutedEventArgs e)
         {
-            WindowManager.GoToHomeWindow(this);
-        }
-
-        private void GotToSpelerWindow(object sender, RoutedEventArgs e)
-        {
-            WindowManager.GoToSpelerWindow(this);
-        }
-
-        private void GoToOverzicht(object sender, RoutedEventArgs e)
-        {
-            WindowManager.GoToOverzicht(this);
+            if (sender is Button button)
+            {
+                WindowManager.NavigateToNextWindow(this, button.Tag as string);
+            }
         }
     }
 }

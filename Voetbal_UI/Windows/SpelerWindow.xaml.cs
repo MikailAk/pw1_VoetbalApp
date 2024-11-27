@@ -11,7 +11,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
-using Voetbal_DL;
+using Voetbal_DL.Mappers;
 
 namespace Voetbal_UI.Windows
 {
@@ -29,14 +29,12 @@ namespace Voetbal_UI.Windows
             SpelerDataGrid.ItemsSource = _spelerMapper.GetAllPlayer();
         }
 
-        private void GoToHomeWindow(object sender, RoutedEventArgs e)
+        private void NavigateToNextWindow(object sender, RoutedEventArgs e)
         {
-            WindowManager.GoToHomeWindow(this);
-        }
-
-        private void GoToOverzicht(object sender, RoutedEventArgs e)
-        {
-           WindowManager.GoToOverzicht(this);
+            if (sender is Button button)
+            {
+                WindowManager.NavigateToNextWindow(this, button.Tag as string);
+            }
         }
     }
 }

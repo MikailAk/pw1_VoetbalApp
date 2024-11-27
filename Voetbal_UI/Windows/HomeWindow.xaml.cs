@@ -33,30 +33,11 @@ namespace Voetbal_UI
         //    groeplabel.Content = groep;
         //    _groepenwindow = groepenscherm;
         //} Wordt momenteel nooit gebruikt
-        private void OverzichtClick(object sender, RoutedEventArgs e)
+        private void NavigateToNextWindow(object sender, RoutedEventArgs e)
         {
-            WindowManager.GoToOverzicht(this);
-        }
-        public void GoToSpelerWindow(object sender, RoutedEventArgs e)
-        {
-            WindowManager.GoToSpelerWindow(this);
-        }
-        private void GaTerugKnop_Click(object sender, RoutedEventArgs e)
-        {
-            WindowManager.GoToGroepenSelectieScherm(this);
-        }
-        private void TrainingButton_Click(object sender, RoutedEventArgs e)
-        {
-            WindowManager.GoToDatumTrainingScherm(this);
-        }
-        private void CreateSpelerWindowOpenen(object sender, RoutedEventArgs e)
-        {
-            if (sender is Button button && groeplabel.Content != null)
+            if (sender is Button button)
             {
-                _aanmaakSpeler = new SpelerAanmakenWindow();
-                this.Hide();
-                _aanmaakSpeler.ShowDialog();
-                this.Show();
+                WindowManager.NavigateToNextWindow(this, button.Tag as string);
             }
         }
     }

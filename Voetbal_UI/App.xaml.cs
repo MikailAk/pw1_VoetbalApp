@@ -1,8 +1,8 @@
 ﻿using System.Configuration;
 using System.Data;
 using System.Windows;
-using Voetbal_BL;
-using Voetbal_DL;
+using Voetbal_BL.Model;
+using Voetbal_DL.Mappers;
 
 namespace Voetbal_UI
 {

@@ -11,8 +11,8 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
-using Voetbal_BL;
-using Voetbal_DL;
+using Voetbal_BL.Model;
+using Voetbal_DL.Mappers;
 
 namespace Voetbal_UI.Windows
 {
@@ -41,15 +41,12 @@ namespace Voetbal_UI.Windows
                 }
             }
         }
-        private void GoToHomeWindow(object sender, RoutedEventArgs e)
-        //go back to home window
+        private void NavigateToNextWindow(object sender, RoutedEventArgs e)
         {
-            WindowManager.GoToHomeWindow(this);
-        }
-
-        private void GotToSpelerWindow(object sender, RoutedEventArgs e)
-        {
-            WindowManager.GoToSpelerWindow(this);
+            if (sender is Button button)
+            {
+                WindowManager.NavigateToNextWindow(this, button.Tag as string);
+            }
         }
     }
 }
