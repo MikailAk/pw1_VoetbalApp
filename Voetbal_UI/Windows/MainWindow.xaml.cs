@@ -88,7 +88,7 @@ namespace Voetbal_UI
         private void SavePlayerAanwezighedenButton(object sender, RoutedEventArgs e)
         {
             Thema thema = new("addedThema");
-            Training training = new(1, _trainingDatum, thema, _aanwezigheden);
+            Training training = new(1, _trainingDatum, thema, _aanwezigheden, SelectedGroupClass.CurrentGroup);
             _trainingMapper.AddNewTraining(training);
             WindowManager.GoToHomeWindow(this);
         }

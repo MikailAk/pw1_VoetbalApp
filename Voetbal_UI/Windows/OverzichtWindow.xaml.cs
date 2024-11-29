@@ -26,7 +26,7 @@ namespace Voetbal_UI.Windows
         public OverzichtWindow()
         {
             InitializeComponent();
-            List<Training> trainingList = _trainingMapper.GetAllTraining();
+            List<Training> trainingList = _trainingMapper.GetAllTrainingByGroup(SelectedGroupClass.CurrentGroup);
             TrainingDataGrid.ItemsSource = trainingList;    
         }
         private void DoubleClickedTraining(object sender, MouseButtonEventArgs e)

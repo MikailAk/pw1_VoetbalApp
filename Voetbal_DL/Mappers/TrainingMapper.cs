@@ -18,5 +18,13 @@ namespace Voetbal_DL.Mappers
         {
             TijdelijkeData.AddNewTraining(training);
         }
+
+        public List<Training> GetAllTrainingByGroup(Groep groep)
+        {
+            // Filter de trainingList op basis van de groepnaam
+            return TijdelijkeData.trainingList
+                .Where(training => training.Groep.GroepNaam == groep.GroepNaam)
+                .ToList();
+        }
     }
 }
