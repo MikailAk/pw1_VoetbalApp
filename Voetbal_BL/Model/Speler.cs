@@ -25,5 +25,16 @@ namespace Voetbal_BL.Model
         {
             return $"{Voornaam} {Achternaam}";
         }
+
+        public override bool Equals(object? obj)
+        {
+            return obj is Speler speler &&
+                   Voornaam == speler.Voornaam;
+        }
+
+        public override int GetHashCode()
+        {
+            return HashCode.Combine(Voornaam);
+        }
     }
 }

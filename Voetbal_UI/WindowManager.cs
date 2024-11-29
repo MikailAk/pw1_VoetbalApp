@@ -97,6 +97,15 @@ namespace Voetbal_UI
             currentWindow.Close();
         }
 
+        public static void GoToOverzichtSpelersWindow(Window currentWindow, Dictionary<Speler, string> SpelerAanwezigheden)
+        {
+            OverzichtSpelersWindow overzichtSpelersWindow = new OverzichtSpelersWindow(SpelerAanwezigheden);
+            overzichtSpelersWindow.Left = currentWindow.Left;
+            overzichtSpelersWindow.Top = currentWindow.Top;
+            overzichtSpelersWindow.Show();
+            currentWindow.Close();
+        }
+
         public static bool? GoToSpelerAanmakenWindow(Window currentWindow)
         {
             SpelerAanmakenWindow afwezigheidWindow = new SpelerAanmakenWindow

@@ -20,34 +20,66 @@ namespace Voetbal_UI
     /// </summary>
     public partial class MainWindow : Window 
     {
-        private SpelerMapper spelerMapper = new();
+        private SpelerMapper _spelerMapper = new();
         private AfwezigheidWindow _afwezigheidWindow;
+        private Dictionary<Speler, string> _aanwezigheden = new();
+        private DateOnly _trainingDatum;
+        private TrainingMapper _trainingMapper;
+        private Speler _selectedSpeler;
         public MainWindow(string formattedTime)
         {
             InitializeComponent();
-            List<Speler> spelers = spelerMapper.GetAllPlayer();
+            List<Speler> spelers = _spelerMapper.GetAllPlayerByGroup(SelectedGroupClass.CurrentGroup);
+            _trainingMapper = new TrainingMapper();
             PlayerList.ItemsSource = spelers;
-            MessageBox.Show(formattedTime);
+            _trainingDatum = DateOnly.FromDateTime(DateTime.Parse(formattedTime));
+            DatumText.Text = formattedTime;
+            GroupName.Text = SelectedGroupClass.CurrentGroup.GroepNaam;
+
+            foreach (Speler speler in spelers)
+            {
+                _aanwezigheden[speler] = "Aanwezig"; // zet elke speler automatic op aanwezig
+            }
         }
 
-        // aanwezig komt autmatic op true dus de radio buttons die al op aanwezig stonden moeten niet geregistreerd worden
-        private void AanwezigheidsRadioButtonClicked(object sender, RoutedEventArgs e) 
+
+        private void AanwezigheidsWindowClicked(object sender, RoutedEventArgs e)
         {
             if (sender is RadioButton radioButton)
             {
                 // Haal het Speler-object op uit de DataContext van de RadioButton (dataContext is voor het object uit de datatemplate te halen)
                 if (radioButton != null && radioButton.DataContext is Speler speler)
                 {
-                    
-                    bool? result = WindowManager.OpenAfwezigheidDialog(this,speler);
-
-                    if (result == true)
+                    if (_aanwezigheden.ContainsKey(speler))
                     {
-                        MessageBox.Show("goed zo meid");
+                        _aanwezigheden[speler] = "Aanwezig"; // Speler aanwezig zetten
+                    }
+
+                }
+            }
+        }
+
+        private void AfwezigheidsRadioButtonClicked(object sender, RoutedEventArgs e) 
+        {
+            if (sender is RadioButton radioButton)
+            {
+                // Haal het Speler-object op uit de DataContext van de RadioButton (dataContext is voor het object uit de datatemplate te halen)
+                if (radioButton != null && radioButton.DataContext is Speler speler)
+                {
+                    _selectedSpeler = speler;
+                    bool? SuccesfullyCLickedOnSave = WindowManager.OpenAfwezigheidDialog(this,speler);
+
+                    if (SuccesfullyCLickedOnSave == true)
+                    {
+                        if (_aanwezigheden.ContainsKey(speler))
+                        {
+                            _aanwezigheden[speler] = "Afwezig"; // Speler afwezug zetten
+                        }
+                        this.Show();
                     } else
                     {
                         this.Show();
-                        MessageBox.Show("niet goed zo meid");
+                        radioButton.IsChecked = false;
                     }
 
                 }
@@ -55,8 +87,13 @@ namespace Voetbal_UI
         }
         private void SavePlayerAanwezighedenButton(object sender, RoutedEventArgs e)
         {
-            MessageBox.Show("lol");
+            Thema thema = new("addedThema");
+            Training training = new(1, _trainingDatum, thema, _aanwezigheden);
+            _trainingMapper.AddNewTraining(training);
+            WindowManager.GoToHomeWindow(this);
         }
+
+
         private void NavigateToNextWindow(object sender, RoutedEventArgs e)
         {
             if (sender is Button button)
@@ -64,5 +101,6 @@ namespace Voetbal_UI
                 WindowManager.NavigateToNextWindow(this, button.Tag as string);
             }
         }
+
     }
 }

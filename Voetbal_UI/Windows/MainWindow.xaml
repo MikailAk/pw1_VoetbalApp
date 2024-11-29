@@ -8,10 +8,12 @@
         Title="MainWindow" Height="700" Width="350" MinHeight="700"  MinWidth="350">
     <Grid>
         <Grid.RowDefinitions>
-            <RowDefinition Height="7*"/>
-            <RowDefinition Height="93*"/>
-            <RowDefinition Height="5*"/>
+            <RowDefinition Height="6.25*" />
+            <RowDefinition Height="6.25*" />
+            <RowDefinition Height="83.04*" />
+            <RowDefinition Height="4.46*" />
         </Grid.RowDefinitions>
+
 
         <!--  NavigatieBar -->
         <Grid Grid.Row="0">
@@ -27,12 +29,16 @@
             <Button Content="Spelers" Background="LimeGreen" Grid.Column="2" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="NavigateToNextWindow" Tag="SpelerWindow" />
             <Button Content="Export" Background="LimeGreen" Grid.Column="3" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17"/>
         </Grid>
-        
-        
-        
-        
+
+        <!--  Datum en group -->
+        <Grid Background="Beige" Grid.Row="1">
+            <TextBlock Text="U18" FontFamily="Verdana" FontStyle="Italic" Margin="3" Name="GroupName"/>
+            <TextBlock Name="DatumText" Text="Datum" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="25" FontWeight="DemiBold" FontFamily="Verdana"/>
+        </Grid>
+
+
         <!-- Lijst met spelers en de radiobuttons komen hier -->
-        <ListBox Name="PlayerList" FontSize="20" Grid.Row="1" ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.VerticalScrollBarVisibility="Disabled" Background="Beige">
+        <ListBox Name="PlayerList" FontSize="20" Grid.Row="2" ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.VerticalScrollBarVisibility="Disabled" Background="Beige">
             <ListBox.ItemTemplate>
                 <DataTemplate>
                     <Grid>
@@ -42,14 +48,14 @@
                         </Grid.ColumnDefinitions>
                         <TextBlock Text="{Binding}" Margin="5,10,0,0" Grid.Column="0"/>
                         <StackPanel Orientation="Vertical" Margin="10,10,0,0" Grid.Column="1" >
-                            <RadioButton Content="Aanwezig" GroupName="{Binding Id}" Margin="5" FontSize="15" Checked="AanwezigheidsRadioButtonClicked" IsChecked="True"/>
-                            <RadioButton Content="Afwezig" GroupName="{Binding Id}" Margin="5" FontSize="15" Checked="AanwezigheidsRadioButtonClicked" />
+                            <RadioButton Content="Aanwezig" GroupName="{Binding Id}" Margin="5" FontSize="15" IsChecked="True" Checked="AanwezigheidsWindowClicked"/>
+                            <RadioButton Content="Afwezig" GroupName="{Binding Id}" Margin="5" FontSize="15" Checked="AfwezigheidsRadioButtonClicked" />
                         </StackPanel>
                     </Grid>
                 </DataTemplate>
             </ListBox.ItemTemplate>
         </ListBox>
 
-        <Button Grid.Row="2" Content="Save" FontSize="15" Background="LimeGreen" Foreground="White" Click="SavePlayerAanwezighedenButton"/>
+        <Button Grid.Row="3" Content="Save" FontSize="15" Background="LimeGreen" Foreground="White" Click="SavePlayerAanwezighedenButton"/>
     </Grid>
 </Window>

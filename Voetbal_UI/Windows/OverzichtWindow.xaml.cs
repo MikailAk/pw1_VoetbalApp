@@ -35,9 +35,7 @@ namespace Voetbal_UI.Windows
             {
                 if (dataGrid.SelectedItem is Training training)
                 {
-                    _overzichtSpelersWindow = new(training.AanwezigHeden);
-                    _overzichtSpelersWindow.Show();
-                    this.Close();
+                    WindowManager.GoToOverzichtSpelersWindow(this, training.AanwezigHeden);
                 }
             }
         }

@@ -13,5 +13,10 @@ namespace Voetbal_DL.Mappers
         {
             return TijdelijkeData.trainingList;
         }
+
+        public void AddNewTraining(Training training)
+        {
+            TijdelijkeData.AddNewTraining(training);
+        }
     }
 }

@@ -11,6 +11,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
+using Voetbal_BL.Model;
 using Voetbal_UI.Windows;
 
 namespace Voetbal_UI
@@ -20,12 +21,11 @@ namespace Voetbal_UI
     /// </summary>
     public partial class HomeWindow : Window
     {
-        private GroepenSelectieScherm _groepenwindow = new();
         private SpelerAanmakenWindow _aanmaakSpeler;
         public HomeWindow()
         {
             InitializeComponent();
-            groeplabel.Content = GroepenSelectieScherm._currentgroep;
+            groeplabel.Content = SelectedGroupClass.CurrentGroup;
         }
         //public HomeWindow(string groep, GroepenSelectieScherm groepenscherm)
         //{

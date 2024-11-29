@@ -27,18 +27,18 @@
                     <RowDefinition Height="auto"/>
                 </Grid.RowDefinitions>
                 <TextBlock Grid.Row="0" Margin="0,7,0,35"  >Ziekte</TextBlock>
-                <RadioButton GroupName="1" VerticalAlignment="Center" Grid.Row="0" Margin="300,0,0,35" />
+                <RadioButton GroupName="1" VerticalAlignment="Center" Grid.Row="0" Margin="300,0,0,35" Checked="RadioButton_Checked"/>
                 <TextBlock Grid.Row="1"  Margin="0,7,0,35">Blessure</TextBlock>
-                <RadioButton GroupName="1" Grid.Row="1" VerticalAlignment="Center"  Margin="300,0,0,35"/>
+                <RadioButton GroupName="1" Grid.Row="1" VerticalAlignment="Center"  Margin="300,0,0,35" Checked="RadioButton_Checked"/>
                 <TextBlock Grid.Row="2" Margin="0,7,0,35">Dokter Afspraak</TextBlock>
-                <RadioButton GroupName="1" Grid.Row="2" VerticalAlignment="Center"  Margin="300,0,0,35"/>
+                <RadioButton GroupName="1" Grid.Row="2" VerticalAlignment="Center"  Margin="300,0,0,35" Checked="RadioButton_Checked"/>
                 <TextBlock Grid.Row="3" Margin="0,7,0,10">Overige</TextBlock>
-                
-                <RadioButton  GroupName="1" Grid.Row="3" VerticalAlignment="Center"  Margin="300,0,0,35"/>
+
+                <RadioButton  GroupName="1" Grid.Row="3" VerticalAlignment="Center"  Margin="300,0,0,35" Checked="RadioButton_Checked"/>
                 <TextBox Name="OtherTextBox" Grid.Row="5" Height="215" FontSize="20" MaxWidth="320" AcceptsReturn="True"/>
             </Grid>
 
         </ListBox>
-        <Button Content="Save" Grid.Row="2" Background="LimeGreen" Foreground="White" FontSize="15" />
+        <Button Name="SaveButton" Content="Save" Grid.Row="2" Background="LimeGreen" Foreground="White" FontSize="15" IsEnabled="False" Click="SaveButtonClicked"/>
     </Grid>
 </Window>

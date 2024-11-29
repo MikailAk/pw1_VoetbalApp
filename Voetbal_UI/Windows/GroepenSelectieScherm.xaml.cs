@@ -11,6 +11,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
+using Voetbal_BL.Model;
 using Voetbal_DL.Mappers;
 
 namespace Voetbal_UI
@@ -21,7 +22,7 @@ namespace Voetbal_UI
     public partial class GroepenSelectieScherm : Window
     {
         GroepMapper _mapper = new GroepMapper();
-        public static string _currentgroep;
+        SpelerMapper _spelerMapper = new SpelerMapper();
         public GroepenSelectieScherm()
         {
             InitializeComponent();
@@ -32,7 +33,9 @@ namespace Voetbal_UI
         {
             if (sender is ListBox list && list.SelectedItem != null)
             {
-                _currentgroep = list.SelectedItem.ToString();
+                string selectedGroupString = list.SelectedItem.ToString();
+                Groep group = new(selectedGroupString, _spelerMapper.GetAllPlayerByGroupString(selectedGroupString));
+                SelectedGroupClass.CurrentGroup = group;
                 WindowManager.GoToHomeWindow(this);
             }
         }

@@ -14,6 +14,12 @@ namespace Voetbal_UI
         GroepMapper _mapper;
         private void Application_Startup(object sender, StartupEventArgs e)
         {
+
+            GroepenSelectieScherm GroepSelectieWindow = new GroepenSelectieScherm();
+            GroepSelectieWindow.WindowStartupLocation = WindowStartupLocation.CenterScreen;
+            GroepSelectieWindow.Show();
+
+            /*
             _mapper = new GroepMapper();
             List<Groep> groepen = _mapper.GetGroepen();
             if (groepen.Count > 1) //open dit scherm indien er meer dan 1 groep
@@ -25,8 +31,9 @@ namespace Voetbal_UI
             {
                 HomeWindow homewindow = new HomeWindow();
                 homewindow.Show();
-                GroepenSelectieScherm._currentgroep = groepen[0].GroepNaam;
+                SelectedGroupClass.CurrentGroup = groepen[0];
             }
+            */
         }
     }
 }

@@ -23,5 +23,16 @@ namespace Voetbal_UI
         {
             InitializeComponent();
         }
+
+        private void RadioButton_Checked(object sender, RoutedEventArgs e)
+        {
+            SaveButton.IsEnabled = true;
+        }
+
+        private void SaveButtonClicked(object sender, RoutedEventArgs e)
+        {
+            this.DialogResult = true;
+            this.Close();
+        }
     }
 }

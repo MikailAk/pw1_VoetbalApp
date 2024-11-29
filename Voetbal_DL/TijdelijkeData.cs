@@ -10,33 +10,47 @@ namespace Voetbal_DL
 {
     internal static class TijdelijkeData
     {
-        public static List<Speler> Spelers = new();
         public static List<Training> trainingList = new();
+
+        static List<Speler> spelerList1 = new();
+        static List<Speler> spelerList2 = new();
+        static List<Speler> spelerList3 = new();
+        public static List<Groep> groepen = new List<Groep>();
+
+        public static Groep U18 = new("U18", spelerList1);
+        public static Groep U13 = new("U13", spelerList2);
+        public static Groep U11 = new("U11", spelerList3);
 
         static TijdelijkeData()
         {
             //hier maak ik dummy data aan
 
-            //Spelers
+            //U18
             Speler speler1 = new(1, "Shauni", "boy", 69);
             Speler speler2 = new(2, "Majdi", "Bajdi", 20);
             Speler speler3 = new(3, "Batman", "idk", 31);
+            //U13
             Speler speler4 = new(4, "Peter", "Parker", 1);
             Speler speler5 = new(5, "Eren", "Yeager", 4);
             Speler speler6 = new(6, "Superman", "idk", 6);
+            //U11
             Speler speler7 = new(7, "Erwin", "Smith", 64);
             Speler speler8 = new(8, "Pikachu", "Smith", 7);
             Speler speler9 = new(9, "Lufy", "Pirate", 84);
 
-            Spelers.Add(speler1);
-            Spelers.Add(speler2);
-            Spelers.Add(speler3);
-            Spelers.Add(speler4);
-            Spelers.Add(speler5);
-            Spelers.Add(speler6);
-            Spelers.Add(speler7);
-            Spelers.Add(speler8);
-            Spelers.Add(speler9);
+            spelerList1.Add(speler1);
+            spelerList1.Add(speler2);
+            spelerList1.Add(speler3);
+
+            spelerList2.Add(speler4);
+            spelerList2.Add(speler5);
+            spelerList2.Add(speler6);
+
+            spelerList3.Add(speler7);
+            spelerList3.Add(speler8);
+            spelerList3.Add(speler9);
+
+
 
 
          
@@ -51,7 +65,13 @@ namespace Voetbal_DL
             Thema thema2 = new("aanval");
             Thema thema3 = new("those who know");
 
+            groepen.Add(U18);
+            groepen.Add(U13);
+            groepen.Add(U11);
+
+
             // Aanwezigheden instellen voor trainingen
+            /*
             Dictionary<Speler, string> aanwezigheden1 = new()
             {
                 { speler1, "Aanwezig" },
@@ -99,11 +119,23 @@ namespace Voetbal_DL
             trainingList.Add(training3);
             trainingList.Add(training4);
             trainingList.Add(training5);
+            */
         }
+
+
+      
+
+       
+
 
         public static void AddNewPlayer(Speler speler)
         {
-            Spelers.Add(speler);
+            //Spelers.Add(speler);
+        }
+
+        public static void AddNewTraining(Training training)
+        {
+            trainingList.Add(training);
         }
     }
 }
