@@ -21,9 +21,9 @@
                 <ColumnDefinition Width="1*"/>
             </Grid.ColumnDefinitions>
 
-            <Button Content="Home" Background="LimeGreen" Grid.Column="0" FontFamily="Verdana" BorderThickness="0" Foreground="White"  FontSize="17" Click="NavigateToNextWindow" Tag="HomeWindow"/>
-            <Button Content="Overzicht" Background="LimeGreen" Grid.Column="1" FontFamily="Verdana" BorderThickness="0" Foreground="Black" FontSize="17" Click="NavigateToNextWindow" Tag="OverzichtWindow" />
-            <Button Content="Spelers" Background="LimeGreen" Grid.Column="2" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="NavigateToNextWindow" Tag="SpelerWindow" />
+            <Button Content="Home" Background="LimeGreen" Grid.Column="0" FontFamily="Verdana" BorderThickness="0" Foreground="White"  FontSize="17" Click="NavigateToNextWindow" Tag="HomeScherm"/>
+            <Button Content="Overzicht" Background="LimeGreen" Grid.Column="1" FontFamily="Verdana" BorderThickness="0" Foreground="Black" FontSize="17" Click="NavigateToNextWindow" Tag="OverzichtScherm" />
+            <Button Content="Spelers" Background="LimeGreen" Grid.Column="2" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="NavigateToNextWindow" Tag="SpelerScherm" />
             <Button Content="Export" Background="LimeGreen" Grid.Column="3" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17"/>
         </Grid>
 

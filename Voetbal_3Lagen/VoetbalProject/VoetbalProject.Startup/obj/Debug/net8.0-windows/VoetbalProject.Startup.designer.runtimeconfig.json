@@ -12,8 +12,8 @@
       }
     ],
     "additionalProbingPaths": [
-      "C:\\Users\\adaly\\.dotnet\\store\\|arch|\\|tfm|",
-      "C:\\Users\\adaly\\.nuget\\packages"
+      "C:\\Users\\Shaun\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\Shaun\\.nuget\\packages"
     ],
     "configProperties": {
       "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": true,

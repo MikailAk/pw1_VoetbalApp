@@ -10,3 +10,26 @@ C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalPro
 C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\refint\VoetbalProject.Domain.dll
 C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.pdb
 C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\ref\VoetbalProject.Domain.dll
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\bin\Debug\net8.0\VoetbalProject.Domain.deps.json
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\bin\Debug\net8.0\VoetbalProject.Domain.dll
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\bin\Debug\net8.0\VoetbalProject.Domain.pdb
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.AssemblyInfoInputs.cache
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.AssemblyInfo.cs
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.sourcelink.json
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.dll
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\refint\VoetbalProject.Domain.dll
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.pdb
+C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\ref\VoetbalProject.Domain.dll
+C:\Users\adaly\Downloads\Voetbal_3Lagen Goat\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\bin\Debug\net8.0\VoetbalProject.Domain.deps.json
+C:\Users\adaly\Downloads\Voetbal_3Lagen Goat\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\bin\Debug\net8.0\VoetbalProject.Domain.dll
+C:\Users\adaly\Downloads\Voetbal_3Lagen Goat\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\bin\Debug\net8.0\VoetbalProject.Domain.pdb
+C:\Users\adaly\Downloads\Voetbal_3Lagen Goat\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adaly\Downloads\Voetbal_3Lagen Goat\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.AssemblyInfoInputs.cache
+C:\Users\adaly\Downloads\Voetbal_3Lagen Goat\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.AssemblyInfo.cs
+C:\Users\adaly\Downloads\Voetbal_3Lagen Goat\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.csproj.CoreCompileInputs.cache
+C:\Users\adaly\Downloads\Voetbal_3Lagen Goat\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.dll
+C:\Users\adaly\Downloads\Voetbal_3Lagen Goat\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\refint\VoetbalProject.Domain.dll
+C:\Users\adaly\Downloads\Voetbal_3Lagen Goat\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.pdb
+C:\Users\adaly\Downloads\Voetbal_3Lagen Goat\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\ref\VoetbalProject.Domain.dll

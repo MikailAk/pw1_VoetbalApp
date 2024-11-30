@@ -5,7 +5,8 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:VoetbalProject.Presentation.Windows"
         mc:Ignorable="d"
-Title="DatumTrainingScherm" Height="700" Width="350" MinHeight="700"  MinWidth="350">    <Grid Background="Beige">
+        Title="DatumTrainingScherm" Height="700" Width="350" MinHeight="700"  MinWidth="350">    
+    <Grid Background="Beige">
         <Grid.RowDefinitions>
             <RowDefinition Height="1*"></RowDefinition>
             <RowDefinition Height="1*"></RowDefinition>
