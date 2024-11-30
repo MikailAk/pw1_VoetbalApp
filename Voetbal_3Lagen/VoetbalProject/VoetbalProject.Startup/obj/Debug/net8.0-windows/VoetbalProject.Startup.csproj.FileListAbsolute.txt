@@ -72,3 +72,28 @@ C:\Users\adaly\Downloads\Voetbal_3Lagen Goat\Voetbal_3Lagen\VoetbalProject\Voetb
 C:\Users\adaly\Downloads\Voetbal_3Lagen Goat\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\VoetbalProject.Startup.pdb
 C:\Users\adaly\Downloads\Voetbal_3Lagen Goat\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\VoetbalProject.Startup.genruntimeconfig.cache
 C:\Users\adaly\Downloads\Voetbal_3Lagen Goat\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\ref\VoetbalProject.Startup.dll
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\VoetbalProject.Startup.exe
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\VoetbalProject.Startup.deps.json
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\VoetbalProject.Startup.runtimeconfig.json
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\VoetbalProject.Startup.dll
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\VoetbalProject.Startup.pdb
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\VoetbalProject.Domain.dll
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\VoetbalProject.Persistence.dll
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\VoetbalProject.Presentation.dll
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\VoetbalProject.Domain.pdb
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\VoetbalProject.Persistence.pdb
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\VoetbalProject.Presentation.pdb
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\VoetbalProject.Startup.csproj.AssemblyReference.cache
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\App.g.cs
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\VoetbalProject.Startup_MarkupCompile.cache
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\VoetbalProject.Startup.GeneratedMSBuildEditorConfig.editorconfig
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\VoetbalProject.Startup.AssemblyInfoInputs.cache
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\VoetbalProject.Startup.AssemblyInfo.cs
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\VoetbalProject.Startup.csproj.CoreCompileInputs.cache
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\VoetbalProject.Startup.sourcelink.json
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\VoetbalP.66E558B8.Up2Date
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\VoetbalProject.Startup.dll
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\refint\VoetbalProject.Startup.dll
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\VoetbalProject.Startup.pdb
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\VoetbalProject.Startup.genruntimeconfig.cache
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\obj\Debug\net8.0-windows\ref\VoetbalProject.Startup.dll

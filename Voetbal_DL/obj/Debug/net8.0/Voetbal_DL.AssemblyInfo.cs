@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Voetbal_DL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+22aad2a0a59853ff6fea05d56ca675242e18adf8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fd4f3aa27ef8937c812b69baa24a44fdfa2c552e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Voetbal_DL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Voetbal_DL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

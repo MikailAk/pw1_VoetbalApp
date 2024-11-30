@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_DL\\Voetbal_DL.csproj": {}
+    "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_DL\\Voetbal_DL.csproj": {}
   },
   "projects": {
-    "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj": {
+    "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
+        "projectUniqueName": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
         "projectName": "Voetbal_BL",
-        "projectPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
-        "packagesPath": "C:\\Users\\adaly\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_BL\\obj\\",
+        "projectPath": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj",
+        "packagesPath": "C:\\Users\\lenne\\.nuget\\packages\\",
+        "outputPath": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_BL\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\adaly\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\lenne\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -60,21 +60,21 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.404/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_DL\\Voetbal_DL.csproj": {
+    "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_DL\\Voetbal_DL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_DL\\Voetbal_DL.csproj",
+        "projectUniqueName": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_DL\\Voetbal_DL.csproj",
         "projectName": "Voetbal_DL",
-        "projectPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_DL\\Voetbal_DL.csproj",
-        "packagesPath": "C:\\Users\\adaly\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_DL\\obj\\",
+        "projectPath": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_DL\\Voetbal_DL.csproj",
+        "packagesPath": "C:\\Users\\lenne\\.nuget\\packages\\",
+        "outputPath": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_DL\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\adaly\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\lenne\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -88,8 +88,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj": {
-                "projectPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj"
+              "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj": {
+                "projectPath": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_BL\\Voetbal_BL.csproj"
               }
             }
           }
@@ -124,7 +124,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.404/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

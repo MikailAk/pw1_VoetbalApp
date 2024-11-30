@@ -10,7 +10,5 @@ namespace VoetbalProject.Presentation
     public static class UseDomainManager
     {
         public static  DomainManager _manager;
-       
-
     }
 }

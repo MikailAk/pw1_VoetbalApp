@@ -49,7 +49,7 @@ namespace VoetbalProject.Domain
 
         public List<Training> GetAlleTrainingenByGroep(Groep groep)
         {
-            return _trainingRepository.GetAllTraining();
+            return _trainingRepository.GetAllTrainingByGroup(groep);
         }
 
 

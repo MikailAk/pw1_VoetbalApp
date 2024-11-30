@@ -35,7 +35,7 @@ namespace VoetbalProject.Presentation
                     GoToDatumTrainingScherm(huidigeScherm);
                     break;
                 case "nog niks":
-                    Console.WriteLine("nog niks!");
+                    throw new Exception("Nog geen volgend scherm");
                     break;
                 default:
                     throw new ArgumentOutOfRangeException("Ongeldige scherm");
