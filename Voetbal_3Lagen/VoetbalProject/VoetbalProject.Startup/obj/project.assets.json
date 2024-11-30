@@ -1,0 +1,146 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0-windows7.0": {
+      "VoetbalProject.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/VoetbalProject.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/VoetbalProject.Domain.dll": {}
+        }
+      },
+      "VoetbalProject.Persistence/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "VoetbalProject.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/VoetbalProject.Persistence.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/VoetbalProject.Persistence.dll": {}
+        }
+      },
+      "VoetbalProject.Presentation/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "VoetbalProject.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/VoetbalProject.Presentation.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/VoetbalProject.Presentation.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WPF"
+        ]
+      }
+    }
+  },
+  "libraries": {
+    "VoetbalProject.Domain/1.0.0": {
+      "type": "project",
+      "path": "../VoetbalProject.Domain/VoetbalProject.Domain.csproj",
+      "msbuildProject": "../VoetbalProject.Domain/VoetbalProject.Domain.csproj"
+    },
+    "VoetbalProject.Persistence/1.0.0": {
+      "type": "project",
+      "path": "../VoetbalProject.Persistence/VoetbalProject.Persistence.csproj",
+      "msbuildProject": "../VoetbalProject.Persistence/VoetbalProject.Persistence.csproj"
+    },
+    "VoetbalProject.Presentation/1.0.0": {
+      "type": "project",
+      "path": "../VoetbalProject.Presentation/VoetbalProject.Presentation.csproj",
+      "msbuildProject": "../VoetbalProject.Presentation/VoetbalProject.Presentation.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0-windows7.0": [
+      "VoetbalProject.Domain >= 1.0.0",
+      "VoetbalProject.Persistence >= 1.0.0",
+      "VoetbalProject.Presentation >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\adaly\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Startup\\VoetbalProject.Startup.csproj",
+      "projectName": "VoetbalProject.Startup",
+      "projectPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Startup\\VoetbalProject.Startup.csproj",
+      "packagesPath": "C:\\Users\\adaly\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Startup\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\adaly\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0-windows"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "projectReferences": {
+            "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\VoetbalProject.Domain.csproj": {
+              "projectPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\VoetbalProject.Domain.csproj"
+            },
+            "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Persistence\\VoetbalProject.Persistence.csproj": {
+              "projectPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Persistence\\VoetbalProject.Persistence.csproj"
+            },
+            "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj": {
+              "projectPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net8.0-windows7.0": {
+        "targetAlias": "net8.0-windows",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          },
+          "Microsoft.WindowsDesktop.App.WPF": {
+            "privateAssets": "none"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

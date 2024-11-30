@@ -1,0 +1,20 @@
+﻿VoetbalProject.Presentation
+1.0.0.0
+
+library
+C#
+.cs
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Presentation\obj\Debug\net8.0-windows\
+VoetbalProject.Presentation
+none
+false
+TRACE;DEBUG;NET;NET8_0;NETCOREAPP
+
+91771115761
+
+15269092814
+199222055771
+Windows\AfwezigheidScherm.xaml;Windows\DatumTrainingScherm.xaml;Windows\GroepenSelectieScherm.xaml;Windows\HomeScherm.xaml;Windows\MainScherm.xaml;Windows\OverzichtScherm.xaml;Windows\OverzichtSpelersScherm.xaml;Windows\SpelerAanmakenScherm.xaml;Windows\SpelerScherm.xaml;
+
+True
+
