@@ -7,16 +7,16 @@
       "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\schermmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\usedomainmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\usedomainmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C78337CD-2F68-44D7-8ADA-48442408F64D}|VoetbalProject.Startup\\VoetbalProject.Startup.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.startup\\voetbalproject.startup.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{C78337CD-2F68-44D7-8ADA-48442408F64D}|VoetbalProject.Startup\\VoetbalProject.Startup.csproj|solutionrelative:voetbalproject.startup\\voetbalproject.startup.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\voetbalprojectapplicatie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\voetbalprojectapplicatie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\usedomainmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\usedomainmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C78337CD-2F68-44D7-8ADA-48442408F64D}|VoetbalProject.Startup\\VoetbalProject.Startup.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.startup\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -38,7 +38,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "VoetbalProject.Startup",
               "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Startup\\VoetbalProject.Startup.csproj",
               "RelativeDocumentMoniker": "VoetbalProject.Startup\\VoetbalProject.Startup.csproj",
@@ -77,7 +77,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "UseDomainManager.cs",
               "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\UseDomainManager.cs",
               "RelativeDocumentMoniker": "VoetbalProject.Presentation\\UseDomainManager.cs",
@@ -90,7 +90,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "VoetbalProjectApplicatie.cs",
               "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\VoetbalProjectApplicatie.cs",
               "RelativeDocumentMoniker": "VoetbalProject.Presentation\\VoetbalProjectApplicatie.cs",
@@ -109,7 +109,7 @@
               "RelativeDocumentMoniker": "VoetbalProject.Presentation\\SchermManager.cs",
               "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\SchermManager.cs",
               "RelativeToolTip": "VoetbalProject.Presentation\\SchermManager.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAxwCgAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAGcAAAAAAAAAAADwv3QAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-11-30T02:26:34.035Z",
               "EditorCaption": ""
