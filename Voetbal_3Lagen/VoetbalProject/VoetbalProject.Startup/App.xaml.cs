@@ -3,6 +3,7 @@ using System.Data;
 using System.Windows;
 using VoetbalProject.Domain;
 using VoetbalProject.Domain.Repositories;
+using VoetbalProject.Persistence;
 using VoetbalProject.Persistence.Mappers;
 using VoetbalProject.Presentation;
 
@@ -15,6 +16,7 @@ namespace VoetbalProject.Startup
     {
         private void Application_Startup(object sender, StartupEventArgs e)
         {
+
             //UseDomainManager._manager = 
             //Persistence Layer
             ISpelerRepository spelerRepository = new SpelerMapper();

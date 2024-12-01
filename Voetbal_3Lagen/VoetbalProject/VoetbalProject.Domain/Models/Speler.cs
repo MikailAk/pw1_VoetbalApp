@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Numerics;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -8,12 +9,12 @@ namespace VoetbalProject.Domain.Models
 {
     public class Speler
     {
-        public int Id { get; set; }
+        public long Id { get; set; }
         public string Voornaam { get; set; }
         public string Achternaam { get; set; }
-        public int RugNummer { get; set; }
+        public long RugNummer { get; set; }
 
-        public Speler(int id, string voornaam, string achternaam, int rugNummer)
+        public Speler(long id, string voornaam, string achternaam, long rugNummer)
         {
             Id = id;
             Voornaam = voornaam;
