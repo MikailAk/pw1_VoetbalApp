@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data.SQLite;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -10,9 +11,83 @@ namespace VoetbalProject.Persistence.Mappers
 {
     public class GroepMapper : IGroepRepository
     {
+        private const string _tableName = "Groep";
+        private static readonly string _connectionString = DbInfo.ConnectionString;
+        private SpelerMapper _spelerMapper = new SpelerMapper();
+
         public List<Groep> GetGroepen()
         {
-            return TijdelijkeData.groepen;
+            List<Groep> groepen = new List<Groep>();
+
+            try
+            {
+                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    string query = "SELECT GroepNaam FROM Groep";  // We halen alleen GroepNaam op
+
+                    using (SQLiteCommand command = new SQLiteCommand(query, connection))
+                    {
+                        using (SQLiteDataReader reader = command.ExecuteReader())
+                        {
+                            while (reader.Read())
+                            {
+                                string groepNaam = (string)reader["GroepNaam"];
+
+                                // Maak een Groep object met alleen de GroepNaam
+                                Groep groep = new Groep(groepNaam);
+                                groepen.Add(groep);
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Fout bij het ophalen van groepen: {ex.Message}");
+            }
+
+            return groepen;
+        }
+
+
+        public Groep GetGroepById(long groepId)
+        {
+            Groep groep = null;
+
+            try
+            {
+                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    string query = $@"
+                    SELECT g.GroepNaam
+                    FROM {_tableName} g
+                    WHERE g.Id = @GroepId";
+
+                    using (SQLiteCommand command = new SQLiteCommand(query, connection))
+                    {
+                        command.Parameters.AddWithValue("@GroepId", groepId);
+
+                        using (SQLiteDataReader reader = command.ExecuteReader())
+                        {
+                            if (reader.Read())
+                            {
+                                string groepNaam = (string)reader["GroepNaam"];
+                                groep = new Groep(groepNaam);
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Fout bij het ophalen van de groep: {ex.Message}");
+            }
+
+            return groep;
         }
     }
 }

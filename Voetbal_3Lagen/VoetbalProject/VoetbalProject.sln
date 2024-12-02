@@ -11,8 +11,6 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "VoetbalProject.Domain", "Vo
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "VoetbalProject.Persistence", "VoetbalProject.Persistence\VoetbalProject.Persistence.csproj", "{3C40953D-2DD1-418F-86C8-619DC1C64022}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XunitTests", "XunitTests\XunitTests.csproj", "{9CCB856A-0D28-4F59-BAA5-AF855D68E78E}"
-EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -35,10 +33,6 @@ Global
 		{3C40953D-2DD1-418F-86C8-619DC1C64022}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3C40953D-2DD1-418F-86C8-619DC1C64022}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3C40953D-2DD1-418F-86C8-619DC1C64022}.Release|Any CPU.Build.0 = Release|Any CPU
-		{9CCB856A-0D28-4F59-BAA5-AF855D68E78E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{9CCB856A-0D28-4F59-BAA5-AF855D68E78E}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{9CCB856A-0D28-4F59-BAA5-AF855D68E78E}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{9CCB856A-0D28-4F59-BAA5-AF855D68E78E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

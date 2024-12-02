@@ -13,12 +13,9 @@ namespace VoetbalProject.Domain.Models
 
         public string GroepNaam { get => groepNaam; set => groepNaam = value; }
 
-        public List<Speler> Spelers { get => _spelers; set => _spelers = value; }
-
-        public Groep(string groepNaam, List<Speler> spelers)
+        public Groep(string groepNaam)
         {
             GroepNaam = groepNaam;
-            Spelers = spelers;
         }
 
         public override string? ToString()

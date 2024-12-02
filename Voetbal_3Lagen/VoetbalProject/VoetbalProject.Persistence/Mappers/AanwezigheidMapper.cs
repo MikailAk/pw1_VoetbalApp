@@ -1,0 +1,97 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Data.SQLite;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using VoetbalProject.Domain.Models;
+
+namespace VoetbalProject.Persistence.Mappers
+{
+    internal class AanwezigheidMapper
+    {
+        private const string _tableName = "Aanwezigheid";
+        private static readonly string _connectionString = DbInfo.ConnectionString;
+
+        public Dictionary<Speler, string> GetAanwezighedenByTrainingId(long trainingId)
+        {
+            Dictionary<Speler, string> aanwezigheden = new();
+
+            try
+            {
+                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    string query = $@"
+                    SELECT s.Id, s.Voornaam, s.Achternaam, s.RugNummer, a.Status
+                    FROM Aanwezigheid a
+                    INNER JOIN Speler s ON a.SpelerId = s.Id
+                    WHERE a.TrainingId = @TrainingId;";
+
+                    using (SQLiteCommand command = new SQLiteCommand(query, connection))
+                    {
+                        command.Parameters.AddWithValue("@TrainingId", trainingId);
+
+                        using (SQLiteDataReader reader = command.ExecuteReader())
+                        {
+                            if (reader.HasRows)
+                            {
+                                while (reader.Read())
+                                {
+                                    int spelerId = (int)(long)reader["Id"];
+                                    string voornaam = (string)reader["Voornaam"];
+                                    string achternaam = (string)reader["Achternaam"];
+                                    int rugNummer = (int)(long)reader["RugNummer"];
+                                    string status = (string)reader["Status"];
+
+                                    Speler speler = new Speler(spelerId, voornaam, achternaam, rugNummer);
+                                    aanwezigheden[speler] = status;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Fout bij het ophalen van aanwezigheden: {ex.Message}");
+            }
+
+            return aanwezigheden;
+        }
+
+        public void AddAanwezigheden(long trainingId, Dictionary<Speler, string> aanwezigheden)
+        {
+            try
+            {
+                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                {
+                    connection.Open();
+                    foreach (var aanwezigheid in aanwezigheden)
+                    {
+                        Speler speler = aanwezigheid.Key;
+                        string status = aanwezigheid.Value;
+
+                        string aanwezigheidQuery = @"
+                        INSERT INTO Aanwezigheid (TrainingId, SpelerId, Status) 
+                        VALUES (@TrainingId, @SpelerId, @Status);";
+
+                        using (SQLiteCommand aanwezigheidCommand = new SQLiteCommand(aanwezigheidQuery, connection))
+                        {
+                            aanwezigheidCommand.Parameters.AddWithValue("@TrainingId", trainingId);
+                            aanwezigheidCommand.Parameters.AddWithValue("@SpelerId", speler.Id);
+                            aanwezigheidCommand.Parameters.AddWithValue("@Status", status);
+
+                            aanwezigheidCommand.ExecuteNonQuery();
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Fout bij het toevoegen van de aanwezigheden: {ex.Message}");
+            }
+        }
+    }
+}

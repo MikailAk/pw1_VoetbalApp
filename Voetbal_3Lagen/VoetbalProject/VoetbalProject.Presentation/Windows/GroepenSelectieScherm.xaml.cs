@@ -31,10 +31,12 @@ namespace VoetbalProject.Presentation.Windows
         {
             if (sender is ListBox list && list.SelectedItem != null)
             {
-                string selectedGroupString = list.SelectedItem.ToString();
-                Groep group = new(selectedGroupString, UseDomainManager._manager.GetAllPlayersByGroepString(selectedGroupString));
-                GeselecteerdeGroepClass.CurrentGroup = group;
-                SchermManager.GoToHomeScherm(this);
+                if (list.SelectedItem is Groep selectedGroup)
+                {
+                    Groep group = new(selectedGroup.GroepNaam);
+                    GeselecteerdeGroepClass.CurrentGroup = group;
+                    SchermManager.GoToHomeScherm(this);
+                }
             }
         }
     }

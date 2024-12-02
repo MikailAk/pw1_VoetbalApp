@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data.SQLite;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -10,6 +11,11 @@ namespace VoetbalProject.Persistence.Mappers
 {
     public class TrainingMapper : ITrainingRepository
     {
+        private const string _tableName = "Training";
+        private static readonly string _connectionString = DbInfo.ConnectionString;
+        private AanwezigheidMapper _aanwezigheidMapper = new AanwezigheidMapper();
+        private GroepMapper _groepMapper = new GroepMapper();
+
         public List<Training> GetAllTraining()
         {
             return TijdelijkeData.trainingList;
@@ -17,15 +23,107 @@ namespace VoetbalProject.Persistence.Mappers
 
         public void AddNewTraining(Training training)
         {
-            TijdelijkeData.AddNewTraining(training);
+            try
+            {
+                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    // Query om de training in de Training tabel in te voegen
+                    string query = $@"
+                    INSERT INTO {_tableName} (TrainingDatum, ThemaNaam, GroepId) 
+                    VALUES (@TrainingDatum, 
+                    @ThemaNaam, 
+                    (SELECT Id FROM Groep WHERE GroepNaam = @GroepNaam));";
+
+                    using (SQLiteCommand command = new SQLiteCommand(query, connection))
+                    {
+                        command.Parameters.AddWithValue("@TrainingDatum", training.TrainingDatum.ToString("yyyy-MM-dd"));
+                        command.Parameters.AddWithValue("@ThemaNaam", training.Thema);
+                        command.Parameters.AddWithValue("@GroepNaam", training.Groep.GroepNaam);
+
+                        // Voer de query uit om de training toe te voegen
+                        command.ExecuteNonQuery();
+                    }
+
+                    // Haal de laatst toegevoegde Id op (deze is automatisch gegenereerd)
+                    string idQuery = "SELECT last_insert_rowid();";
+                    long trainingId;
+                    using (SQLiteCommand idCommand = new SQLiteCommand(idQuery, connection))
+                    {
+                        trainingId = (long)idCommand.ExecuteScalar(); // Haal de Id op
+                    }
+
+                    // Nu kunnen we de aanwezigheid toevoegen met de juiste Id
+                    _aanwezigheidMapper.AddAanwezigheden(trainingId, training.AanwezigHeden);
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Fout bij het toevoegen van de training: {ex.Message}");
+            }
         }
 
-        public List<Training> GetAllTrainingByGroup(Groep groep)
+
+        public List<Training> GetAllTrainingByGroup(Groep group)
         {
-            // Filter de trainingList op basis van de groepnaam
-            return TijdelijkeData.trainingList
-                .Where(training => training.Groep.GroepNaam == groep.GroepNaam)
-                .ToList();
+            List<Training> result = new List<Training>();
+
+            try
+            {
+                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    // Query om trainingen op te halen voor de opgegeven groep, met ThemaNaam als string
+                    string query = $@"
+                    SELECT t.Id, t.TrainingDatum, t.ThemaNaam, t.GroepId
+                    FROM {_tableName} t
+                    INNER JOIN Groep g ON t.GroepId = g.Id
+                    WHERE g.GroepNaam = @GroepNaam";
+
+                    using (SQLiteCommand command = new SQLiteCommand(query, connection))
+                    {
+                        command.Parameters.AddWithValue("@GroepNaam", group.GroepNaam);
+
+                        using (SQLiteDataReader reader = command.ExecuteReader())
+                        {
+                            while (reader.Read())
+                            {
+                                long id = (long)reader["Id"];
+                                DateOnly trainingDatum = DateOnly.Parse((string)reader["TrainingDatum"]); // Aangepast naar DateOnly
+                                string themaNaam = (string)reader["ThemaNaam"];
+                                long groepId = (long)reader["GroepId"]; // Gebruik long in plaats van int
+
+                                // Haal de aanwezigheid op voor deze training
+                                var aanwezigheden = _aanwezigheidMapper.GetAanwezighedenByTrainingId(id);
+
+                                // Haal de Groep op met het groepId
+                                Groep groep = _groepMapper.GetGroepById(groepId);
+
+                                // Maak een Training object met de opgehaalde gegevens, de aanwezigheid en de groep
+                                Training training = new Training(id, trainingDatum, themaNaam, aanwezigheden, groep);
+
+                                // Voeg de training toe aan de result lijst
+                                result.Add(training);
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Fout bij het ophalen van trainingen voor de groep: {ex.Message}");
+            }
+
+            return result;
         }
+
+
+
+
+
+
+
     }
 }

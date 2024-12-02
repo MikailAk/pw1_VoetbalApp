@@ -9,8 +9,7 @@ namespace VoetbalProject.Domain.Repositories
 {
     public interface ISpelerRepository
     {
-        void AddNewPlayer(Speler speler);
+        void AddSpeler(Speler speler);
         List<Speler> GetAllPlayerByGroup(Groep group);
-        List<Speler> GetAllPlayerByGroupString(string group);
     }
 }

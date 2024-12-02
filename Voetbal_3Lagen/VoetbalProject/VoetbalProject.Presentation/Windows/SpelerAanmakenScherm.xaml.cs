@@ -33,7 +33,7 @@ namespace VoetbalProject.Presentation.Windows
             if (!string.IsNullOrWhiteSpace(ingegevenVoornaam) && int.TryParse(IngegevenRugnummer.Text, out ingegevenRugnummer))
             {
                 Speler nieuweSpeler = new Speler(-1, ingegevenVoornaam, ingegevenAchternaam, ingegevenRugnummer);
-                UseDomainManager._manager.AddNieuweSpeler(nieuweSpeler);
+                UseDomainManager._manager.AddSpeler(nieuweSpeler);
                 MessageBox.Show("Speler was aangemaakt", "Success", MessageBoxButton.OK, MessageBoxImage.Information);
                 this.Close();
             }

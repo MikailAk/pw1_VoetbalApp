@@ -85,8 +85,8 @@ namespace VoetbalProject.Presentation.Windows
         }
         private void SavePlayerAanwezighedenButton(object sender, RoutedEventArgs e)
         {
-            Thema thema = new("addedThema");
-            Training training = new(1, _trainingDatum, thema, _aanwezigheden, GeselecteerdeGroepClass.CurrentGroup);
+            string testThema = "TestThema";
+            Training training = new(_trainingDatum, testThema, _aanwezigheden, GeselecteerdeGroepClass.CurrentGroup);
             UseDomainManager._manager.VoegNieuweTrainingToe(training);
             SchermManager.GoToHomeScherm(this);
         }

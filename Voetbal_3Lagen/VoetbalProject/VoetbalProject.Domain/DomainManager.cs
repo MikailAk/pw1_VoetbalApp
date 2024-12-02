@@ -27,14 +27,9 @@ namespace VoetbalProject.Domain
             return _spelerRepository.GetAllPlayerByGroup(groep);
         }
 
-        public List<Speler> GetAllPlayersByGroepString(string groepString)
+        public void AddSpeler(Speler speler)
         {
-            return _spelerRepository.GetAllPlayerByGroupString(groepString);
-        }
-
-        public void AddNieuweSpeler(Speler speler)
-        {
-             _spelerRepository.AddNewPlayer(speler);
+             _spelerRepository.AddSpeler(speler);
         }
 
         public List<Training> GetAlleTrainingen()

@@ -16,9 +16,7 @@ namespace VoetbalProject.Persistence
         static List<Speler> spelerList3 = new();
         public static List<Groep> groepen = new List<Groep>();
 
-        public static Groep U18 = new("U18", spelerList1);
-        public static Groep U13 = new("U13", spelerList2);
-        public static Groep U11 = new("U11", spelerList3);
+
 
         static TijdelijkeData()
         {
@@ -63,10 +61,6 @@ namespace VoetbalProject.Persistence
             Thema thema1 = new("verdedeging");
             Thema thema2 = new("aanval");
             Thema thema3 = new("those who know");
-
-            groepen.Add(U18);
-            groepen.Add(U13);
-            groepen.Add(U11);
 
 
             // Aanwezigheden instellen voor trainingen
