@@ -64,13 +64,14 @@ namespace VoetbalProject.Presentation.Windows
                 if (radioButton != null && radioButton.DataContext is Speler speler)
                 {
                     _selectedSpeler = speler;
-                    bool? SuccesfullyCLickedOnSave = SchermManager.OpenAfwezigheidDialog(this, speler);
+                    AfwezigheidScherm afwezigheidScherm = new();
+                    bool? SuccesfullyCLickedOnSave = SchermManager.OpenAfwezigheidDialog(this, speler, afwezigheidScherm);
 
                     if (SuccesfullyCLickedOnSave == true)
                     {
                         if (_aanwezigheden.ContainsKey(speler))
                         {
-                            _aanwezigheden[speler] = "Afwezig"; // Speler afwezug zetten
+                            _aanwezigheden[speler] = afwezigheidScherm.AfwezigheidReden; // Speler afewezig zetten met reden
                         }
                         this.Show();
                     }

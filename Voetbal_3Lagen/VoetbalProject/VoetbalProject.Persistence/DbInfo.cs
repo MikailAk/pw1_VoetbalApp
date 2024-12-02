@@ -26,13 +26,6 @@ namespace VoetbalProject.Persistence
 
             // Bouw het volledige pad op basis van de huidige directory
             DatabasePath = Path.Combine(Environment.CurrentDirectory, databaseFolder, databaseName);
-
-            // Controleer of de map bestaat; maak deze aan indien nodig
-            string folderPath = Path.GetDirectoryName(DatabasePath);
-            if (!Directory.Exists(folderPath))
-            {
-                Directory.CreateDirectory(folderPath);
-            }
         }
     }
 }

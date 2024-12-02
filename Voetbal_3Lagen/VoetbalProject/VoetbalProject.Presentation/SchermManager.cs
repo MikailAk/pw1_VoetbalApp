@@ -34,9 +34,6 @@ namespace VoetbalProject.Presentation
                 case "DatumTrainingScherm":
                     GoToDatumTrainingScherm(huidigeScherm);
                     break;
-                case "nog niks":
-                    throw new Exception("Nog geen volgend scherm");
-                    break;
                 default:
                     throw new ArgumentOutOfRangeException("Ongeldige scherm");
             }
@@ -130,13 +127,10 @@ namespace VoetbalProject.Presentation
             return resultaat; // Geeft true, false of null terug afhankelijk van de dialoogresultaat
         }
 
-        public static bool? OpenAfwezigheidDialog(Window huidigeScherm, Speler speler)
+        public static bool? OpenAfwezigheidDialog(Window huidigeScherm, Speler speler, AfwezigheidScherm afwezigheidScherm)
         {
-            AfwezigheidScherm afwezigheidScherm = new AfwezigheidScherm
-            {
-                Left = huidigeScherm.Left,
-                Top = huidigeScherm.Top
-            };
+            afwezigheidScherm.Left = huidigeScherm.Left;
+            afwezigheidScherm.Top = huidigeScherm.Top;
 
             afwezigheidScherm.SelectedPlayerText.Text = speler.ToString();
             huidigeScherm.Hide(); // Verberg de huidige window

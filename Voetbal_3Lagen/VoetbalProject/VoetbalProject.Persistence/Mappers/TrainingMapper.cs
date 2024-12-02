@@ -16,11 +16,6 @@ namespace VoetbalProject.Persistence.Mappers
         private AanwezigheidMapper _aanwezigheidMapper = new AanwezigheidMapper();
         private GroepMapper _groepMapper = new GroepMapper();
 
-        public List<Training> GetAllTraining()
-        {
-            return TijdelijkeData.trainingList;
-        }
-
         public void AddNewTraining(Training training)
         {
             try
@@ -47,6 +42,7 @@ namespace VoetbalProject.Persistence.Mappers
                     }
 
                     // Haal de laatst toegevoegde Id op (deze is automatisch gegenereerd)
+                    //we doen dit omdat de id pas auto generate word als hij in de database zit
                     string idQuery = "SELECT last_insert_rowid();";
                     long trainingId;
                     using (SQLiteCommand idCommand = new SQLiteCommand(idQuery, connection))
@@ -96,15 +92,13 @@ namespace VoetbalProject.Persistence.Mappers
                                 long groepId = (long)reader["GroepId"]; // Gebruik long in plaats van int
 
                                 // Haal de aanwezigheid op voor deze training
-                                var aanwezigheden = _aanwezigheidMapper.GetAanwezighedenByTrainingId(id);
+                                Dictionary<Speler, string> aanwezigheden = _aanwezigheidMapper.GetAanwezighedenByTrainingId(id);
 
                                 // Haal de Groep op met het groepId
                                 Groep groep = _groepMapper.GetGroepById(groepId);
 
                                 // Maak een Training object met de opgehaalde gegevens, de aanwezigheid en de groep
                                 Training training = new Training(id, trainingDatum, themaNaam, aanwezigheden, groep);
-
-                                // Voeg de training toe aan de result lijst
                                 result.Add(training);
                             }
                         }
@@ -115,15 +109,7 @@ namespace VoetbalProject.Persistence.Mappers
             {
                 throw new Exception($"Fout bij het ophalen van trainingen voor de groep: {ex.Message}");
             }
-
             return result;
         }
-
-
-
-
-
-
-
     }
 }

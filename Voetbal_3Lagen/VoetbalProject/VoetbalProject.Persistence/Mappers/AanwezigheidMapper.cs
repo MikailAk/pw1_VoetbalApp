@@ -13,10 +13,10 @@ namespace VoetbalProject.Persistence.Mappers
         private const string _tableName = "Aanwezigheid";
         private static readonly string _connectionString = DbInfo.ConnectionString;
 
+        //deze method word gebruikt om de dictonaries te maken met de info dat je krijgt uit de databank
         public Dictionary<Speler, string> GetAanwezighedenByTrainingId(long trainingId)
         {
             Dictionary<Speler, string> aanwezigheden = new();
-
             try
             {
                 using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
@@ -61,6 +61,7 @@ namespace VoetbalProject.Persistence.Mappers
             return aanwezigheden;
         }
 
+        //deze method word gebruikt om de dictonaries te maken voor de traingen als het in databank moet ge add worden
         public void AddAanwezigheden(long trainingId, Dictionary<Speler, string> aanwezigheden)
         {
             try
@@ -68,7 +69,7 @@ namespace VoetbalProject.Persistence.Mappers
                 using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
                 {
                     connection.Open();
-                    foreach (var aanwezigheid in aanwezigheden)
+                    foreach (KeyValuePair<Speler, string> aanwezigheid in aanwezigheden)
                     {
                         Speler speler = aanwezigheid.Key;
                         string status = aanwezigheid.Value;

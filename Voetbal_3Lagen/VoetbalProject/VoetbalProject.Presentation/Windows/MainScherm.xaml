@@ -56,6 +56,6 @@
             </ListBox.ItemTemplate>
         </ListBox>
 
-        <Button Grid.Row="3" Content="Save" FontSize="15" Background="LimeGreen" Foreground="White" Click="SavePlayerAanwezighedenButton"/>
+        <Button Grid.Row="3" Content="Opslaan" FontSize="15" Background="LimeGreen" Foreground="White" Click="SavePlayerAanwezighedenButton"/>
     </Grid>
 </Window>

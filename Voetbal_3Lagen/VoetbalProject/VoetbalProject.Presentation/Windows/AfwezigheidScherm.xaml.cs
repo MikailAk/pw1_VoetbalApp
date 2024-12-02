@@ -19,18 +19,34 @@ namespace VoetbalProject.Presentation.Windows
     /// </summary>
     public partial class AfwezigheidScherm : Window
     {
+        public string AfwezigheidReden { get; set; }
         public AfwezigheidScherm()
         {
             InitializeComponent();
         }
 
-        private void RadioButton_Checked(object sender, RoutedEventArgs e)
+        private void RedenButtonSelected(object sender, RoutedEventArgs e)
+        {
+            if (sender is RadioButton radioButton)
+            {
+                AfwezigheidReden = radioButton.Tag.ToString();
+                SaveButton.IsEnabled = true;
+                OtherTextBox.IsEnabled = false;
+                OtherTextBox.Text = ""; // tekst van overige reden leegmaken
+            } 
+        }
+        private void OtherButtonSelected(object sender, RoutedEventArgs e)
         {
             SaveButton.IsEnabled = true;
+            OtherTextBox.IsEnabled = true;
         }
 
         private void SaveButtonClicked(object sender, RoutedEventArgs e)
         {
+            if (OtherTextBox.IsEnabled)
+            {
+                AfwezigheidReden = OtherTextBox.Text;
+            }
             this.DialogResult = true;
             this.Close();
         }

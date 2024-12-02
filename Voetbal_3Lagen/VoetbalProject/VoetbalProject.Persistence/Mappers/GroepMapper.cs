@@ -86,7 +86,6 @@ namespace VoetbalProject.Persistence.Mappers
             {
                 throw new Exception($"Fout bij het ophalen van de groep: {ex.Message}");
             }
-
             return groep;
         }
     }

@@ -20,22 +20,28 @@
 
             <Grid>
                 <Grid.RowDefinitions>
-                    <RowDefinition Height="25*"/>
-                    <RowDefinition Height="25*"/>
-                    <RowDefinition Height="25*"/>
-                    <RowDefinition Height="25*"/>
+                    <RowDefinition Height="20*"/>
+                    <RowDefinition Height="20*"/>
+                    <RowDefinition Height="20*"/>
+                    <RowDefinition Height="20*"/>
+                    <RowDefinition Height="20*"/>
                     <RowDefinition Height="auto"/>
                 </Grid.RowDefinitions>
-                <TextBlock Grid.Row="0" Margin="0,7,0,35"  >Ziekte</TextBlock>
-                <RadioButton GroupName="1" VerticalAlignment="Center" Grid.Row="0" Margin="300,0,0,35" Checked="RadioButton_Checked"/>
-                <TextBlock Grid.Row="1"  Margin="0,7,0,35">Blessure</TextBlock>
-                <RadioButton GroupName="1" Grid.Row="1" VerticalAlignment="Center"  Margin="300,0,0,35" Checked="RadioButton_Checked"/>
-                <TextBlock Grid.Row="2" Margin="0,7,0,35">Dokter Afspraak</TextBlock>
-                <RadioButton GroupName="1" Grid.Row="2" VerticalAlignment="Center"  Margin="300,0,0,35" Checked="RadioButton_Checked"/>
-                <TextBlock Grid.Row="3" Margin="0,7,0,10">Overige</TextBlock>
+                <TextBlock Grid.Row="0" Margin="0,15,0,35"  >Geen reden</TextBlock>
+                <RadioButton GroupName="1" VerticalAlignment="Center" Grid.Row="0" Margin="300,15,0,35" Checked="RedenButtonSelected" Tag="Geen Reden"/>
 
-                <RadioButton  GroupName="1" Grid.Row="3" VerticalAlignment="Center"  Margin="300,0,0,35" Checked="RadioButton_Checked"/>
-                <TextBox Name="OtherTextBox" Grid.Row="5" Height="215" FontSize="20" MaxWidth="320" AcceptsReturn="True"/>
+                <TextBlock Grid.Row="1" Margin="0,7,0,35"  >Ziekte</TextBlock>
+                <RadioButton GroupName="1" VerticalAlignment="Center" Grid.Row="1" Margin="300,0,0,35" Checked="RedenButtonSelected" Tag="Ziekte"/>
+                
+                <TextBlock Grid.Row="2"  Margin="0,7,0,35">Blessure</TextBlock>
+                <RadioButton GroupName="1" Grid.Row="2" VerticalAlignment="Center"  Margin="300,0,0,35" Checked="RedenButtonSelected" Tag="Blessure"/>
+                
+                <TextBlock Grid.Row="3" Margin="0,7,0,35">Dokter Afspraak</TextBlock>
+                <RadioButton GroupName="1" Grid.Row="3" VerticalAlignment="Center"  Margin="300,0,0,35" Checked="RedenButtonSelected" Tag="Dokter Afspraak"/>
+                
+                <TextBlock Grid.Row="4" Margin="0,7,0,10">Overige</TextBlock>
+                <RadioButton  GroupName="1" Grid.Row="4" VerticalAlignment="Center"  Margin="300,0,0,35" Checked="OtherButtonSelected"/>
+                <TextBox Name="OtherTextBox" Grid.Row="5" Height="150" FontSize="20" MaxWidth="320" AcceptsReturn="True" IsEnabled="False"/>
             </Grid>
 
         </ListBox>

@@ -14,10 +14,7 @@ namespace VoetbalProject.Persistence.Mappers
 {
     public class SpelerMapper : ISpelerRepository
     {
-        public List<Speler> Spelers = new();
-
         private const string _tableName = "Speler";
-        private const string _groupTableName = "Groep";
         private static readonly string _connectionString = DbInfo.ConnectionString;
 
         public List<Speler> GetAllPlayerByGroup(Groep group)
@@ -33,7 +30,7 @@ namespace VoetbalProject.Persistence.Mappers
                     string query = $@"
                     SELECT s.Id, s.Voornaam, s.Achternaam, s.RugNummer
                     FROM {_tableName} s
-                    INNER JOIN {_groupTableName} g ON s.GroepId = g.Id
+                    INNER JOIN Groep g ON s.GroepId = g.Id
                     WHERE g.GroepNaam = @GroepNaam;";
 
                     using (SQLiteCommand command = new SQLiteCommand(query, connection))
@@ -74,11 +71,10 @@ namespace VoetbalProject.Persistence.Mappers
                 using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
                 {
                     connection.Open();
-
                     string query = $@"
                     INSERT INTO {_tableName} (Voornaam, Achternaam, RugNummer, GroepId) 
                     VALUES (@Voornaam, @Achternaam, @RugNummer, 
-                    (SELECT Id FROM {_groupTableName} WHERE GroepNaam = @GroepNaam));";
+                    (SELECT Id FROM Groep WHERE GroepNaam = @GroepNaam));";
 
                     using (SQLiteCommand command = new SQLiteCommand(query, connection))
                     {

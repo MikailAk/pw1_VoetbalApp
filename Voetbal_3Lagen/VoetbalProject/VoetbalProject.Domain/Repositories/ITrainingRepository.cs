@@ -10,7 +10,6 @@ namespace VoetbalProject.Domain.Repositories
     public interface ITrainingRepository
     {
         void AddNewTraining(Training training);
-        List<Training> GetAllTraining();
         List<Training> GetAllTrainingByGroup(Groep groep);
     }
 }

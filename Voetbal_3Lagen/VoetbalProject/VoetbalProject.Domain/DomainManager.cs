@@ -32,11 +32,6 @@ namespace VoetbalProject.Domain
              _spelerRepository.AddSpeler(speler);
         }
 
-        public List<Training> GetAlleTrainingen()
-        {
-            return _trainingRepository.GetAllTraining();
-        }
-
         public void VoegNieuweTrainingToe(Training training)
         {
             _trainingRepository.AddNewTraining(training);
@@ -46,8 +41,5 @@ namespace VoetbalProject.Domain
         {
             return _trainingRepository.GetAllTrainingByGroup(groep);
         }
-
-
-
     }
 }
