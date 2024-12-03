@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP
 
-91771115761
+10399301637
 
-15269092814
+16-319034307
 199-1354213196
-Windows\AfwezigheidScherm.xaml;Windows\DatumTrainingScherm.xaml;Windows\GroepenSelectieScherm.xaml;Windows\HomeScherm.xaml;Windows\MainScherm.xaml;Windows\OverzichtScherm.xaml;Windows\OverzichtSpelersScherm.xaml;Windows\SpelerAanmakenScherm.xaml;Windows\SpelerScherm.xaml;
+Windows\AfwezigheidScherm.xaml;Windows\DatumTrainingScherm.xaml;Windows\GroepenSelectieScherm.xaml;Windows\HomeScherm.xaml;Windows\MainScherm.xaml;Windows\OverzichtScherm.xaml;Windows\OverzichtSpelersScherm.xaml;Windows\SpelerAanmakenScherm.xaml;Windows\SpelerScherm.xaml;Windows\ThemaSelectieScherm.xaml;
 
-False
+True
 

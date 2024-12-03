@@ -99,6 +99,16 @@ namespace VoetbalProject.Presentation
             huidigeScherm.Close();
         }
 
+        public static void GoToThemaScherm(Window huidigeScherm, string geformateerdeTijd)
+        {
+            ThemaSelectieScherm themaScherm = new ThemaSelectieScherm(geformateerdeTijd);
+            themaScherm.Left = huidigeScherm.Left;
+            themaScherm.Top = huidigeScherm.Top;
+            themaScherm.Show();
+            huidigeScherm.Close();
+        }
+
+
         public static void GoToOverzichtSpelersWindow(Window huidigeScherm, Dictionary<Speler, string> SpelerAanwezigheden)
         {
             OverzichtSpelersScherm overzichtSpelersScherm = new OverzichtSpelersScherm(SpelerAanwezigheden);

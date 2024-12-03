@@ -24,16 +24,17 @@
                 <ColumnDefinition Width="25*"/>
             </Grid.ColumnDefinitions>
 
-            <Button x:Name="HomeButton" Content="Home" Background="LimeGreen" Grid.Column="0" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="NavigateToNextWindow" Tag="HomeScherm" />
-            <Button Content="Overzicht" Background="LimeGreen" Grid.Column="1" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="NavigateToNextWindow" Tag="OverzichtScherm" />
-            <Button Content="Spelers" Background="LimeGreen" Grid.Column="2" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="NavigateToNextWindow" Tag="SpelerScherm" />
-            <Button Content="Export" Background="LimeGreen" Grid.Column="3" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17"/>
+            <Button x:Name="HomeButton" Content="Home" Background="ForestGreen" Grid.Column="0" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="NavigateToNextWindow" Tag="HomeScherm" />
+            <Button Content="Overzicht" Background="ForestGreen" Grid.Column="1" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="NavigateToNextWindow" Tag="OverzichtScherm" />
+            <Button Content="Spelers" Background="ForestGreen" Grid.Column="2" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="NavigateToNextWindow" Tag="SpelerScherm" />
+            <Button Content="Export" Background="ForestGreen" Grid.Column="3" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17"/>
         </Grid>
 
-        <!--  Datum en group -->
+        <!--  Datum en group en titel-->
         <Grid Background="Beige" Grid.Row="1">
             <TextBlock Text="U18" FontFamily="Verdana" FontStyle="Italic" Margin="3" Name="GroupName"/>
-            <TextBlock Name="DatumText" Text="Datum" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="25" FontWeight="DemiBold" FontFamily="Verdana"/>
+            <TextBlock Text="Thema" FontSize="25" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,8,0,0" />
+            <TextBlock Name="DatumText" FontFamily="Verdana" Text="Datum" FontStyle="Italic" Margin="3,3,7,3" HorizontalAlignment="Right" />
         </Grid>
 
 
@@ -56,6 +57,6 @@
             </ListBox.ItemTemplate>
         </ListBox>
 
-        <Button Grid.Row="3" Content="Opslaan" FontSize="15" Background="LimeGreen" Foreground="White" Click="SavePlayerAanwezighedenButton"/>
+        <Button Grid.Row="3" Content="Opslaan" FontSize="15" Background="ForestGreen" Foreground="White" Click="SavePlayerAanwezighedenButton"/>
     </Grid>
 </Window>

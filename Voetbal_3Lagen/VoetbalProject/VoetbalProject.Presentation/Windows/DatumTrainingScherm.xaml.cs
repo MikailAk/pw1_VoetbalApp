@@ -34,7 +34,7 @@ namespace VoetbalProject.Presentation.Windows
                 if (time != null)
                 {
                     string formattedTime = time.Value.ToString("dd-MM-yyyy"); //formatteerd de string in dag/maand/jaar formaat
-                    SchermManager.GoToMainWindow(this, formattedTime);
+                    SchermManager.GoToThemaScherm(this, formattedTime);
                 }
             }
         }

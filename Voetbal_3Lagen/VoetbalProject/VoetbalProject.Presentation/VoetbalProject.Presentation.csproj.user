@@ -29,6 +29,9 @@
     <Compile Update="Windows\SpelerScherm.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Update="Windows\ThemaSelectieScherm.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
     <Page Update="Windows\AfwezigheidScherm.xaml">
@@ -56,6 +59,9 @@
       <SubType>Designer</SubType>
     </Page>
     <Page Update="Windows\SpelerScherm.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Windows\ThemaSelectieScherm.xaml">
       <SubType>Designer</SubType>
     </Page>
   </ItemGroup>
