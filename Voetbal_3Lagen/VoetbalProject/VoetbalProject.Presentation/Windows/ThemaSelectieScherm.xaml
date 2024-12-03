@@ -85,6 +85,6 @@
             <TextBox Padding="10" Margin="20,5,20,0" MaxWidth="320" AcceptsReturn="True" GotFocus="UserSelectesTextBox" SelectionChanged="CheckOfUserInputNietLeegIs" Name="OtherTextBox" />
         </StackPanel>
 
-        <Button Grid.Row="3" Name="VolgendeButton" Content="Volgende" FontSize="15" Background="ForestGreen" Foreground="White" IsEnabled="False"/>
+        <Button Grid.Row="3" Name="VolgendeButton" Content="Volgende" FontSize="15" Background="ForestGreen" Foreground="White" IsEnabled="False" Click="VolgendeButtonClicked"/>
     </Grid>
 </Window>

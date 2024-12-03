@@ -24,7 +24,8 @@ namespace VoetbalProject.Presentation.Windows
         private Dictionary<Speler, string> _aanwezigheden = new();
         private DateOnly _trainingDatum;
         private Speler _selectedSpeler;
-        public MainScherm(string formattedTime)
+        private string _thema = "Geen thema";
+        public MainScherm(string formattedTime,string thema)
         {
             InitializeComponent();
             List<Speler> spelers = UseDomainManager._manager.GetAllSpelersByGroep(GeselecteerdeGroepClass.CurrentGroup);
@@ -32,6 +33,8 @@ namespace VoetbalProject.Presentation.Windows
             _trainingDatum = DateOnly.FromDateTime(DateTime.Parse(formattedTime));
             DatumText.Text = formattedTime;
             GroupName.Text = GeselecteerdeGroepClass.CurrentGroup.GroepNaam;
+            ThemaText.Text = thema;
+            _thema = thema;
 
             foreach (Speler speler in spelers)
             {
@@ -86,8 +89,7 @@ namespace VoetbalProject.Presentation.Windows
         }
         private void SavePlayerAanwezighedenButton(object sender, RoutedEventArgs e)
         {
-            string testThema = "TestThema";
-            Training training = new(_trainingDatum, testThema, _aanwezigheden, GeselecteerdeGroepClass.CurrentGroup);
+            Training training = new(_trainingDatum, _thema, _aanwezigheden, GeselecteerdeGroepClass.CurrentGroup);
             UseDomainManager._manager.VoegNieuweTrainingToe(training);
             SchermManager.GoToHomeScherm(this);
         }

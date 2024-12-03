@@ -39,8 +39,8 @@ namespace VoetbalProject.Presentation.Windows
             }
         }
 
-        private void ThemaButtonClicked(object sender, RoutedEventArgs e)
-        {
+        private void ThemaButtonClicked(object sender, RoutedEventArgs e)  // hier gebruiken we de ChangeButtonStyle als er op een button wordt geklikt
+        {                                                                  // en we passen de thema string aan naar de content van de button en zetten de andere textbox leeg
             if (sender is Button button)
             {
                 ChangeButtonStyle(button);
@@ -53,23 +53,23 @@ namespace VoetbalProject.Presentation.Windows
             }
         }
 
-        private void UserSelectesTextBox(object sender, RoutedEventArgs e)
-        {
+        private void UserSelectesTextBox(object sender, RoutedEventArgs e) 
+        {                                                                   
             if (sender is TextBox textBox)
             {
                 ChangeButtonStyle(null); 
-                _thema = textBox.Text;
                 VolgendeButton.IsEnabled = false;
             }
         }
 
-        private void CheckOfUserInputNietLeegIs(object sender, RoutedEventArgs e)
+        private void CheckOfUserInputNietLeegIs(object sender, RoutedEventArgs e) //checken of de textbox niet leeg is
         {
             if (sender is TextBox textBox)
             {
                 if (textBox.Text.Length > 0)
                 {
                     VolgendeButton.IsEnabled = true;
+                    _thema = textBox.Text; // we passen de thema string aan naar de text in de textbox
                 }
                 else
                 {
@@ -78,8 +78,8 @@ namespace VoetbalProject.Presentation.Windows
             }
         }
 
-        private void ChangeButtonStyle(Button button)
-        {
+        private void ChangeButtonStyle(Button button) // Als er op een thema button wordt geklikt wordt de button groen en de vorige button weer grijs
+        {                                             // behalve bij de grijze button
             if (_previousButton != null)
             {
                 if (_previousButton.Content.ToString() == "Geen thema")
@@ -91,6 +91,11 @@ namespace VoetbalProject.Presentation.Windows
                     _previousButton.Background = Brushes.ForestGreen;
                 }
             }
+        }
+
+        private void VolgendeButtonClicked(object sender, RoutedEventArgs e)
+        {
+            SchermManager.GoToMainWindow(this, _formattedTime, _thema);
         }
     }
 }

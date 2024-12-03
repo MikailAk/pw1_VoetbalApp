@@ -90,9 +90,9 @@ namespace VoetbalProject.Presentation
             huidigeScherm.Close();
         }
 
-        public static void GoToMainWindow(Window huidigeScherm, string geformateerdeTijd)
+        public static void GoToMainWindow(Window huidigeScherm, string geformateerdeTijd, string thema)
         {
-            MainScherm mainScherm = new MainScherm(geformateerdeTijd);
+            MainScherm mainScherm = new MainScherm(geformateerdeTijd, thema);
             mainScherm.Left = huidigeScherm.Left;
             mainScherm.Top = huidigeScherm.Top;
             mainScherm.Show();
