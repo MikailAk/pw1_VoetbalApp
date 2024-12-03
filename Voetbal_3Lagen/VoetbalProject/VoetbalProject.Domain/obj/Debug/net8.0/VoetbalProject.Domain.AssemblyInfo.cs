@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VoetbalProject.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+90e7337d1b63b894ffdab984fe23a26386392d17")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ab2eee5cf4e47f4d8e0baa8e39fa227a0db15bb1")]
 [assembly: System.Reflection.AssemblyProductAttribute("VoetbalProject.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VoetbalProject.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -8,7 +8,6 @@ namespace VoetbalProject.Presentation
         {
             UseDomainManager._manager = domainManager;
             SchermManager.OpenGroepenSchermStartUp();
-
         }
 
     }
