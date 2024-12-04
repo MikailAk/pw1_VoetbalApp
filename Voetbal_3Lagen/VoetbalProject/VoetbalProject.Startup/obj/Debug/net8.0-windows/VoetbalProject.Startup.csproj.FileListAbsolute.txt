@@ -111,3 +111,17 @@ C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lag
 C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
 C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
 C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\EntityFramework.SqlServer.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\EntityFramework.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\System.Data.SQLite.EF6.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Startup\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
