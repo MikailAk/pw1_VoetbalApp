@@ -15,7 +15,7 @@
         
         <!-- Kalender, met Loaded-event -->
         <Viewbox Grid.Row="2" VerticalAlignment="Top">
-            <Calendar Name="TrainingCalendar" VerticalAlignment="Top" Background="GreenYellow" FontWeight="DemiBold" SelectedDatesChanged="Calendar_SelectedDatesChanged"/>
+            <Calendar Name="TrainingCalendar" VerticalAlignment="Top" Background="LimeGreen" FontWeight="DemiBold" SelectedDatesChanged="Calendar_SelectedDatesChanged"/>
         </Viewbox>
     </Grid>
 </Window>

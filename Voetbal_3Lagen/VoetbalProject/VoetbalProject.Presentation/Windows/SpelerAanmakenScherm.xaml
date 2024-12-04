@@ -25,6 +25,13 @@
         <TextBox Grid.Row="4" Name="IngegevenAchternaam" Margin="10" Padding="5"></TextBox>
         <Label Grid.Row="5" Content="Rugnummer" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center"></Label>
         <TextBox Grid.Row="6" Name="IngegevenRugnummer" Margin="10" Padding="5"></TextBox>
-        <Button Grid.Row="7" Content="Save" Name="SaveSpeler" Margin="10" Click="CreateSpeler"></Button>
+
+        <Button Grid.Row="7" Content="Save" Name="SaveSpeler" Margin="10" Click="CreateSpeler" Background="ForestGreen" Foreground="White">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="10"/>
+                </Style>
+            </Button.Resources>
+        </Button>
     </Grid>
 </Window>

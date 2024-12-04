@@ -18,6 +18,12 @@ namespace VoetbalProject.Presentation.Windows
     /// <summary>
     /// Interaction logic for OverzichtSpelersScherm.xaml
     /// </summary>
+    /// 
+
+    /*
+     * "Als trainer wil ik een eenvoudig overzicht hebben van de gegeven trainingen.Het overzicht moet bestaan uit de datum, 
+     * aantal spelers aanwezig en het eventuele thema van de training."
+     */
     public partial class OverzichtSpelersScherm : Window
     {
         public OverzichtSpelersScherm(Dictionary<Speler, string> SpelerAanwezigheden)

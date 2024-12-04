@@ -27,6 +27,11 @@ namespace VoetbalProject.Domain
             return _spelerRepository.GetAllPlayerByGroup(groep);
         }
 
+        public void UpdateSpeler(long oldSpelerId, Speler newSpeler)
+        {
+            _spelerRepository.UpdateSpeler(oldSpelerId, newSpeler);
+        }
+
         public void AddSpeler(Speler speler)
         {
              _spelerRepository.AddSpeler(speler);

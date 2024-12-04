@@ -137,6 +137,25 @@ namespace VoetbalProject.Presentation
             return resultaat; // Geeft true, false of null terug afhankelijk van de dialoogresultaat
         }
 
+        public static bool? GoToSpelerBewerkenScherm(Window huidigeScherm, Speler MeegegevenSpeler)
+        {
+            SpelerBewerkScherm spelerBewerkScherm = new SpelerBewerkScherm(MeegegevenSpeler)
+            {
+                Left = huidigeScherm.Left,
+                Top = huidigeScherm.Top
+            };
+
+            huidigeScherm.Hide(); // Verberg de huidige window
+            bool? resultaat = spelerBewerkScherm.ShowDialog();
+
+            if (resultaat != true)
+            {
+                huidigeScherm.Show(); // Laat de huidige window opnieuw zien als de dialoog wordt geannuleerd
+            }
+
+            return resultaat; // Geeft true, false of null terug afhankelijk van de dialoogresultaat
+        }
+
         public static bool? OpenAfwezigheidDialog(Window huidigeScherm, Speler speler, AfwezigheidScherm afwezigheidScherm)
         {
             afwezigheidScherm.Left = huidigeScherm.Left;

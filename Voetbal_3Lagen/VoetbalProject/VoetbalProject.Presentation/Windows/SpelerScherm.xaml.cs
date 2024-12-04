@@ -24,7 +24,9 @@ namespace VoetbalProject.Presentation.Windows
         {
             InitializeComponent();
 
-            SpelerDataGrid.ItemsSource = UseDomainManager._manager.GetAllSpelersByGroep(GeselecteerdeGroepClass.CurrentGroup);
+            List<Speler> spelers = UseDomainManager._manager.GetAllSpelersByGroep(GeselecteerdeGroepClass.CurrentGroup);
+            PlayerList.ItemsSource = spelers;
+            RugNummerList.ItemsSource = spelers;
         }
 
         private void NavigateToNextWindow(object sender, RoutedEventArgs e)
@@ -33,6 +35,36 @@ namespace VoetbalProject.Presentation.Windows
             {
                 SchermManager.NavigateToNextWindow(this, button.Tag as string);
             }
+        }
+
+        private void BewerkButtonClicked(object sender, RoutedEventArgs e)
+        {
+            if (PlayerList.SelectedItem is Speler speler && PlayerList.SelectedItem != null)
+            {
+                bool? isGelukt = SchermManager.GoToSpelerBewerkenScherm(this, speler);
+
+                if (isGelukt.Value) //value moet hier door de "?"
+                {
+                    PlayerList.ItemsSource = UseDomainManager._manager.GetAllSpelersByGroep(GeselecteerdeGroepClass.CurrentGroup); //refresh de playerlist
+                    RugNummerList.ItemsSource = UseDomainManager._manager.GetAllSpelersByGroep(GeselecteerdeGroepClass.CurrentGroup);
+                    this.Show();
+                    MessageBox.Show("Speler aanpassen succesvol!");
+                } else
+                {
+                    this.Show();
+                }
+            }
+        }
+
+        private void VerwijderButton_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void SpelerListBoxSelected(object sender, SelectionChangedEventArgs e)
+        {
+            BewerkButton.IsEnabled = true;
+            VerwijderButton.IsEnabled = true;
         }
     }
 }

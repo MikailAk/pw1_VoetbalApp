@@ -47,10 +47,10 @@
                             <ColumnDefinition Width="150"/>
                             <ColumnDefinition Width="1*"/>
                         </Grid.ColumnDefinitions>
-                        <TextBlock Text="{Binding}" Margin="5,10,0,0" Grid.Column="0"/>
+                        <TextBlock Text="{Binding}" Margin="5,10,0,0" Grid.Column="0"  FontFamily="Verdana" FontSize="15"/>
                         <StackPanel Orientation="Vertical" Margin="10,10,0,0" Grid.Column="1" >
-                            <RadioButton Content="Aanwezig" GroupName="{Binding Id}" Margin="5" FontSize="15" IsChecked="True" Checked="AanwezigheidsWindowClicked"/>
-                            <RadioButton Content="Afwezig" GroupName="{Binding Id}" Margin="5" FontSize="15" Checked="AfwezigheidsRadioButtonClicked" />
+                            <RadioButton Content="Aanwezig" GroupName="{Binding Id}" Margin="5" FontSize="15" IsChecked="True" Checked="AanwezigheidsWindowClicked"  FontFamily="Verdana" Foreground="ForestGreen"/>
+                            <RadioButton Content="Afwezig" GroupName="{Binding Id}" Margin="5" FontSize="15" Checked="AfwezigheidsRadioButtonClicked"  FontFamily="Verdana" Foreground="Red"/>
                         </StackPanel>
                     </Grid>
                 </DataTemplate>

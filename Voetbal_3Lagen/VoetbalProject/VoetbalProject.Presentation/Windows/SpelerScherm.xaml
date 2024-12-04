@@ -9,7 +9,8 @@
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="7*"/>
-            <RowDefinition Height="98*"/>
+            <RowDefinition Height="8*"/>
+            <RowDefinition Height="90*"/>
         </Grid.RowDefinitions>
 
         <!--  NavigatieBar -->
@@ -21,21 +22,69 @@
                 <ColumnDefinition Width="1*"/>
             </Grid.ColumnDefinitions>
 
-            <Button Content="Home" Background="LimeGreen" Grid.Column="0" FontFamily="Verdana" BorderThickness="0" Foreground="White"  FontSize="17" Click="NavigateToNextWindow" Tag="HomeScherm"/>
-            <Button Content="Overzicht" Background="LimeGreen" Grid.Column="1" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="NavigateToNextWindow" Tag="OverzichtScherm"/>
-            <Button Content="Spelers" Background="LimeGreen" Grid.Column="2" FontFamily="Verdana" BorderThickness="0" Foreground="Black" FontSize="17"/>
-            <Button Content="Export" Background="LimeGreen" Grid.Column="3" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17"/>
+            <Button Content="Home" Background="ForestGreen" Grid.Column="0" FontFamily="Verdana" BorderThickness="0" Foreground="White"  FontSize="17" Click="NavigateToNextWindow" Tag="HomeScherm"/>
+            <Button Content="Overzicht" Background="ForestGreen" Grid.Column="1" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="NavigateToNextWindow" Tag="OverzichtScherm"/>
+            <Button Content="Spelers" Background="ForestGreen" Grid.Column="2" FontFamily="Verdana" BorderThickness="0" Foreground="Black" FontSize="17"/>
+            <Button Content="Export" Background="ForestGreen" Grid.Column="3" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17"/>
+        </Grid>
+
+        <!--  Delete en bewerk buttons -->
+        <Grid Grid.Row="1" Background="Beige">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            
+            <Button Name="BewerkButton" IsEnabled="False" Grid.Column="0" Content="Bewerk" Margin="11" FontSize="18" FontFamily="Verdana" Foreground="White" Background="ForestGreen" Click="BewerkButtonClicked">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+
+            <Button Name="VerwijderButton" IsEnabled="False" Grid.Column="1" Content="Verwijder" Margin="11" FontSize="18" FontFamily="Verdana" Foreground="White" Background="ForestGreen" Click="VerwijderButton_Click">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
         </Grid>
 
         <!--  Info over Spelers -->
-        <DataGrid x:Name="SpelerDataGrid" AutoGenerateColumns="False" Grid.Row="1">
-            <DataGrid.Columns>
-                <DataGridTextColumn Header="Voornaam" Binding="{Binding Voornaam}"  Width="*"/>
-                <DataGridTextColumn Header="Achternaam" Binding="{Binding Achternaam}"  Width="*"/>
-                <DataGridTextColumn Header="Rug Nummer" Binding="{Binding RugNummer}"  Width="*"/>
-            </DataGrid.Columns>
-        </DataGrid>
+        <Grid Grid.Row="2" Background="Beige">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="75*"/>
+                <ColumnDefinition Width="25*"/>
+            </Grid.ColumnDefinitions>
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="5*"/>
+                <RowDefinition Height="95*"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Column="0" Grid.Row="0" Margin="10,4,4,4" Text="Naam" FontFamily="Verdana" FontSize="16" FontWeight="Bold"/>
+            <TextBlock Grid.Column="1" Grid.Row="0" Margin="10,4,4,4" Text="Rugnr" FontFamily="Verdana" FontSize="16" FontWeight="Bold"/>
 
 
+            <ListBox Name="PlayerList" FontSize="20" Grid.Column="0" Grid.Row="1" Background="Beige" SelectionChanged="SpelerListBoxSelected" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding}" Margin="10" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="25"/>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+                                                                                                   <!-- Zet het selecteren van rugnummer uit -->
+            <ListBox Name="RugNummerList" FontSize="20" Grid.Column="1" Grid.Row="1" Background="Beige" IsHitTestVisible="False"> 
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding RugNummer}" Margin="10" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="25" />
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+        </Grid>
+       
+        
     </Grid>
 </Window>

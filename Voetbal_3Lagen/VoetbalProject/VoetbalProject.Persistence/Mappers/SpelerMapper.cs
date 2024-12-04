@@ -92,5 +92,45 @@ namespace VoetbalProject.Persistence.Mappers
                 throw new Exception($"Fout bij het toevoegen van de speler: {ex.Message}");
             }
         }
+
+        public void UpdateSpeler(long oldSpelerId, Speler newSpeler)
+        {
+            try
+            {
+                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    // Query om de spelergegevens bij te werken
+                    string query = $@"
+                    UPDATE {_tableName} 
+                    SET 
+                    Voornaam = @NieuweVoornaam,
+                    Achternaam = @NieuweAchternaam,
+                    RugNummer = @NieuweRugNummer,
+                    GroepId = (SELECT Id FROM Groep WHERE GroepNaam = @GroepNaam)
+                    WHERE 
+                    Id = @SpelerId;";
+
+                    using (SQLiteCommand command = new SQLiteCommand(query, connection))
+                    {
+                        // Parametriseer de query
+                        command.Parameters.AddWithValue("@NieuweVoornaam", newSpeler.Voornaam);
+                        command.Parameters.AddWithValue("@NieuweAchternaam", newSpeler.Achternaam);
+                        command.Parameters.AddWithValue("@NieuweRugNummer", newSpeler.RugNummer);
+                        command.Parameters.AddWithValue("@GroepNaam", GeselecteerdeGroepClass.CurrentGroup.GroepNaam);
+                        command.Parameters.AddWithValue("@SpelerId", oldSpelerId);
+
+                        // Voer de update uit
+                        command.ExecuteNonQuery();
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Fout bij het bijwerken van de speler: {ex.Message}");
+            }
+        }
+
     }
 }

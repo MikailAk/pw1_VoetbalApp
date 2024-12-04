@@ -10,6 +10,8 @@ namespace VoetbalProject.Domain.Repositories
     public interface ISpelerRepository
     {
         void AddSpeler(Speler speler);
+        void UpdateSpeler(long oldSpelerId, Speler newSpeler);
         List<Speler> GetAllPlayerByGroup(Groep group);
+
     }
 }
