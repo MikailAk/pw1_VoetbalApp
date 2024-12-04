@@ -63,8 +63,16 @@ namespace VoetbalProject.Presentation.Windows
 
         private void SpelerListBoxSelected(object sender, SelectionChangedEventArgs e)
         {
-            BewerkButton.IsEnabled = true;
-            VerwijderButton.IsEnabled = true;
+            if (BewerkButton.IsEnabled)
+            {
+                BewerkButton.IsEnabled = false;
+                VerwijderButton.IsEnabled = false;
+            }
+            else
+            {
+                BewerkButton.IsEnabled = true;
+                VerwijderButton.IsEnabled = true;
+            }
         }
     }
 }
