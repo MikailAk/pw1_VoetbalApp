@@ -4,17 +4,17 @@
 library
 C#
 .cs
-C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Presentation\obj\Debug\net8.0-windows\
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Presentation\obj\Debug\net8.0-windows\
 VoetbalProject.Presentation
 none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP
 
-11-1643484582
+13-1471613938
 
-17-1898400699
-199526418224
-Windows\AfwezigheidScherm.xaml;Windows\DatumTrainingScherm.xaml;Windows\GroepenSelectieScherm.xaml;Windows\HomeScherm.xaml;Windows\MainScherm.xaml;Windows\OverzichtScherm.xaml;Windows\OverzichtSpelersScherm.xaml;Windows\SpelerAanmakenScherm.xaml;Windows\SpelerBewerkScherm.xaml;Windows\SpelerScherm.xaml;Windows\ThemaSelectieScherm.xaml;
+19-1886586029
+1991371946728
+Windows\AfwezigheidScherm.xaml;Windows\DatumTrainingScherm.xaml;Windows\GroepenSelectieScherm.xaml;Windows\HomeScherm.xaml;Windows\LoginScherm.xaml;Windows\MainScherm.xaml;Windows\OverzichtScherm.xaml;Windows\OverzichtSpelersScherm.xaml;Windows\RegistreerScherm.xaml;Windows\SpelerAanmakenScherm.xaml;Windows\SpelerBewerkScherm.xaml;Windows\SpelerScherm.xaml;Windows\ThemaSelectieScherm.xaml;
 
-False
+True
 

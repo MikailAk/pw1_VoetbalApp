@@ -1,4 +1,5 @@
 using VoetbalProject.Domain;
+using VoetbalProject.Presentation.Windows;
 
 namespace VoetbalProject.Presentation
 {
@@ -8,6 +9,8 @@ namespace VoetbalProject.Presentation
         {
             UseDomainManager._manager = domainManager;
             SchermManager.OpenGroepenSchermStartUp();
+            //RegistreerScherm scherm = new RegistreerScherm ();
+            //scherm.Show();
         }
 
     }

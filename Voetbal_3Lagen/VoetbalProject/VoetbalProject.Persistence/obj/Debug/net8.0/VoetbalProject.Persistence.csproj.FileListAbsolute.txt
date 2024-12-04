@@ -67,3 +67,21 @@ C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalPro
 C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\obj\Debug\net8.0\VoetbalProject.Persistence.genruntimeconfig.cache
 C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\bin\Debug\net8.0\VoetbalProject.Persistence.runtimeconfig.json
 C:\Users\Shaun\Desktop\Programmeren\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\obj\Debug\net8.0\VoetbalProject.Persistence.genruntimeconfig.cache
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\bin\Debug\net8.0\VoetbalProject.Persistence.deps.json
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\bin\Debug\net8.0\VoetbalProject.Persistence.runtimeconfig.json
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\bin\Debug\net8.0\VoetbalProject.Persistence.dll
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\bin\Debug\net8.0\VoetbalProject.Persistence.pdb
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\bin\Debug\net8.0\VoetbalProject.Domain.dll
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\bin\Debug\net8.0\VoetbalProject.Domain.pdb
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\obj\Debug\net8.0\VoetbalProject.Persistence.csproj.AssemblyReference.cache
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\obj\Debug\net8.0\VoetbalProject.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\obj\Debug\net8.0\VoetbalProject.Persistence.AssemblyInfoInputs.cache
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\obj\Debug\net8.0\VoetbalProject.Persistence.AssemblyInfo.cs
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\obj\Debug\net8.0\VoetbalProject.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\obj\Debug\net8.0\VoetbalProject.Persistence.sourcelink.json
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\obj\Debug\net8.0\VoetbalP.F377ED79.Up2Date
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\obj\Debug\net8.0\VoetbalProject.Persistence.dll
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\obj\Debug\net8.0\refint\VoetbalProject.Persistence.dll
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\obj\Debug\net8.0\VoetbalProject.Persistence.pdb
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\obj\Debug\net8.0\VoetbalProject.Persistence.genruntimeconfig.cache
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Persistence\obj\Debug\net8.0\ref\VoetbalProject.Persistence.dll

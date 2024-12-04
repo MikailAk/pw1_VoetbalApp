@@ -5508,19 +5508,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Shaun\\.nuget\\packages\\": {}
+    "C:\\Users\\souli\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\UnitTests\\UnitTests.csproj",
+      "projectUniqueName": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\UnitTests\\UnitTests.csproj",
       "projectName": "UnitTests",
-      "projectPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\UnitTests\\UnitTests.csproj",
-      "packagesPath": "C:\\Users\\Shaun\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\UnitTests\\obj\\",
+      "projectPath": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\UnitTests\\UnitTests.csproj",
+      "packagesPath": "C:\\Users\\souli\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\UnitTests\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\Shaun\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\souli\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -5584,7 +5584,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.404/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

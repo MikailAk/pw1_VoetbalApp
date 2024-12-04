@@ -45,3 +45,15 @@ C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lag
 C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\refint\VoetbalProject.Domain.dll
 C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.pdb
 C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\ref\VoetbalProject.Domain.dll
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\bin\Debug\net8.0\VoetbalProject.Domain.deps.json
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\bin\Debug\net8.0\VoetbalProject.Domain.dll
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\bin\Debug\net8.0\VoetbalProject.Domain.pdb
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.AssemblyInfoInputs.cache
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.AssemblyInfo.cs
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.csproj.CoreCompileInputs.cache
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.sourcelink.json
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.dll
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\refint\VoetbalProject.Domain.dll
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\VoetbalProject.Domain.pdb
+C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Domain\obj\Debug\net8.0\ref\VoetbalProject.Domain.dll

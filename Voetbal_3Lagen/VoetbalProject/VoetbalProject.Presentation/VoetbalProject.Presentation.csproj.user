@@ -14,6 +14,9 @@
     <Compile Update="Windows\HomeScherm.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Update="Windows\LoginScherm.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Update="Windows\MainScherm.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
@@ -21,6 +24,9 @@
       <SubType>Code</SubType>
     </Compile>
     <Compile Update="Windows\OverzichtSpelersScherm.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Windows\RegistreerScherm.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
     <Compile Update="Windows\SpelerAanmakenScherm.xaml.cs">
@@ -49,6 +55,9 @@
     <Page Update="Windows\HomeScherm.xaml">
       <SubType>Designer</SubType>
     </Page>
+    <Page Update="Windows\LoginScherm.xaml">
+      <SubType>Designer</SubType>
+    </Page>
     <Page Update="Windows\MainScherm.xaml">
       <SubType>Designer</SubType>
     </Page>
@@ -56,6 +65,9 @@
       <SubType>Designer</SubType>
     </Page>
     <Page Update="Windows\OverzichtSpelersScherm.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Windows\RegistreerScherm.xaml">
       <SubType>Designer</SubType>
     </Page>
     <Page Update="Windows\SpelerAanmakenScherm.xaml">

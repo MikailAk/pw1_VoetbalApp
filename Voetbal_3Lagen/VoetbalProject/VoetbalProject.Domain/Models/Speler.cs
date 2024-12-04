@@ -10,6 +10,7 @@ namespace VoetbalProject.Domain.Models
     public class Speler
     {
         public long Id { get; set; }
+        private string constante = "gast";
         public string Voornaam { get; set; }
         public string Achternaam { get; set; }
         public string VolleNaam => $"{Voornaam} {Achternaam}";
