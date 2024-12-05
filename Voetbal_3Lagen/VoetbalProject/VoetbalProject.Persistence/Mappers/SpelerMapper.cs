@@ -63,7 +63,7 @@ namespace VoetbalProject.Persistence.Mappers
 
             return Result;
         }
-        
+
         public void AddSpeler(Speler speler)
         {
             try
@@ -132,5 +132,6 @@ namespace VoetbalProject.Persistence.Mappers
             }
         }
 
+        
     }
 }

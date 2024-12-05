@@ -5,10 +5,12 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using VoetbalProject.Domain.Models;
+using VoetbalProject.Domain.Repositories;
+
 
 namespace VoetbalProject.Persistence.Mappers
 {
-    internal class AanwezigheidMapper
+    public class AanwezigheidMapper : IAanwezigheidRepository
     {
         private const string _tableName = "Aanwezigheid";
         private static readonly string _connectionString = DbInfo.ConnectionString;
@@ -93,6 +95,49 @@ namespace VoetbalProject.Persistence.Mappers
             {
                 throw new Exception($"Fout bij het toevoegen van de aanwezigheden: {ex.Message}");
             }
+        }
+        public double GetPercentageBySpeler(Speler speler)
+        {
+            try
+            {
+                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                {
+                    connection.Open();
+                    string query = $@"
+                        Select Count(Status) as TotaalTrainingenPerSpeler,
+                        SUM(CASE WHEN Status = 'Aanwezig' THEN 1 ELSE 0 END) AS Aanwezigheden
+                        From Aanwezigheid
+                        Where SpelerId = @id
+                    ";
+                    using (SQLiteCommand command = new SQLiteCommand(query, connection))
+                    {
+                        command.Parameters.AddWithValue("@id", speler.Id);
+
+                        using (SQLiteDataReader reader = command.ExecuteReader())
+                        {
+                            if(reader.HasRows)
+                            {
+                                while(reader.Read())
+                                {
+                                    int totaleTrainingen = (int)reader["TotaalTrainingenPerSpeler"];
+                                    int aanwezigheden = (int)reader["Aanwezigheden"];
+
+                                    if (totaleTrainingen > 0)
+                                    {
+                                        return (aanwezigheden / (double)totaleTrainingen) * 100;
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                }
+            }
+            catch (Exception ex)
+            {
+
+            }
+            return 12;
         }
     }
 }

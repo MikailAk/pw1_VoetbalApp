@@ -202,3 +202,7 @@ C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\Voetbal
 C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Presentation\obj\Debug\net8.0-windows\Windows\LoginScherm.baml
 C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Presentation\obj\Debug\net8.0-windows\Windows\RegistreerScherm.g.cs
 C:\Users\souli\Documents\project1\Projectwerk\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Presentation\obj\Debug\net8.0-windows\Windows\RegistreerScherm.baml
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Presentation\obj\Debug\net8.0-windows\Windows\LoginScherm.g.cs
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Presentation\obj\Debug\net8.0-windows\Windows\RegistreerScherm.g.cs
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Presentation\obj\Debug\net8.0-windows\Windows\LoginScherm.baml
+C:\Users\adaly\Desktop\Werkveld\2nd chance\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Presentation\obj\Debug\net8.0-windows\Windows\RegistreerScherm.baml

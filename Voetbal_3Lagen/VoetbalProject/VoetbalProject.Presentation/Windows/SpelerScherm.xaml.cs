@@ -63,12 +63,12 @@ namespace VoetbalProject.Presentation.Windows
 
         private void SpelerListBoxSelected(object sender, SelectionChangedEventArgs e)
         {
-            if (BewerkButton.IsEnabled)
+            if (PlayerList.SelectedItem == null) // No one selected
             {
                 BewerkButton.IsEnabled = false;
                 VerwijderButton.IsEnabled = false;
             }
-            else
+            else // Someone is selected
             {
                 BewerkButton.IsEnabled = true;
                 VerwijderButton.IsEnabled = true;

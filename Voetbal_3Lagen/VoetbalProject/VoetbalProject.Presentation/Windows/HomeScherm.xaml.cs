@@ -39,5 +39,16 @@ namespace VoetbalProject.Presentation.Windows
                 SchermManager.NavigateToNextWindow(this, button.Tag as string);
             }
         }
+
+        private void Exporteer_NaarTekstFile(object sender, RoutedEventArgs e)
+        {
+            if(sender is Button button)
+            {
+                string output = UseDomainManager._manager.Exporteer_NaarTextFile(GeselecteerdeGroepClass.CurrentGroup);
+
+                MessageBox.Show(output);
+            }
+        }
+        
     }
 }

@@ -8,6 +8,7 @@ namespace VoetbalProject.Domain
         private readonly IGroepRepository _groepRepository;
         private readonly ISpelerRepository _spelerRepository;
         private readonly ITrainingRepository _trainingRepository;
+        private readonly IAanwezigheidRepository _aanwezigheidRepository;
 
         public DomainManager (IGroepRepository groepRepository, ISpelerRepository spelerRepository, ITrainingRepository trainingRepository)
         {
@@ -46,5 +47,20 @@ namespace VoetbalProject.Domain
         {
             return _trainingRepository.GetAllTrainingByGroup(groep);
         }
+        
+        public string Exporteer_NaarTextFile(Groep groep)
+        {
+            Dictionary<string, double> aanwezigheidPercentages = new();
+            List<Speler> spelers = _spelerRepository.GetAllPlayerByGroup(groep);
+            foreach (Speler speler in spelers)
+            {
+
+                double percentage =  _aanwezigheidRepository.GetPercentageBySpeler(speler);
+                aanwezigheidPercentages.Add(speler.VolleNaam, percentage);
+            }
+
+            return aanwezigheidPercentages.First().Value.ToString();
+        }
+        
     }
 }

@@ -8,19 +8,19 @@
     "net8.0": []
   },
   "packageFolders": {
-    "C:\\Users\\souli\\.nuget\\packages\\": {}
+    "C:\\Users\\adaly\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\VoetbalProject.Domain.csproj",
+      "projectUniqueName": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\VoetbalProject.Domain.csproj",
       "projectName": "VoetbalProject.Domain",
-      "projectPath": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\VoetbalProject.Domain.csproj",
-      "packagesPath": "C:\\Users\\souli\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\souli\\Documents\\project1\\Projectwerk\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\obj\\",
+      "projectPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\VoetbalProject.Domain.csproj",
+      "packagesPath": "C:\\Users\\adaly\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\souli\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\adaly\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
