@@ -56,7 +56,6 @@ namespace VoetbalProject.Domain
             List<Speler> spelers = _spelerRepository.GetAllPlayerByGroup(groep);
             foreach (Speler speler in spelers)
             {
-                
                 double percentage =  _aanwezigheidRepository.GetPercentageBySpeler(speler);
                 if (percentage != _heeftNooitGetraint)
                 {

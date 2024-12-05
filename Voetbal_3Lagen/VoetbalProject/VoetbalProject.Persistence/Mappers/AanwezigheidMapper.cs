@@ -14,7 +14,7 @@ namespace VoetbalProject.Persistence.Mappers
     {
         private const string _tableName = "Aanwezigheid";
         private static readonly string _connectionString = DbInfo.ConnectionString;
-        private const double _heeftNooitGetraint = -1;
+        private const long _heeftNooitGetraint = -1;
 
         //deze method word gebruikt om de dictonaries te maken met de info dat je krijgt uit de databank
         public Dictionary<Speler, string> GetAanwezighedenByTrainingId(long trainingId)
@@ -99,7 +99,7 @@ namespace VoetbalProject.Persistence.Mappers
         }
         public double GetPercentageBySpeler(Speler speler)
         {
-            double percentagee = 0;
+            long percentagee = _heeftNooitGetraint;
             try
             {
                 using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
@@ -121,20 +121,14 @@ namespace VoetbalProject.Persistence.Mappers
                             {
                                 while(reader.Read())
                                 {
-                                    long totaleTrainingen = (long)reader["TotaalTrainingenPerSpeler"];
-                                    long aanwezigheden = (long)reader["Aanwezigheden"];
+                                    long totaleTrainingen = reader.IsDBNull(0) ? 0 : (long)reader["TotaalTrainingenPerSpeler"];
+                                    long aanwezigheden = reader.IsDBNull(1) ? 0 : (long)reader["Aanwezigheden"];
 
-                                    if(totaleTrainingen!=0)
+                                    if (totaleTrainingen != 0)
                                     {
-                                        percentagee = (aanwezigheden / (double)totaleTrainingen) * 100;
-
-
+                                        percentagee = (aanwezigheden / (long)totaleTrainingen) * 100;
+                                        //Percentage voor aanwezigheidscalculaties
                                     }
-                                    else
-                                    {
-                                        percentagee = _heeftNooitGetraint;
-                                    }
-
                                 }
                             }
                         }
@@ -144,7 +138,7 @@ namespace VoetbalProject.Persistence.Mappers
             }
             catch (Exception ex)
             {
-
+                throw new Exception($"Fout bij het ophalen van de exportgegevens: {ex.Message}");
             }
             return percentagee;
         }
