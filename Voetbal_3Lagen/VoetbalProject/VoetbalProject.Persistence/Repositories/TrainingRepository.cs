@@ -5,16 +5,16 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using VoetbalProject.Domain.Models;
-using VoetbalProject.Domain.Repositories;
+using VoetbalProject.Domain.Interfaces;
 
-namespace VoetbalProject.Persistence.Mappers
+namespace VoetbalProject.Persistence.Repositories
 {
-    public class TrainingMapper : ITrainingRepository
+    public class TrainingRepository : ITrainingInterface
     {
         private const string _tableName = "Training";
         private static readonly string _connectionString = DbInfo.ConnectionString;
-        private AanwezigheidMapper _aanwezigheidMapper = new AanwezigheidMapper();
-        private GroepMapper _groepMapper = new GroepMapper();
+        private AanwezigheidRepository _aanwezigheidMapper = new AanwezigheidRepository();
+        private GroepRepository _groepMapper = new GroepRepository();
 
         public void AddNewTraining(Training training)
         {

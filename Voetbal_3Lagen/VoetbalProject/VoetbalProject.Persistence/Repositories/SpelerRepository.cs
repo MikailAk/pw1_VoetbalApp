@@ -8,11 +8,11 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using VoetbalProject.Domain.Models;
-using VoetbalProject.Domain.Repositories;
+using VoetbalProject.Domain.Interfaces;
 
-namespace VoetbalProject.Persistence.Mappers
+namespace VoetbalProject.Persistence.Repositories
 {
-    public class SpelerMapper : ISpelerRepository
+    public class SpelerRepository : ISpelerInterface
     {
         private const string _tableName = "Speler";
         private static readonly string _connectionString = DbInfo.ConnectionString;

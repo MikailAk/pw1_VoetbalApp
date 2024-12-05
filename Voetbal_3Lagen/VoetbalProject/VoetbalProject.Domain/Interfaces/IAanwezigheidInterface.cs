@@ -5,9 +5,9 @@ using System.Text;
 using System.Threading.Tasks;
 using VoetbalProject.Domain.Models;
 
-namespace VoetbalProject.Domain.Repositories
+namespace VoetbalProject.Domain.Interfaces
 {
-    public interface IAanwezigheidRepository
+    public interface IAanwezigheidInterface
     {
         void AddAanwezigheden(long trainingId, Dictionary<Speler, string> aanwezigheden);
         Dictionary<Speler, string> GetAanwezighedenByTrainingId(long trainingId);

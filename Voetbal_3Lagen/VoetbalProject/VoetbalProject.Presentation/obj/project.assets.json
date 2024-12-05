@@ -27,19 +27,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Shaun\\.nuget\\packages\\": {}
+    "C:\\Users\\adaly\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj",
+      "projectUniqueName": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj",
       "projectName": "VoetbalProject.Presentation",
-      "projectPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj",
-      "packagesPath": "C:\\Users\\Shaun\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\obj\\",
+      "projectPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj",
+      "packagesPath": "C:\\Users\\adaly\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\Shaun\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\adaly\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -53,8 +53,8 @@
         "net8.0-windows7.0": {
           "targetAlias": "net8.0-windows",
           "projectReferences": {
-            "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\VoetbalProject.Domain.csproj": {
-              "projectPath": "C:\\Users\\Shaun\\Desktop\\Programmeren\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\VoetbalProject.Domain.csproj"
+            "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\VoetbalProject.Domain.csproj": {
+              "projectPath": "C:\\Users\\adaly\\Desktop\\Werkveld\\2nd chance\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\VoetbalProject.Domain.csproj"
             }
           }
         }
@@ -92,7 +92,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.404/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

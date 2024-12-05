@@ -5,9 +5,9 @@ using System.Text;
 using System.Threading.Tasks;
 using VoetbalProject.Domain.Models;
 
-namespace VoetbalProject.Domain.Repositories
+namespace VoetbalProject.Domain.Interfaces
 {
-    public interface ISpelerRepository
+    public interface ISpelerInterface
     {
         void AddSpeler(Speler speler);
         void UpdateSpeler(long oldSpelerId, Speler newSpeler);

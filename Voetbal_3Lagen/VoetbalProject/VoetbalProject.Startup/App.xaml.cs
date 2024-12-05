@@ -2,9 +2,9 @@
 using System.Data;
 using System.Windows;
 using VoetbalProject.Domain;
-using VoetbalProject.Domain.Repositories;
+using VoetbalProject.Domain.Interfaces;
 using VoetbalProject.Persistence;
-using VoetbalProject.Persistence.Mappers;
+using VoetbalProject.Persistence.Repositories;
 using VoetbalProject.Presentation;
 
 namespace VoetbalProject.Startup
@@ -19,14 +19,14 @@ namespace VoetbalProject.Startup
 
             //UseDomainManager._manager = 
             //Persistence Layer
-            ISpelerRepository spelerRepository = new SpelerMapper();
-            IGroepRepository groepRepository = new GroepMapper();
-            ITrainingRepository trainingRepository = new TrainingMapper();
-            IAanwezigheidRepository aanwezigheidRepository = new AanwezigheidMapper();
+            ISpelerInterface spelerInterface = new SpelerRepository();
+            IGroepInterface groepInterface = new GroepRepository();
+            ITrainingInterface trainingInterface = new TrainingRepository();
+            IAanwezigheidInterface aanwezigheidInterface = new AanwezigheidRepository();
 
 
             //Domain Layer
-            DomainManager domainManager = new(groepRepository,spelerRepository,trainingRepository,aanwezigheidRepository);
+            DomainManager domainManager = new(groepInterface,spelerInterface,trainingInterface,aanwezigheidInterface);
 
             //Presentation Layer
             VoetbalProjectApplicatie voetbalProjectApplicatie = new(domainManager);

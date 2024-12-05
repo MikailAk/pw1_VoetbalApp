@@ -5,15 +5,15 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using VoetbalProject.Domain.Models;
-using VoetbalProject.Domain.Repositories;
+using VoetbalProject.Domain.Interfaces;
 
-namespace VoetbalProject.Persistence.Mappers
+namespace VoetbalProject.Persistence.Repositories
 {
-    public class GroepMapper : IGroepRepository
+    public class GroepRepository : IGroepInterface
     {
         private const string _tableName = "Groep";
         private static readonly string _connectionString = DbInfo.ConnectionString;
-        private SpelerMapper _spelerMapper = new SpelerMapper();
+        private SpelerRepository _spelerMapper = new SpelerRepository();
 
         public List<Groep> GetGroepen()
         {

@@ -5,9 +5,9 @@ using System.Text;
 using System.Threading.Tasks;
 using VoetbalProject.Domain.Models;
 
-namespace VoetbalProject.Domain.Repositories
+namespace VoetbalProject.Domain.Interfaces
 {
-    public interface ITrainingRepository
+    public interface ITrainingInterface
     {
         void AddNewTraining(Training training);
         List<Training> GetAllTrainingByGroup(Groep groep);

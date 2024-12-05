@@ -5,9 +5,9 @@ using System.Text;
 using System.Threading.Tasks;
 using VoetbalProject.Domain.Models;
 
-namespace VoetbalProject.Domain.Repositories
+namespace VoetbalProject.Domain.Interfaces
 {
-    public interface IGroepRepository
+    public interface IGroepInterface
     {
         List<Groep> GetGroepen();
     }

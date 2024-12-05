@@ -1,62 +1,62 @@
 ﻿using VoetbalProject.Domain.Models;
-using VoetbalProject.Domain.Repositories;
+using VoetbalProject.Domain.Interfaces;
 
 namespace VoetbalProject.Domain
 {
     public class DomainManager
     {
         private const double _heeftNooitGetraint = -1;
-        private readonly IGroepRepository _groepRepository;
-        private readonly ISpelerRepository _spelerRepository;
-        private readonly ITrainingRepository _trainingRepository;
-        private readonly IAanwezigheidRepository _aanwezigheidRepository;
+        private readonly IGroepInterface _groepInterface;
+        private readonly ISpelerInterface _spelerInterface;
+        private readonly ITrainingInterface _trainingInterface;
+        private readonly IAanwezigheidInterface _aanwezigheidInterface;
 
-        public DomainManager (IGroepRepository groepRepository, ISpelerRepository spelerRepository, ITrainingRepository trainingRepository, IAanwezigheidRepository aanwezigheidRepository)
+        public DomainManager (IGroepInterface groepInterface, ISpelerInterface spelerInterface, ITrainingInterface trainingInterface, IAanwezigheidInterface aanwezigheidInterface)
         {
-            _groepRepository = groepRepository;
-            _spelerRepository = spelerRepository;
-            _trainingRepository = trainingRepository;
-            _aanwezigheidRepository = aanwezigheidRepository;
+            _groepInterface = groepInterface;
+            _spelerInterface = spelerInterface;
+            _trainingInterface = trainingInterface;
+            _aanwezigheidInterface = aanwezigheidInterface;
         }
 
         public List<Groep> GetAllGroepen()
         {
-            return _groepRepository.GetGroepen();
+            return _groepInterface.GetGroepen();
         }
 
         public List<Speler> GetAllSpelersByGroep(Groep groep)
         {
             
-            return _spelerRepository.GetAllPlayerByGroup(groep);
+            return _spelerInterface.GetAllPlayerByGroup(groep);
         }
 
         public void UpdateSpeler(long oldSpelerId, Speler newSpeler)
         {
-            _spelerRepository.UpdateSpeler(oldSpelerId, newSpeler);
+            _spelerInterface.UpdateSpeler(oldSpelerId, newSpeler);
         }
 
         public void AddSpeler(Speler speler)
         {
-             _spelerRepository.AddSpeler(speler);
+             _spelerInterface.AddSpeler(speler);
         }
 
         public void VoegNieuweTrainingToe(Training training)
         {
-            _trainingRepository.AddNewTraining(training);
+            _trainingInterface.AddNewTraining(training);
         }
 
         public List<Training> GetAlleTrainingenByGroep(Groep groep)
         {
-            return _trainingRepository.GetAllTrainingByGroup(groep);
+            return _trainingInterface.GetAllTrainingByGroup(groep);
         }
         
         public string Exporteer_NaarTextFile(Groep groep)
         {
             Dictionary<string, double> aanwezigheidPercentages = new();
-            List<Speler> spelers = _spelerRepository.GetAllPlayerByGroup(groep);
+            List<Speler> spelers = _spelerInterface.GetAllPlayerByGroup(groep);
             foreach (Speler speler in spelers)
             {
-                double percentage =  _aanwezigheidRepository.GetPercentageBySpeler(speler);
+                double percentage =  _aanwezigheidInterface.GetPercentageBySpeler(speler);
                 if (percentage != _heeftNooitGetraint)
                 {
                     aanwezigheidPercentages.Add(speler.VolleNaam, percentage);
