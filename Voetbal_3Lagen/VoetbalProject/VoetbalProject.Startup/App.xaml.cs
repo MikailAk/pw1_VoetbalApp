@@ -22,10 +22,11 @@ namespace VoetbalProject.Startup
             ISpelerRepository spelerRepository = new SpelerMapper();
             IGroepRepository groepRepository = new GroepMapper();
             ITrainingRepository trainingRepository = new TrainingMapper();
+            IAanwezigheidRepository aanwezigheidRepository = new AanwezigheidMapper();
 
 
             //Domain Layer
-            DomainManager domainManager = new(groepRepository,spelerRepository,trainingRepository);
+            DomainManager domainManager = new(groepRepository,spelerRepository,trainingRepository,aanwezigheidRepository);
 
             //Presentation Layer
             VoetbalProjectApplicatie voetbalProjectApplicatie = new(domainManager);

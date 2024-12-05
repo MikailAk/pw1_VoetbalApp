@@ -5,16 +5,18 @@ namespace VoetbalProject.Domain
 {
     public class DomainManager
     {
+        private const double _heeftNooitGetraint = -1;
         private readonly IGroepRepository _groepRepository;
         private readonly ISpelerRepository _spelerRepository;
         private readonly ITrainingRepository _trainingRepository;
         private readonly IAanwezigheidRepository _aanwezigheidRepository;
 
-        public DomainManager (IGroepRepository groepRepository, ISpelerRepository spelerRepository, ITrainingRepository trainingRepository)
+        public DomainManager (IGroepRepository groepRepository, ISpelerRepository spelerRepository, ITrainingRepository trainingRepository, IAanwezigheidRepository aanwezigheidRepository)
         {
             _groepRepository = groepRepository;
             _spelerRepository = spelerRepository;
             _trainingRepository = trainingRepository;
+            _aanwezigheidRepository = aanwezigheidRepository;
         }
 
         public List<Groep> GetAllGroepen()
@@ -54,12 +56,25 @@ namespace VoetbalProject.Domain
             List<Speler> spelers = _spelerRepository.GetAllPlayerByGroup(groep);
             foreach (Speler speler in spelers)
             {
-
+                
                 double percentage =  _aanwezigheidRepository.GetPercentageBySpeler(speler);
-                aanwezigheidPercentages.Add(speler.VolleNaam, percentage);
+                if (percentage != _heeftNooitGetraint)
+                {
+                    aanwezigheidPercentages.Add(speler.VolleNaam, percentage);
+                }
             }
 
-            return aanwezigheidPercentages.First().Value.ToString();
+            List<string> lines = new List<string>
+            {
+                "Naam;Percentage"
+            };
+
+            foreach (var aanwezigheidLine in aanwezigheidPercentages) {
+                string line = $"{aanwezigheidLine.Key};{aanwezigheidLine.Value:F2}";
+                lines.Add(line) ;
+            }
+
+            return string.Join("\n", lines);
         }
         
     }

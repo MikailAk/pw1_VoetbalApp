@@ -1,5 +1,7 @@
-﻿using System;
+﻿using Microsoft.Win32;
+using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -44,9 +46,30 @@ namespace VoetbalProject.Presentation.Windows
         {
             if(sender is Button button)
             {
-                string output = UseDomainManager._manager.Exporteer_NaarTextFile(GeselecteerdeGroepClass.CurrentGroup);
+                string export = UseDomainManager._manager.Exporteer_NaarTextFile(GeselecteerdeGroepClass.CurrentGroup);
 
-                MessageBox.Show(output);
+                SaveFileDialog saveFileDialog = new SaveFileDialog
+                {
+                    Filter = "Text Files (*.txt)|*.txt|All Files (*.*)|*.*",
+                };
+
+                if (saveFileDialog.ShowDialog() == true)
+                {
+                    string filePath = saveFileDialog.FileName;
+
+                    try
+                    {
+                        File.WriteAllText(filePath, export);
+
+                        MessageBox.Show("Tis gelukt");
+                    }
+
+                    catch 
+                    {
+                        MessageBox.Show("tis niet gelukt");
+                    }
+                }
+
             }
         }
         

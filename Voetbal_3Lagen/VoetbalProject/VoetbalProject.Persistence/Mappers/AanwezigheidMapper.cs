@@ -14,6 +14,7 @@ namespace VoetbalProject.Persistence.Mappers
     {
         private const string _tableName = "Aanwezigheid";
         private static readonly string _connectionString = DbInfo.ConnectionString;
+        private const double _heeftNooitGetraint = -1;
 
         //deze method word gebruikt om de dictonaries te maken met de info dat je krijgt uit de databank
         public Dictionary<Speler, string> GetAanwezighedenByTrainingId(long trainingId)
@@ -98,6 +99,7 @@ namespace VoetbalProject.Persistence.Mappers
         }
         public double GetPercentageBySpeler(Speler speler)
         {
+            double percentagee = 0;
             try
             {
                 using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
@@ -119,13 +121,20 @@ namespace VoetbalProject.Persistence.Mappers
                             {
                                 while(reader.Read())
                                 {
-                                    int totaleTrainingen = (int)reader["TotaalTrainingenPerSpeler"];
-                                    int aanwezigheden = (int)reader["Aanwezigheden"];
+                                    long totaleTrainingen = (long)reader["TotaalTrainingenPerSpeler"];
+                                    long aanwezigheden = (long)reader["Aanwezigheden"];
 
-                                    if (totaleTrainingen > 0)
+                                    if(totaleTrainingen!=0)
                                     {
-                                        return (aanwezigheden / (double)totaleTrainingen) * 100;
+                                        percentagee = (aanwezigheden / (double)totaleTrainingen) * 100;
+
+
                                     }
+                                    else
+                                    {
+                                        percentagee = _heeftNooitGetraint;
+                                    }
+
                                 }
                             }
                         }
@@ -137,7 +146,7 @@ namespace VoetbalProject.Persistence.Mappers
             {
 
             }
-            return 12;
+            return percentagee;
         }
     }
 }
