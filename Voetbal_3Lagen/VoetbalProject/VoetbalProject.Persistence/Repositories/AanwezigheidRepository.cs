@@ -99,7 +99,7 @@ namespace VoetbalProject.Persistence.Repositories
         }
         public double GetPercentageBySpeler(Speler speler)
         {
-            long percentagee = _heeftNooitGetraint;
+            double percentagee = _heeftNooitGetraint;
             try
             {
                 using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
@@ -126,7 +126,7 @@ namespace VoetbalProject.Persistence.Repositories
 
                                     if (totaleTrainingen != 0)
                                     {
-                                        percentagee = (aanwezigheden / (long)totaleTrainingen) * 100;
+                                        percentagee = ((double)aanwezigheden / totaleTrainingen) * 100;
                                         //Percentage voor aanwezigheidscalculaties
                                     }
                                 }
