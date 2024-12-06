@@ -11,5 +11,6 @@ namespace VoetbalProject.Domain.Interfaces
     {
         void AddNewTraining(Training training);
         List<Training> GetAllTrainingByGroup(Groep groep);
+        void DeleteTraining(Training training);
     }
 }

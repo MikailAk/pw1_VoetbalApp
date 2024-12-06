@@ -24,9 +24,7 @@ namespace VoetbalProject.Presentation.Windows
         public OverzichtScherm()
         {
             InitializeComponent();
-            List<Training> trainingList = UseDomainManager._manager.GetAlleTrainingenByGroep(GeselecteerdeGroepClass.CurrentGroup);
-            TrainingenDatumList.ItemsSource = trainingList;
-            TrainingInfoList.ItemsSource = trainingList;
+            UpdateList();
         }
         private void NavigateToNextWindow(object sender, RoutedEventArgs e)
         {
@@ -42,6 +40,36 @@ namespace VoetbalProject.Presentation.Windows
             {
                 SchermManager.GoToOverzichtSpelersWindow(this, training);
             }
+        }
+
+        private void SpelerListBoxSelected(object sender, SelectionChangedEventArgs e)
+        {
+            if (TrainingInfoList.SelectedItem == null) // No one selected
+            {
+                BewerkButton.IsEnabled = false;
+                VerwijderButton.IsEnabled = false;
+            }
+            else // Someone is selected
+            {
+                BewerkButton.IsEnabled = true;
+                VerwijderButton.IsEnabled = true;
+            }
+        }
+
+        private void VerwijderButtonClicked(object sender, RoutedEventArgs e)
+        {
+            if (TrainingInfoList.SelectedItem is Training training && TrainingInfoList.SelectedItem != null)
+            {
+                UseDomainManager._manager.DeleteTraining(training);
+                UpdateList();
+            }
+        }
+
+        private void UpdateList()
+        {
+            List<Training> trainingList = UseDomainManager._manager.GetAlleTrainingenByGroep(GeselecteerdeGroepClass.CurrentGroup);
+            TrainingenDatumList.ItemsSource = trainingList;
+            TrainingInfoList.ItemsSource = trainingList;
         }
     }
 }

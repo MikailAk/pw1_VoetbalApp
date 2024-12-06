@@ -214,3 +214,5 @@ C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lag
 C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Presentation\obj\Debug\net8.0-windows\Windows\RegistreerScherm.g.cs
 C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Presentation\obj\Debug\net8.0-windows\Windows\LoginScherm.baml
 C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Presentation\obj\Debug\net8.0-windows\Windows\RegistreerScherm.baml
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Presentation\bin\Debug\net8.0-windows\VoetbalProject.Presentation.runtimeconfig.json
+C:\non_ondrive_map\Vakken_sem3\Projectwerk1\voetbal_app\Projectwerk\Voetbal_3Lagen\VoetbalProject\VoetbalProject.Presentation\obj\Debug\net8.0-windows\VoetbalProject.Presentation.genruntimeconfig.cache

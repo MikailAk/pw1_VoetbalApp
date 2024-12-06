@@ -393,6 +393,9 @@
       "VoetbalProject.Domain/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "System.Data.SQLite": "1.0.119"
+        },
         "compile": {
           "bin/placeholder/VoetbalProject.Domain.dll": {}
         },

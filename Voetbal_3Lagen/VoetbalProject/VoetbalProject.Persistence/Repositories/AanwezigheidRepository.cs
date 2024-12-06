@@ -65,30 +65,28 @@ namespace VoetbalProject.Persistence.Repositories
         }
 
         //deze method word gebruikt om de dictonaries te maken voor de traingen als het in databank moet ge add worden
-        public void AddAanwezigheden(long trainingId, Dictionary<Speler, string> aanwezigheden)
+        public void AddAanwezigheden(long trainingId, Dictionary<Speler, string> aanwezigheden, SQLiteTransaction transaction)
         {
             try
             {
-                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                // Gebruik de bestaande verbinding en transactie
+                foreach (KeyValuePair<Speler, string> aanwezigheid in aanwezigheden)
                 {
-                    connection.Open();
-                    foreach (KeyValuePair<Speler, string> aanwezigheid in aanwezigheden)
+                    Speler speler = aanwezigheid.Key;
+                    string status = aanwezigheid.Value;
+
+                    string aanwezigheidQuery = @"
+                    INSERT INTO Aanwezigheid (TrainingId, SpelerId, Status) 
+                    VALUES (@TrainingId, @SpelerId, @Status);";
+
+                    using (SQLiteCommand aanwezigheidCommand = new SQLiteCommand(aanwezigheidQuery, transaction.Connection, transaction))
                     {
-                        Speler speler = aanwezigheid.Key;
-                        string status = aanwezigheid.Value;
+                        aanwezigheidCommand.Parameters.AddWithValue("@TrainingId", trainingId);
+                        aanwezigheidCommand.Parameters.AddWithValue("@SpelerId", speler.Id);
+                        aanwezigheidCommand.Parameters.AddWithValue("@Status", status);
 
-                        string aanwezigheidQuery = @"
-                        INSERT INTO Aanwezigheid (TrainingId, SpelerId, Status) 
-                        VALUES (@TrainingId, @SpelerId, @Status);";
-
-                        using (SQLiteCommand aanwezigheidCommand = new SQLiteCommand(aanwezigheidQuery, connection))
-                        {
-                            aanwezigheidCommand.Parameters.AddWithValue("@TrainingId", trainingId);
-                            aanwezigheidCommand.Parameters.AddWithValue("@SpelerId", speler.Id);
-                            aanwezigheidCommand.Parameters.AddWithValue("@Status", status);
-
-                            aanwezigheidCommand.ExecuteNonQuery();
-                        }
+                        // Voer de query uit
+                        aanwezigheidCommand.ExecuteNonQuery();
                     }
                 }
             }
@@ -97,6 +95,8 @@ namespace VoetbalProject.Persistence.Repositories
                 throw new Exception($"Fout bij het toevoegen van de aanwezigheden: {ex.Message}");
             }
         }
+
+
         public double GetPercentageBySpeler(Speler speler)
         {
             double percentagee = _heeftNooitGetraint;

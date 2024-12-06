@@ -76,5 +76,9 @@ namespace VoetbalProject.Domain
             return string.Join("\n", lines);
         }
         
+        public void DeleteTraining(Training training)
+        {
+            _trainingInterface.DeleteTraining(training);
+        }
     }
 }

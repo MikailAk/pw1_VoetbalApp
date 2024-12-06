@@ -24,7 +24,7 @@
             <Button Content="Home" Background="ForestGreen" Grid.Column="0" FontFamily="Verdana" BorderThickness="0" Foreground="Black"  FontSize="17" Tag="HomeWindow" />
             <Button Content="Overzicht" Background="ForestGreen" Grid.Column="1" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="NavigateToNextWindow" Tag="OverzichtScherm" />
             <Button Content="Spelers" Background="ForestGreen" Grid.Column="2" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="NavigateToNextWindow" Tag="SpelerScherm" />
-            <Button Content="Export" Background="ForestGreen" Grid.Column="3" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17"/>
+            <Button Content="Groepen" Background="ForestGreen" Grid.Column="3" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17" Click="NavigateToNextWindow" Tag="GroepScherm"/>
         </Grid>
 
         <!--  All De Rest -->
@@ -38,8 +38,8 @@
                 <RowDefinition Height="2*"/>
                 <RowDefinition Height="1.1*"/>
             </Grid.RowDefinitions>
-            <!-- &lt; is voor de speciale char "<" -->
-            <Button x:Name="GaTerugKnop" Content="&lt;---- Go back" Grid.Row="0" HorizontalAlignment="Left" Click="NavigateToNextWindow" Tag="GroepScherm"/>
+
+            
             <Label Name="groeplabel"  Grid.Row="0" Content="CurrentGroep" HorizontalAlignment="Right" />
 
             <Button Grid.Row="1" Click="NavigateToNextWindow" HorizontalAlignment="Center" Background="Beige" BorderThickness="0" Tag="DatumTrainingScherm">

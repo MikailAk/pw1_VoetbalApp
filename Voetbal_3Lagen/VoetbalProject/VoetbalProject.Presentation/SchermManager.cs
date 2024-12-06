@@ -172,7 +172,5 @@ namespace VoetbalProject.Presentation
 
             return resultaat; // Geeft true, false of null terug afhankelijk van de dialoogresultaat
         }
-
-
     }
 }

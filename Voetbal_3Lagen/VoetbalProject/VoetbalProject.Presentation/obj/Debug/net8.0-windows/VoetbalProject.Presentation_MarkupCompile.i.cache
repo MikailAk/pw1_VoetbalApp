@@ -13,8 +13,8 @@ TRACE;DEBUG;NET;NET8_0;NETCOREAPP
 13-1471613938
 
 19-1886586029
-199-1354213196
+204335962684
 Windows\AfwezigheidScherm.xaml;Windows\DatumTrainingScherm.xaml;Windows\GroepenSelectieScherm.xaml;Windows\HomeScherm.xaml;Windows\LoginScherm.xaml;Windows\MainScherm.xaml;Windows\OverzichtScherm.xaml;Windows\OverzichtSpelersScherm.xaml;Windows\RegistreerScherm.xaml;Windows\SpelerAanmakenScherm.xaml;Windows\SpelerBewerkScherm.xaml;Windows\SpelerScherm.xaml;Windows\ThemaSelectieScherm.xaml;
 
-False
+True
 

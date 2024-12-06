@@ -43,7 +43,7 @@
                 </Button.Resources>
             </Button>
 
-            <Button Name="VerwijderButton" IsEnabled="False" Grid.Column="1" Content="Verwijder" Margin="11" FontSize="18" FontFamily="Verdana" Foreground="White" Background="ForestGreen" >
+            <Button Name="VerwijderButton" IsEnabled="False" Grid.Column="1" Content="Verwijder" Margin="11" FontSize="18" FontFamily="Verdana" Foreground="White" Background="ForestGreen" Click="VerwijderButtonClicked" >
                 <Button.Resources>
                     <Style TargetType="Border">
                         <Setter Property="CornerRadius" Value="10"/>
@@ -76,7 +76,7 @@
                 </ListBox.ItemTemplate>
             </ListBox>
   
-            <ListBox Name="TrainingInfoList" Grid.Column="1" Grid.Row="1" Background="Beige" MouseDoubleClick="TraininInfoListItemClicked">
+            <ListBox Name="TrainingInfoList" Grid.Column="1" Grid.Row="1" Background="Beige" MouseDoubleClick="TraininInfoListItemClicked" SelectionChanged="SpelerListBoxSelected">
                 <ListBox.ItemTemplate>
                     <DataTemplate>
                         <TextBlock Text="{Binding}" Margin="5,10,2,10" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16" />

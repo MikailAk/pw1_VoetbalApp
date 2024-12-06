@@ -24,41 +24,57 @@ namespace VoetbalProject.Persistence.Repositories
                 {
                     connection.Open();
 
-                    // Query om de training in de Training tabel in te voegen
-                    string query = $@"
-                    INSERT INTO {_tableName} (TrainingDatum, ThemaNaam, GroepId) 
-                    VALUES (@TrainingDatum, 
-                    @ThemaNaam, 
-                    (SELECT Id FROM Groep WHERE GroepNaam = @GroepNaam));";
-
-                    using (SQLiteCommand command = new SQLiteCommand(query, connection))
+                    // Start een transactie
+                    using (SQLiteTransaction transaction = connection.BeginTransaction())
                     {
-                        command.Parameters.AddWithValue("@TrainingDatum", training.TrainingDatum.ToString("yyyy-MM-dd"));
-                        command.Parameters.AddWithValue("@ThemaNaam", training.Thema);
-                        command.Parameters.AddWithValue("@GroepNaam", training.Groep.GroepNaam);
+                        try
+                        {
+                            // Query om de training in de Training tabel in te voegen
+                            string query = $@"
+                            INSERT INTO {_tableName} (TrainingDatum, ThemaNaam, GroepId) 
+                            VALUES (@TrainingDatum, 
+                            @ThemaNaam, 
+                            (SELECT Id FROM Groep WHERE GroepNaam = @GroepNaam));";
 
-                        // Voer de query uit om de training toe te voegen
-                        command.ExecuteNonQuery();
+                            using (SQLiteCommand command = new SQLiteCommand(query, connection, transaction))
+                            {
+                                command.Parameters.AddWithValue("@TrainingDatum", training.TrainingDatum.ToString("yyyy-MM-dd"));
+                                command.Parameters.AddWithValue("@ThemaNaam", training.Thema);
+                                command.Parameters.AddWithValue("@GroepNaam", training.Groep.GroepNaam);
+
+                                // Voer de query uit om de training toe te voegen
+                                command.ExecuteNonQuery();
+                            }
+
+                            // Haal de laatst toegevoegde Id op
+                            string idQuery = "SELECT last_insert_rowid();";
+                            long trainingId;
+                            using (SQLiteCommand idCommand = new SQLiteCommand(idQuery, connection, transaction))
+                            {
+                                trainingId = (long)idCommand.ExecuteScalar(); // Haal de Id op
+                            }
+
+                            // Nu kunnen we de aanwezigheid toevoegen met de juiste Id
+                            _aanwezigheidMapper.AddAanwezigheden(trainingId, training.AanwezigHeden, transaction);
+
+                            // Commit de transactie als alles succesvol is
+                            transaction.Commit();
+                        }
+                        catch (Exception ex)
+                        {
+                            // Rollback de transactie als er een fout optreedt
+                            transaction.Rollback();
+                            throw new Exception($"Fout bij het toevoegen van de training: {ex.Message}");
+                        }
                     }
-
-                    // Haal de laatst toegevoegde Id op (deze is automatisch gegenereerd)
-                    //we doen dit omdat de id pas auto generate word als hij in de database zit
-                    string idQuery = "SELECT last_insert_rowid();";
-                    long trainingId;
-                    using (SQLiteCommand idCommand = new SQLiteCommand(idQuery, connection))
-                    {
-                        trainingId = (long)idCommand.ExecuteScalar(); // Haal de Id op
-                    }
-
-                    // Nu kunnen we de aanwezigheid toevoegen met de juiste Id
-                    _aanwezigheidMapper.AddAanwezigheden(trainingId, training.AanwezigHeden);
                 }
             }
             catch (Exception ex)
             {
-                throw new Exception($"Fout bij het toevoegen van de training: {ex.Message}");
+                throw new Exception($"Fout bij het openen van de database: {ex.Message}");
             }
         }
+
 
 
         public List<Training> GetAllTrainingByGroup(Groep group)
@@ -112,5 +128,53 @@ namespace VoetbalProject.Persistence.Repositories
             }
             return result;
         }
+
+        public void DeleteTraining(Training training)
+        {
+            try
+            {
+                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    // Begin een transactie
+                    using (SQLiteTransaction transaction = connection.BeginTransaction())
+                    {
+                        try
+                        {
+                            // Verwijder de bijbehorende aanwezigheden
+                            string deleteAanwezighedenQuery = "DELETE FROM Aanwezigheid WHERE TrainingId = @TrainingId;";
+                            using (SQLiteCommand aanwezighedenCommand = new SQLiteCommand(deleteAanwezighedenQuery, connection, transaction))
+                            {
+                                aanwezighedenCommand.Parameters.AddWithValue("@TrainingId", training.Id);
+                                aanwezighedenCommand.ExecuteNonQuery();
+                            }
+
+                            // Verwijder de training zelf
+                            string deleteTrainingQuery = $"DELETE FROM {_tableName} WHERE Id = @TrainingId;";
+                            using (SQLiteCommand trainingCommand = new SQLiteCommand(deleteTrainingQuery, connection, transaction))
+                            {
+                                trainingCommand.Parameters.AddWithValue("@TrainingId", training.Id);
+                                trainingCommand.ExecuteNonQuery();
+                            }
+
+                            // Commit de transactie
+                            transaction.Commit();
+                        }
+                        catch (Exception ex)
+                        {
+                            // Rollback bij een fout
+                            transaction.Rollback();
+                            throw new Exception($"Fout bij het verwijderen van de training: {ex.Message}");
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Fout bij het verbinden met de database: {ex.Message}");
+            }
+        }
+
     }
 }

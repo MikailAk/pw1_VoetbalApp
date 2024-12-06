@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data.SQLite;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -9,7 +10,7 @@ namespace VoetbalProject.Domain.Interfaces
 {
     public interface IAanwezigheidInterface
     {
-        void AddAanwezigheden(long trainingId, Dictionary<Speler, string> aanwezigheden);
+        void AddAanwezigheden(long trainingId, Dictionary<Speler, string> aanwezigheden, SQLiteTransaction transaction);
         Dictionary<Speler, string> GetAanwezighedenByTrainingId(long trainingId);
         double GetPercentageBySpeler(Speler speler);
     }
