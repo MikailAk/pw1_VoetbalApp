@@ -80,5 +80,10 @@ namespace VoetbalProject.Domain
         {
             _trainingInterface.DeleteTraining(training);
         }
+
+        public void DeleteSpeler(long spelerId)
+        {
+            _spelerInterface.DeleteSpeler(spelerId);
+        }
     }
 }

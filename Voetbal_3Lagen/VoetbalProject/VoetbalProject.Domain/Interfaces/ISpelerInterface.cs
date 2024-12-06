@@ -12,5 +12,7 @@ namespace VoetbalProject.Domain.Interfaces
         void AddSpeler(Speler speler);
         void UpdateSpeler(long oldSpelerId, Speler newSpeler);
         List<Speler> GetAllPlayerByGroup(Groep group);
+
+        void DeleteSpeler(long spelerId);
     }
 }

@@ -31,7 +31,7 @@ namespace VoetbalProject.Persistence.Repositories
                     SELECT s.Id, s.Voornaam, s.Achternaam, s.RugNummer
                     FROM {_tableName} s
                     INNER JOIN Groep g ON s.GroepId = g.Id
-                    WHERE g.GroepNaam = @GroepNaam;";
+                    WHERE g.GroepNaam = @GroepNaam AND s.IsDeleted = 0;";
 
                     using (SQLiteCommand command = new SQLiteCommand(query, connection))
                     {
@@ -132,6 +132,33 @@ namespace VoetbalProject.Persistence.Repositories
             }
         }
 
-        
+        public void DeleteSpeler(long spelerId)
+        {
+            try
+            {
+                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    string query = $@"
+                    UPDATE {_tableName} 
+                    SET IsDeleted = 1
+                    WHERE Id = @SpelerId;";
+
+                    using (SQLiteCommand command = new SQLiteCommand(query, connection))
+                    {
+                        command.Parameters.AddWithValue("@SpelerId", spelerId);
+
+                        command.ExecuteNonQuery();
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Fout bij het verwijderen van de speler: {ex.Message}");
+            }
+        }
+
+
     }
 }

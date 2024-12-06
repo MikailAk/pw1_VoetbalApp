@@ -23,10 +23,7 @@ namespace VoetbalProject.Presentation.Windows
         public SpelerScherm()
         {
             InitializeComponent();
-
-            List<Speler> spelers = UseDomainManager._manager.GetAllSpelersByGroep(GeselecteerdeGroepClass.CurrentGroup);
-            PlayerList.ItemsSource = spelers;
-            RugNummerList.ItemsSource = spelers;
+            UpdateList();
         }
 
         private void NavigateToNextWindow(object sender, RoutedEventArgs e)
@@ -45,8 +42,7 @@ namespace VoetbalProject.Presentation.Windows
 
                 if (isGelukt.Value) //value moet hier door de "?"
                 {
-                    PlayerList.ItemsSource = UseDomainManager._manager.GetAllSpelersByGroep(GeselecteerdeGroepClass.CurrentGroup); //refresh de playerlist
-                    RugNummerList.ItemsSource = UseDomainManager._manager.GetAllSpelersByGroep(GeselecteerdeGroepClass.CurrentGroup);
+                    UpdateList();
                     this.Show();
                     MessageBox.Show("Speler aanpassen succesvol!");
                 } else
@@ -58,7 +54,16 @@ namespace VoetbalProject.Presentation.Windows
 
         private void VerwijderButton_Click(object sender, RoutedEventArgs e)
         {
+            if (PlayerList.SelectedItem is Speler speler && PlayerList.SelectedItem != null)
+            {
+                MessageBoxResult result = MessageBox.Show("Weet je zeker dat je deze speler wilt verwijderen?", "Verwijderen", MessageBoxButton.YesNo, MessageBoxImage.Question);
 
+                if (result == MessageBoxResult.Yes)
+                {
+                    UseDomainManager._manager.DeleteSpeler(speler.Id);
+                    UpdateList();
+                }
+            }
         }
 
         private void SpelerListBoxSelected(object sender, SelectionChangedEventArgs e)
@@ -73,6 +78,13 @@ namespace VoetbalProject.Presentation.Windows
                 BewerkButton.IsEnabled = true;
                 VerwijderButton.IsEnabled = true;
             }
+        }
+
+        private void UpdateList()
+        {
+            List<Speler> spelers = UseDomainManager._manager.GetAllSpelersByGroep(GeselecteerdeGroepClass.CurrentGroup);
+            PlayerList.ItemsSource = spelers;
+            RugNummerList.ItemsSource = spelers;
         }
     }
 }
