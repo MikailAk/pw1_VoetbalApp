@@ -102,5 +102,7 @@ namespace VoetbalProject.Presentation.Windows
                 SchermManager.NavigateToNextWindow(this, button.Tag as string);
             }
         }
+
+
     }
 }
