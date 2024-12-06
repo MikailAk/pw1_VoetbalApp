@@ -109,9 +109,9 @@ namespace VoetbalProject.Presentation
         }
 
 
-        public static void GoToOverzichtSpelersWindow(Window huidigeScherm, Dictionary<Speler, string> SpelerAanwezigheden)
+        public static void GoToOverzichtSpelersWindow(Window huidigeScherm, Training training)
         {
-            OverzichtSpelersScherm overzichtSpelersScherm = new OverzichtSpelersScherm(SpelerAanwezigheden);
+            OverzichtSpelersScherm overzichtSpelersScherm = new OverzichtSpelersScherm(training);
             overzichtSpelersScherm.Left = huidigeScherm.Left;
             overzichtSpelersScherm.Top = huidigeScherm.Top;
             overzichtSpelersScherm.Show();

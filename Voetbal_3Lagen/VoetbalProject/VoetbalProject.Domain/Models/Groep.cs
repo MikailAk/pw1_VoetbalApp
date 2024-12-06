@@ -26,5 +26,19 @@ namespace VoetbalProject.Domain.Models
         {
             return groepNaam.CompareTo(other.groepNaam); //compareToMethod
         }
+
+        public override bool Equals(object? obj)
+        {
+            return obj is Groep groep &&
+                   groepNaam == groep.groepNaam &&
+                   EqualityComparer<List<Speler>>.Default.Equals(_spelers, groep._spelers) &&
+                   GroepNaam == groep.GroepNaam;
+        }
+
+        public override int GetHashCode()
+        {
+            return HashCode.Combine(groepNaam, _spelers, GroepNaam);
+        }
     }
+
 }

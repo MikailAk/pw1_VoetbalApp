@@ -76,7 +76,8 @@ namespace VoetbalProject.Persistence.Repositories
                     SELECT t.Id, t.TrainingDatum, t.ThemaNaam, t.GroepId
                     FROM {_tableName} t
                     INNER JOIN Groep g ON t.GroepId = g.Id
-                    WHERE g.GroepNaam = @GroepNaam";
+                    WHERE g.GroepNaam = @GroepNaam
+                    ORDER BY TrainingDatum DESC;";
 
                     using (SQLiteCommand command = new SQLiteCommand(query, connection))
                     {

@@ -5,11 +5,13 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:VoetbalProject.Presentation.Windows"
         mc:Ignorable="d"
-        Title="OverzichtSpelersScherm" Height="700" Width="350" MinHeight="700"  MinWidth="350">    
+        Title="OverzichtSpelersScherm" Height="700" Width="350" MinHeight="700"  MinWidth="350">
     <Grid>
         <Grid.RowDefinitions>
-            <RowDefinition Height="7*"/>
-            <RowDefinition Height="98*"/>
+            <RowDefinition Height="7*" />
+            <RowDefinition Height="8*" />
+            <RowDefinition Height="auto" />
+            <RowDefinition Height="90*" />
         </Grid.RowDefinitions>
 
         <!--  NavigatieBar -->
@@ -27,8 +29,47 @@
             <Button Content="Export" Background="ForestGreen" Grid.Column="3" FontFamily="Verdana" BorderThickness="0" Foreground="White" FontSize="17"/>
         </Grid>
 
-        <ListBox Grid.Row="1" Name="spelerlist">
+        <!-- Titel -->
+        <Grid Background="Beige" Grid.Row="1">
+            <TextBlock Name="TrainingThemaTitel" Text="TrainingTitel" FontSize="25" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,8,0,0" />
+            <TextBlock Name="DatumText" FontFamily="Verdana" Text="Datum" FontStyle="Italic" Margin="3,3,7,3" HorizontalAlignment="Right" />
+        </Grid>
 
-        </ListBox>
+        <Separator Grid.Row="2" Margin="5,0" Background="Black" Height="2"/>
+        
+        <!--  Info over Spelers -->
+        <Grid Grid.Row="3" Background="Beige">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="auto"/>
+            </Grid.ColumnDefinitions>
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="5*"/>
+                <RowDefinition Height="95*"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Column="0" Grid.Row="0" Margin="10,4,4,4" Text="Naam" FontFamily="Verdana" FontSize="16" FontWeight="Bold"/>
+            <TextBlock Grid.Column="1" Grid.Row="0" Margin="10,4,4,4" Text="Status" FontFamily="Verdana" FontSize="16" FontWeight="Bold"/>
+
+
+            <ListBox Name="PlayerList" FontSize="20" Grid.Column="0" Grid.Row="1" Background="Beige" ScrollViewer.HorizontalScrollBarVisibility="Disabled" IsHitTestVisible="false">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding}" Margin="5" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="19"/>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+
+            <ListBox Name="AanwezigheidList" FontSize="20" Grid.Column="1" Grid.Row="1" Background="Beige" IsHitTestVisible="False">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding}" Margin="3,5,3,5" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="19" />
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+        </Grid>
+
+
     </Grid>
 </Window>

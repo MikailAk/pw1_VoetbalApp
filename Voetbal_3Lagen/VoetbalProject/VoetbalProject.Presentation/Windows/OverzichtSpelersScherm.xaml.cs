@@ -26,11 +26,15 @@ namespace VoetbalProject.Presentation.Windows
      */
     public partial class OverzichtSpelersScherm : Window
     {
-        public OverzichtSpelersScherm(Dictionary<Speler, string> SpelerAanwezigheden)
+        public OverzichtSpelersScherm(Training training)
         {
             InitializeComponent();
-            List<Speler> spelerList = SpelerAanwezigheden.Keys.ToList();
-            spelerlist.ItemsSource = SpelerAanwezigheden;
+            List<Speler> spelerList = training.AanwezigHeden.Keys.ToList();
+            List<string> aanwezigheidList = training.AanwezigHeden.Values.ToList();
+            PlayerList.ItemsSource = spelerList;
+            AanwezigheidList.ItemsSource = aanwezigheidList;
+            TrainingThemaTitel.Text = training.Thema;
+            DatumText.Text = training.GeformatteerdeDatum;
         }
 
         private void NavigateToNextWindow(object sender, RoutedEventArgs e)

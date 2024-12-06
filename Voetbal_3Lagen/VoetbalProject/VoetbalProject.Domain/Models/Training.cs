@@ -13,6 +13,7 @@ namespace VoetbalProject.Domain.Models
         public string Thema { get; set; }
         public Dictionary<Speler, string> AanwezigHeden { get; set; } // hier houden we de aanwezigheid van de spelers bij
         public Groep Groep { get; set; }
+        public string GeformatteerdeDatum => TrainingDatum.ToString("dd/MM/yyyy");
 
         public Training(long id, DateOnly trainingDatum, string thema, Dictionary<Speler, string> aanwezigHeden, Groep groep)
         {
@@ -29,6 +30,22 @@ namespace VoetbalProject.Domain.Models
             Thema = thema;
             AanwezigHeden = aanwezigHeden;
             Groep = groep;
+        }
+
+        public override bool Equals(object? obj)
+        {
+            return obj is Training training &&
+                   Id == training.Id;
+        }
+
+        public override int GetHashCode()
+        {
+            return HashCode.Combine(Id);
+        }
+
+        public override string ToString()
+        {
+            return $"{Thema}";
         }
     }
 }

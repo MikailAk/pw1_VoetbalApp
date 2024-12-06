@@ -25,23 +25,22 @@ namespace VoetbalProject.Presentation.Windows
         {
             InitializeComponent();
             List<Training> trainingList = UseDomainManager._manager.GetAlleTrainingenByGroep(GeselecteerdeGroepClass.CurrentGroup);
-            TrainingDataGrid.ItemsSource = trainingList;
-        }
-        private void DoubleClickedTraining(object sender, MouseButtonEventArgs e)
-        {
-            if (sender is DataGrid dataGrid)
-            {
-                if (dataGrid.SelectedItem is Training training)
-                {
-                    SchermManager.GoToOverzichtSpelersWindow(this, training.AanwezigHeden);
-                }
-            }
+            TrainingenDatumList.ItemsSource = trainingList;
+            TrainingInfoList.ItemsSource = trainingList;
         }
         private void NavigateToNextWindow(object sender, RoutedEventArgs e)
         {
             if (sender is Button button)
             {
                 SchermManager.NavigateToNextWindow(this, button.Tag as string);
+            }
+        }
+
+        private void TraininInfoListItemClicked(object sender, MouseButtonEventArgs e)
+        {
+            if (TrainingInfoList.SelectedItem is Training training && TrainingInfoList.SelectedItem != null)
+            {
+                SchermManager.GoToOverzichtSpelersWindow(this, training);
             }
         }
     }

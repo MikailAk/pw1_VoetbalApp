@@ -44,16 +44,15 @@ namespace VoetbalProject.Domain.Models
             return fullName; // Volledige naam als deze binnen de limiet is
         }
 
-
         public override bool Equals(object? obj)
         {
             return obj is Speler speler &&
-                   Voornaam == speler.Voornaam;
+                   Id == speler.Id;
         }
 
         public override int GetHashCode()
         {
-            return HashCode.Combine(Voornaam);
+            return HashCode.Combine(Id);
         }
     }
 }
