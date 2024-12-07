@@ -142,5 +142,71 @@ namespace VoetbalProject.Persistence.Repositories
             }
             return percentagee;
         }
+
+        public void UpdateAanwezigheidStatus(Speler speler, string oudeStatus, string nieuweStatus, Training training)
+        {
+            using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+            {
+                connection.Open();
+                using (SQLiteTransaction transaction = connection.BeginTransaction())
+                {
+                    try
+                    {
+                        // Controleer of de aanwezigheid met de gegeven oude status bestaat
+                        string controleQuery = @"
+                        SELECT COUNT(*) 
+                        FROM Aanwezigheid 
+                        WHERE TrainingId = @TrainingId AND SpelerId = @SpelerId AND Status = @OudeStatus;
+                        ";
+
+                        using (SQLiteCommand controleCommand = new SQLiteCommand(controleQuery, connection, transaction))
+                        {
+                            controleCommand.Parameters.AddWithValue("@TrainingId", training.Id);
+                            controleCommand.Parameters.AddWithValue("@SpelerId", speler.Id);
+                            controleCommand.Parameters.AddWithValue("@OudeStatus", oudeStatus);
+
+                            long count = (long)controleCommand.ExecuteScalar();
+
+                            if (count == 0)
+                            {
+                                throw new Exception("De opgegeven aanwezigheid met de oude status bestaat niet.");
+                            }
+                        }
+
+                        // Update de aanwezigheid naar de nieuwe status
+                        string updateQuery = @"
+                        UPDATE Aanwezigheid
+                        SET Status = @NieuweStatus
+                        WHERE TrainingId = @TrainingId AND SpelerId = @SpelerId AND Status = @OudeStatus;
+                        ";
+
+                        using (SQLiteCommand updateCommand = new SQLiteCommand(updateQuery, connection, transaction))
+                        {
+                            updateCommand.Parameters.AddWithValue("@NieuweStatus", nieuweStatus);
+                            updateCommand.Parameters.AddWithValue("@TrainingId", training.Id);
+                            updateCommand.Parameters.AddWithValue("@SpelerId", speler.Id);
+                            updateCommand.Parameters.AddWithValue("@OudeStatus", oudeStatus);
+
+                            int rowsAffected = updateCommand.ExecuteNonQuery();
+
+                            if (rowsAffected == 0)
+                            {
+                                throw new Exception("Aanwezigheidsstatus kon niet worden bijgewerkt.");
+                            }
+                        }
+
+                        // Commit de transactie als alles succesvol is
+                        transaction.Commit();
+                    }
+                    catch (Exception ex)
+                    {
+                        // Rollback de transactie bij een fout
+                        transaction.Rollback();
+                        throw new Exception($"Fout bij het bijwerken van de aanwezigheidsstatus: {ex.Message}");
+                    }
+                }
+            }
+        }
+
     }
 }

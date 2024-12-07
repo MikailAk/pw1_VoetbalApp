@@ -27,6 +27,7 @@
                     <RowDefinition Height="20*"/>
                     <RowDefinition Height="auto"/>
                 </Grid.RowDefinitions>
+
                 <TextBlock Grid.Row="0" Margin="0,15,0,35"  >Geen reden</TextBlock>
                 <RadioButton GroupName="1" VerticalAlignment="Center" Grid.Row="0" Margin="300,15,0,35" Checked="RedenButtonSelected" Tag="Geen Reden"/>
 

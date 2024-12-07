@@ -13,5 +13,6 @@ namespace VoetbalProject.Domain.Interfaces
         void AddAanwezigheden(long trainingId, Dictionary<Speler, string> aanwezigheden, SQLiteTransaction transaction);
         Dictionary<Speler, string> GetAanwezighedenByTrainingId(long trainingId);
         double GetPercentageBySpeler(Speler speler);
+        void UpdateAanwezigheidStatus(Speler speler, string oudeStatus, string nieuweStatus, Training training);
     }
 }

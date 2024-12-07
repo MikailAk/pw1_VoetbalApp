@@ -95,12 +95,20 @@ namespace VoetbalProject.Presentation.Windows
             if (AanwezigheidList.SelectedItem is KeyValuePair<Speler, string> selectedItem)
             {
                 Speler speler = selectedItem.Key;
+                string oudeStatus = selectedItem.Value;
+                AfwezigheidScherm afwezigheidScherm = new AfwezigheidScherm();
+                bool? isGelukt = SchermManager.OpenAfwezigheidDialog(this, speler, afwezigheidScherm);
+
+                if (isGelukt == true)
+                {
+                    UseDomainManager._manager.UpdateAanwezigheidStatus(speler, oudeStatus, afwezigheidScherm.AfwezigheidReden, _training);
+                    UpdateLists();
+                    this.Show();
+                } else
+                {
+                    this.Show();
+                }
             }
-        }
-
-        private void AanwezigheidList_MouseDoubleClick_1(object sender, MouseButtonEventArgs e)
-        {
-
         }
     }
 }

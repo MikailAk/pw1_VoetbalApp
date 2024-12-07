@@ -70,7 +70,7 @@
                 </ListBox.ItemTemplate>
             </ListBox>
 
-            <ListBox Name="AanwezigheidList" FontSize="20" Grid.Column="1" Grid.Row="1" Background="Beige" MouseDoubleClick="AanwezigheidList_MouseDoubleClick" SelectionChanged="AanwezigheidList_SelectionChanged" MouseDoubleClick="AanwezigheidList_MouseDoubleClick_1">
+            <ListBox Name="AanwezigheidList" FontSize="20" Grid.Column="1" Grid.Row="1" Background="Beige"  SelectionChanged="AanwezigheidList_SelectionChanged" MouseDoubleClick="AanwezigheidList_MouseDoubleClick">
                 <ListBox.ItemTemplate>
                     <DataTemplate>
                         <TextBlock Text="{Binding Value}" Margin="3,5,3,5" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="17" />

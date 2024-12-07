@@ -1,5 +1,6 @@
 ﻿using VoetbalProject.Domain.Models;
 using VoetbalProject.Domain.Interfaces;
+using System.Data.Entity.Migrations.Model;
 
 namespace VoetbalProject.Domain
 {
@@ -105,6 +106,11 @@ namespace VoetbalProject.Domain
         public double GetPercentageBySpeler(Speler speler)
         {
             return _aanwezigheidInterface.GetPercentageBySpeler(speler);
+        }
+
+        public void UpdateAanwezigheidStatus(Speler speler, string oudeStatus, string nieuweStatus, Training training)
+        {
+            _aanwezigheidInterface.UpdateAanwezigheidStatus(speler, oudeStatus, nieuweStatus, training);
         }
     }
 }
