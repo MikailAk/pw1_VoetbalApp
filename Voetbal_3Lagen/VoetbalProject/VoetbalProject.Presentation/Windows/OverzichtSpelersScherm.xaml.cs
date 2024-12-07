@@ -98,6 +98,9 @@ namespace VoetbalProject.Presentation.Windows
             }
         }
 
-    
+        private void AanwezigheidList_MouseDoubleClick_1(object sender, MouseButtonEventArgs e)
+        {
+
+        }
     }
 }
