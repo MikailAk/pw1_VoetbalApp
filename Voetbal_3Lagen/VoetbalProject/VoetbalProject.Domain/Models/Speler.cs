@@ -11,6 +11,7 @@ namespace VoetbalProject.Domain.Models
     {
         public long Id { get; set; }
         private string constante = "gast";
+
         public string Voornaam { get; set; }
         public string Achternaam { get; set; }
         public string VolleNaam => $"{Voornaam} {Achternaam}";
@@ -28,21 +29,22 @@ namespace VoetbalProject.Domain.Models
         {
             const int maxLength = 18; // Maximale lengte voor de volledige naam
 
-            string fullName = $"{Voornaam} {Achternaam}";
+            string fullName = $"{Voornaam} {Achternaam}"; // Samenvoegen van voornaam en achternaam in één string
 
-            if (fullName.Length > maxLength)
+            if (fullName.Length > maxLength) // Controleer of de lengte van de volledige naam groter is dan de maximale lengte
             {
                 // Verkrijg de initialen van de achternaam
                 string achternaamInitialen = string.Concat(Achternaam
-                    .Split(' ', StringSplitOptions.RemoveEmptyEntries)
-                    .Select(word => word[0])); // Pak de eerste letter van elk woord
+                    .Split(' ', StringSplitOptions.RemoveEmptyEntries) // Splits de achternaam op spaties en negeer lege waarden
+                    .Select(word => word[0])); // Kies de eerste letter van elk woord in de achternaam
 
-                // Verkort naar "Voornaam Initialen."
+                // Verkort naar "Voornaam Initialen." (Voorbeeld: "Jan v. M.")
                 return $"{Voornaam} {achternaamInitialen}.";
             }
 
-            return fullName; // Volledige naam als deze binnen de limiet is
+            return fullName; // Als de volledige naam kort genoeg is, geef de volledige naam terug
         }
+
 
         public override bool Equals(object? obj)
         {

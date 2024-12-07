@@ -46,12 +46,10 @@ namespace VoetbalProject.Presentation.Windows
         {
             if (TrainingInfoList.SelectedItem == null) // No one selected
             {
-                BewerkButton.IsEnabled = false;
                 VerwijderButton.IsEnabled = false;
             }
             else // Someone is selected
             {
-                BewerkButton.IsEnabled = true;
                 VerwijderButton.IsEnabled = true;
             }
         }

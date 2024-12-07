@@ -176,5 +176,141 @@ namespace VoetbalProject.Persistence.Repositories
             }
         }
 
+        public void VerwijderSpelerUitTraining(Training training, Speler speler)
+        {
+            try
+            {
+                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    // Query om de aanwezigheid van de speler in de training te verwijderen
+                    string query = @"
+                    DELETE FROM Aanwezigheid
+                    WHERE TrainingId = @TrainingId AND SpelerId = @SpelerId;";
+
+                    using (SQLiteCommand command = new SQLiteCommand(query, connection))
+                    {
+                        command.Parameters.AddWithValue("@TrainingId", training.Id);
+                        command.Parameters.AddWithValue("@SpelerId", speler.Id);
+
+                        // Voer de query uit
+                        int rowsAffected = command.ExecuteNonQuery();
+
+                        if (rowsAffected == 0)
+                        {
+                            throw new Exception("De speler is niet gevonden in de opgegeven training.");
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Fout bij het verwijderen van de speler uit de training: {ex.Message}");
+            }
+        }
+
+        public Training GetTrainingById(long trainingId)
+        {
+            Training result = null;
+
+            try
+            {
+                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    // Query om de training op te halen op basis van de TrainingId
+                    string query = @"
+                    SELECT t.Id, t.TrainingDatum, t.ThemaNaam, t.GroepId
+                    FROM Training t
+                    WHERE t.Id = @TrainingId;";
+
+                    using (SQLiteCommand command = new SQLiteCommand(query, connection))
+                    {
+                        command.Parameters.AddWithValue("@TrainingId", trainingId);
+
+                        using (SQLiteDataReader reader = command.ExecuteReader())
+                        {
+                            if (reader.Read()) // Als we een resultaat hebben
+                            {
+                                long id = (long)reader["Id"];
+                                DateOnly trainingDatum = DateOnly.Parse((string)reader["TrainingDatum"]);
+                                string themaNaam = (string)reader["ThemaNaam"];
+                                long groepId = (long)reader["GroepId"];
+
+                                // Haal de aanwezigheid op voor deze training
+                                Dictionary<Speler, string> aanwezigheden = _aanwezigheidMapper.GetAanwezighedenByTrainingId(id);
+
+                                // Haal de Groep op met het groepId
+                                Groep groep = _groepMapper.GetGroepById(groepId);
+
+                                // Maak een Training object met de opgehaalde gegevens
+                                result = new Training(id, trainingDatum, themaNaam, aanwezigheden, groep);
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Fout bij het ophalen van de training met ID {trainingId}: {ex.Message}");
+            }
+
+            return result;
+        }
+
+        public Training GetTrainingByDatum(DateOnly trainingDatum)
+        {
+            Training result = null;
+
+            try
+            {
+                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    // Query om de training op te halen op basis van de TrainingDatum
+                    string query = @"
+                    SELECT t.Id, t.TrainingDatum, t.ThemaNaam, t.GroepId
+                    FROM Training t
+                    WHERE t.TrainingDatum = @TrainingDatum
+                    LIMIT 1;"; // Beperk het resultaat tot 1 training
+
+                    using (SQLiteCommand command = new SQLiteCommand(query, connection))
+                    {
+                        command.Parameters.AddWithValue("@TrainingDatum", trainingDatum.ToString("yyyy-MM-dd"));
+
+                        using (SQLiteDataReader reader = command.ExecuteReader())
+                        {
+                            if (reader.Read()) // Als we een resultaat hebben
+                            {
+                                long id = (long)reader["Id"];
+                                DateOnly trainingDatumFromDb = DateOnly.Parse((string)reader["TrainingDatum"]);
+                                string themaNaam = (string)reader["ThemaNaam"];
+                                long groepId = (long)reader["GroepId"];
+
+                                // Haal de aanwezigheid op voor deze training
+                                Dictionary<Speler, string> aanwezigheden = _aanwezigheidMapper.GetAanwezighedenByTrainingId(id);
+
+                                // Haal de Groep op met het groepId
+                                Groep groep = _groepMapper.GetGroepById(groepId);
+
+                                // Maak een Training object met de opgehaalde gegevens
+                                result = new Training(id, trainingDatumFromDb, themaNaam, aanwezigheden, groep);
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Fout bij het ophalen van de training op datum {trainingDatum}: {ex.Message}");
+            }
+
+            return result; // Return null als er geen training is gevonden
+        }
+
+
     }
 }

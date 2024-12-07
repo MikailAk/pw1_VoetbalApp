@@ -30,20 +30,8 @@
 
         <!--  Delete en bewerk buttons -->
         <Grid Grid.Row="1" Background="Beige">
-            <Grid.ColumnDefinitions>
-                <ColumnDefinition/>
-                <ColumnDefinition/>
-            </Grid.ColumnDefinitions>
 
-            <Button Name="BewerkButton" IsEnabled="False" Grid.Column="0" Content="Bewerk" Margin="11" FontSize="18" FontFamily="Verdana" Foreground="White" Background="ForestGreen" >
-                <Button.Resources>
-                    <Style TargetType="Border">
-                        <Setter Property="CornerRadius" Value="10"/>
-                    </Style>
-                </Button.Resources>
-            </Button>
-
-            <Button Name="VerwijderButton" IsEnabled="False" Grid.Column="1" Content="Verwijder" Margin="11" FontSize="18" FontFamily="Verdana" Foreground="White" Background="ForestGreen" Click="VerwijderButtonClicked" >
+            <Button Name="VerwijderButton" IsEnabled="False" Content="Verwijder Training" Margin="30,10,30,10" FontSize="18" FontFamily="Verdana" Foreground="White" Background="#E53935" Click="VerwijderButtonClicked" >
                 <Button.Resources>
                     <Style TargetType="Border">
                         <Setter Property="CornerRadius" Value="10"/>

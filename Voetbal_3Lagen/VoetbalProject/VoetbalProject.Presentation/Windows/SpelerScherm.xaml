@@ -34,8 +34,8 @@
                 <ColumnDefinition/>
                 <ColumnDefinition/>
             </Grid.ColumnDefinitions>
-            
-            <Button Name="BewerkButton" IsEnabled="False" Grid.Column="0" Content="Bewerk" Margin="11" FontSize="18" FontFamily="Verdana" Foreground="White" Background="ForestGreen" Click="BewerkButtonClicked">
+
+            <Button Name="BewerkButton" IsEnabled="False" Grid.Column="0" Content="Bewerk" Margin="11" FontSize="18" FontFamily="Verdana" Foreground="White" Background="#6c757d" Click="BewerkButtonClicked">
                 <Button.Resources>
                     <Style TargetType="Border">
                         <Setter Property="CornerRadius" Value="10"/>
@@ -43,7 +43,7 @@
                 </Button.Resources>
             </Button>
 
-            <Button Name="VerwijderButton" IsEnabled="False" Grid.Column="1" Content="Verwijder" Margin="11" FontSize="18" FontFamily="Verdana" Foreground="White" Background="ForestGreen" Click="VerwijderButton_Click">
+            <Button Name="VerwijderButton" IsEnabled="False" Grid.Column="1" Content="Verwijder" Margin="11" FontSize="18" FontFamily="Verdana" Foreground="White" Background="#E53935" Click="VerwijderButton_Click">
                 <Button.Resources>
                     <Style TargetType="Border">
                         <Setter Property="CornerRadius" Value="10"/>
@@ -55,8 +55,9 @@
         <!--  Info over Spelers -->
         <Grid Grid.Row="2" Background="Beige">
             <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="75*"/>
-                <ColumnDefinition Width="25*"/>
+                <ColumnDefinition Width="60*"/>
+                <ColumnDefinition Width="auto"/>
+                <ColumnDefinition Width="25*" />
             </Grid.ColumnDefinitions>
 
             <Grid.RowDefinitions>
@@ -64,14 +65,14 @@
                 <RowDefinition Height="95*"/>
             </Grid.RowDefinitions>
 
-            <TextBlock Grid.Column="0" Grid.Row="0" Margin="10,4,4,4" Text="Naam" FontFamily="Verdana" FontSize="16" FontWeight="Bold"/>
-            <TextBlock Grid.Column="1" Grid.Row="0" Margin="10,4,4,4" Text="Rugnr" FontFamily="Verdana" FontSize="16" FontWeight="Bold"/>
-
+            <TextBlock Grid.Column="0" Grid.Row="0" Margin="10,4,4,4" Text="Naam" FontFamily="Verdana" FontSize="11" FontWeight="Bold"/>
+            <TextBlock Grid.Column="1" Grid.Row="0" Margin="10,4,4,4" Text="Rugnr" FontFamily="Verdana" FontSize="11" FontWeight="Bold"/>
+            <TextBlock Grid.Column="2" Grid.Row="0" Margin="10,4,4,4" Text="Aanw. %." FontFamily="Verdana" FontSize="11" FontWeight="Bold"/>
 
             <ListBox Name="PlayerList" FontSize="20" Grid.Column="0" Grid.Row="1" Background="Beige" SelectionChanged="SpelerListBoxSelected" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
                 <ListBox.ItemTemplate>
                     <DataTemplate>
-                        <TextBlock Text="{Binding}" Margin="10" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="25"/>
+                        <TextBlock Text="{Binding}" Margin="10" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="17"/>
                     </DataTemplate>
                 </ListBox.ItemTemplate>
             </ListBox>
@@ -79,7 +80,15 @@
             <ListBox Name="RugNummerList" FontSize="20" Grid.Column="1" Grid.Row="1" Background="Beige" IsHitTestVisible="False"> 
                 <ListBox.ItemTemplate>
                     <DataTemplate>
-                        <TextBlock Text="{Binding RugNummer}" Margin="10" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="25" />
+                        <TextBlock Text="{Binding RugNummer}" Margin="10" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="17" />
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+
+            <ListBox Name="AanwezigheidsProcentList" FontSize="20" Grid.Column="2" Grid.Row="1" Background="Beige" IsHitTestVisible="False">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding Aanwezigheidsprocent}" Margin="10" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="17" />
                     </DataTemplate>
                 </ListBox.ItemTemplate>
             </ListBox>

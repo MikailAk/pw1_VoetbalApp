@@ -11,7 +11,7 @@ namespace VoetbalProject.Domain
         private readonly ITrainingInterface _trainingInterface;
         private readonly IAanwezigheidInterface _aanwezigheidInterface;
 
-        public DomainManager (IGroepInterface groepInterface, ISpelerInterface spelerInterface, ITrainingInterface trainingInterface, IAanwezigheidInterface aanwezigheidInterface)
+        public DomainManager(IGroepInterface groepInterface, ISpelerInterface spelerInterface, ITrainingInterface trainingInterface, IAanwezigheidInterface aanwezigheidInterface)
         {
             _groepInterface = groepInterface;
             _spelerInterface = spelerInterface;
@@ -26,7 +26,7 @@ namespace VoetbalProject.Domain
 
         public List<Speler> GetAllSpelersByGroep(Groep groep)
         {
-            
+
             return _spelerInterface.GetAllPlayerByGroup(groep);
         }
 
@@ -37,7 +37,7 @@ namespace VoetbalProject.Domain
 
         public void AddSpeler(Speler speler)
         {
-             _spelerInterface.AddSpeler(speler);
+            _spelerInterface.AddSpeler(speler);
         }
 
         public void VoegNieuweTrainingToe(Training training)
@@ -49,14 +49,14 @@ namespace VoetbalProject.Domain
         {
             return _trainingInterface.GetAllTrainingByGroup(groep);
         }
-        
+
         public string Exporteer_NaarTextFile(Groep groep)
         {
             Dictionary<string, double> aanwezigheidPercentages = new();
             List<Speler> spelers = _spelerInterface.GetAllPlayerByGroup(groep);
             foreach (Speler speler in spelers)
             {
-                double percentage =  _aanwezigheidInterface.GetPercentageBySpeler(speler);
+                double percentage = _aanwezigheidInterface.GetPercentageBySpeler(speler);
                 if (percentage != _heeftNooitGetraint)
                 {
                     aanwezigheidPercentages.Add(speler.VolleNaam, percentage);
@@ -68,14 +68,15 @@ namespace VoetbalProject.Domain
                 "Naam;Percentage"
             };
 
-            foreach (var aanwezigheidLine in aanwezigheidPercentages) {
+            foreach (var aanwezigheidLine in aanwezigheidPercentages)
+            {
                 string line = $"{aanwezigheidLine.Key};{aanwezigheidLine.Value:F2}";
-                lines.Add(line) ;
+                lines.Add(line);
             }
 
             return string.Join("\n", lines);
         }
-        
+
         public void DeleteTraining(Training training)
         {
             _trainingInterface.DeleteTraining(training);
@@ -84,6 +85,26 @@ namespace VoetbalProject.Domain
         public void DeleteSpeler(long spelerId)
         {
             _spelerInterface.DeleteSpeler(spelerId);
+        }
+
+        public void VerwijderSpelerUitTraining(Training training, Speler speler)
+        {
+            _trainingInterface.VerwijderSpelerUitTraining(training, speler);
+        }
+
+        public Training GetTrainingById(long trainingId)
+        {
+            return _trainingInterface.GetTrainingById(trainingId);
+        }
+
+        public Training GetTrainingByDatum(DateOnly trainingDatum)
+        {
+            return _trainingInterface.GetTrainingByDatum(trainingDatum);
+        }
+
+        public double GetPercentageBySpeler(Speler speler)
+        {
+            return _aanwezigheidInterface.GetPercentageBySpeler(speler);
         }
     }
 }

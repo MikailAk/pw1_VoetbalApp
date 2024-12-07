@@ -33,8 +33,26 @@ namespace VoetbalProject.Presentation.Windows
                 DateTime? time = calendar.SelectedDate;
                 if (time != null)
                 {
-                    string formattedTime = time.Value.ToString("dd-MM-yyyy"); //formatteert de string in dag/maand/jaar formaat
-                    SchermManager.GoToThemaScherm(this, formattedTime);
+                    DateOnly dateOnly = DateOnly.FromDateTime(time.Value);
+                    Training traininToCheck = UseDomainManager._manager.GetTrainingByDatum(dateOnly);
+
+                    if (traininToCheck == null)
+                    {
+                        string formattedTime = time.Value.ToString("dd-MM-yyyy"); //formatteert de string in dag/maand/jaar formaat
+                        SchermManager.GoToThemaScherm(this, formattedTime);
+                    } else
+                    {
+                        MessageBoxResult result = MessageBox.Show(
+                        "Deze training bestaat al. Wil je hier naartoe gaan?", // Bericht
+                        "Training Bestaand", // Titel van de MessageBox
+                        MessageBoxButton.YesNo, // Opties voor de gebruiker
+                        MessageBoxImage.Question); // Pictogram voor de vraag
+
+                        if (result == MessageBoxResult.Yes)
+                        {
+                            SchermManager.GoToOverzichtSpelersWindow(this, traininToCheck);
+                        } 
+                    }
                 }
             }
         }
