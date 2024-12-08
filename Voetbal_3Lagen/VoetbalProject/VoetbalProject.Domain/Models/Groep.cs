@@ -18,6 +18,8 @@ namespace VoetbalProject.Domain.Models
             GroepNaam = groepNaam;
         }
 
+        
+
         public override string? ToString()
         {
             return GroepNaam;

@@ -34,7 +34,7 @@ namespace VoetbalProject.Presentation.Windows
                 if (time != null)
                 {
                     DateOnly dateOnly = DateOnly.FromDateTime(time.Value);
-                    Training traininToCheck = UseDomainManager._manager.GetTrainingByDatum(dateOnly);
+                    Training traininToCheck = UseDomainManager._manager.GetTrainingByDatum(dateOnly, GeselecteerdeGroepClass.CurrentGroup.GroepNaam);
 
                     if (time.Value.Date > DateTime.Now.Date)
                     {

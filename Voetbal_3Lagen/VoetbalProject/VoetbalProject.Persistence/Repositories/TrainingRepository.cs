@@ -260,56 +260,60 @@ namespace VoetbalProject.Persistence.Repositories
             return result;
         }
 
-        public Training GetTrainingByDatum(DateOnly trainingDatum)
+        public Training GetTrainingByDatum(DateOnly trainingDatum, string groepNaam)
+{
+    Training result = null;
+
+    try
+    {
+        using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
         {
-            Training result = null;
+            connection.Open();
 
-            try
+            // Query met JOIN om groepNaam te gebruiken in plaats van GroepId
+            string query = @"
+                SELECT t.Id, t.TrainingDatum, t.ThemaNaam, t.GroepId
+                FROM Training t
+                INNER JOIN Groep g ON t.GroepId = g.Id
+                WHERE t.TrainingDatum = @TrainingDatum AND g.GroepNaam = @GroepNaam
+                LIMIT 1;"; // Beperk het resultaat tot 1 training
+
+            using (SQLiteCommand command = new SQLiteCommand(query, connection))
             {
-                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                command.Parameters.AddWithValue("@TrainingDatum", trainingDatum.ToString("yyyy-MM-dd"));
+                command.Parameters.AddWithValue("@GroepNaam", groepNaam);
+
+                using (SQLiteDataReader reader = command.ExecuteReader())
                 {
-                    connection.Open();
-
-                    // Query om de training op te halen op basis van de TrainingDatum
-                    string query = @"
-                    SELECT t.Id, t.TrainingDatum, t.ThemaNaam, t.GroepId
-                    FROM Training t
-                    WHERE t.TrainingDatum = @TrainingDatum
-                    LIMIT 1;"; // Beperk het resultaat tot 1 training
-
-                    using (SQLiteCommand command = new SQLiteCommand(query, connection))
+                    if (reader.Read()) // Als we een resultaat hebben
                     {
-                        command.Parameters.AddWithValue("@TrainingDatum", trainingDatum.ToString("yyyy-MM-dd"));
+                        long id = (long)reader["Id"];
+                        DateOnly trainingDatumFromDb = DateOnly.Parse((string)reader["TrainingDatum"]);
+                        string themaNaam = (string)reader["ThemaNaam"];
+                        long groepId = (long)reader["GroepId"];
 
-                        using (SQLiteDataReader reader = command.ExecuteReader())
-                        {
-                            if (reader.Read()) // Als we een resultaat hebben
-                            {
-                                long id = (long)reader["Id"];
-                                DateOnly trainingDatumFromDb = DateOnly.Parse((string)reader["TrainingDatum"]);
-                                string themaNaam = (string)reader["ThemaNaam"];
-                                long groepId = (long)reader["GroepId"];
+                        // Haal de aanwezigheid op voor deze training
+                        Dictionary<Speler, string> aanwezigheden = _aanwezigheidMapper.GetAanwezighedenByTrainingId(id);
 
-                                // Haal de aanwezigheid op voor deze training
-                                Dictionary<Speler, string> aanwezigheden = _aanwezigheidMapper.GetAanwezighedenByTrainingId(id);
+                        // Haal de Groep op met het groepId
+                        Groep groep = _groepMapper.GetGroepById(groepId);
 
-                                // Haal de Groep op met het groepId
-                                Groep groep = _groepMapper.GetGroepById(groepId);
-
-                                // Maak een Training object met de opgehaalde gegevens
-                                result = new Training(id, trainingDatumFromDb, themaNaam, aanwezigheden, groep);
-                            }
-                        }
+                        // Maak een Training object met de opgehaalde gegevens
+                        result = new Training(id, trainingDatumFromDb, themaNaam, aanwezigheden, groep);
                     }
                 }
             }
-            catch (Exception ex)
-            {
-                throw new Exception($"Fout bij het ophalen van de training op datum {trainingDatum}: {ex.Message}");
-            }
-
-            return result; // Return null als er geen training is gevonden
         }
+    }
+    catch (Exception ex)
+    {
+        throw new Exception($"Fout bij het ophalen van de training op datum {trainingDatum} en groep {groepNaam}: {ex.Message}");
+    }
+
+    return result; // Return null als er geen training is gevonden
+}
+
+
 
 
     }

@@ -98,9 +98,9 @@ namespace VoetbalProject.Domain
             return _trainingInterface.GetTrainingById(trainingId);
         }
 
-        public Training GetTrainingByDatum(DateOnly trainingDatum)
+        public Training GetTrainingByDatum(DateOnly trainingDatum, string groepNaam)
         {
-            return _trainingInterface.GetTrainingByDatum(trainingDatum);
+            return _trainingInterface.GetTrainingByDatum(trainingDatum,groepNaam);
         }
 
         public void UpdateAanwezigheidStatus(Speler speler, string oudeStatus, string nieuweStatus, Training training)

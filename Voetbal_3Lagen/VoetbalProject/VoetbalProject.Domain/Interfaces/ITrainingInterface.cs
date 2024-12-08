@@ -14,6 +14,6 @@ namespace VoetbalProject.Domain.Interfaces
         void DeleteTraining(Training training);
         void VerwijderSpelerUitTraining(Training training, Speler speler);
         Training GetTrainingById(long trainingId);
-        Training GetTrainingByDatum(DateOnly trainingDatum);
+        Training GetTrainingByDatum(DateOnly trainingDatum, string groepNaam);
     }
 }
