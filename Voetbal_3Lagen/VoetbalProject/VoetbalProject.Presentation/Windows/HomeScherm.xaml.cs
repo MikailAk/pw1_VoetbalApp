@@ -61,12 +61,21 @@ namespace VoetbalProject.Presentation.Windows
                     {
                         File.WriteAllText(filePath, export);
 
-                        MessageBox.Show("Tis gelukt");
+                        MessageBox.Show(
+                            "Het bestand is succesvol opgeslagen!",
+                            "Succes",
+                            MessageBoxButton.OK,
+                            MessageBoxImage.Information
+                        );
                     }
-
-                    catch 
+                    catch
                     {
-                        MessageBox.Show("tis niet gelukt");
+                        MessageBox.Show(
+                            "Er is een fout opgetreden tijdens het opslaan van het bestand. Controleer of de locatie toegankelijk is en probeer het opnieuw.",
+                            "Fout",
+                            MessageBoxButton.OK,
+                            MessageBoxImage.Error
+                        );
                     }
                 }
 
