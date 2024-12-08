@@ -12,8 +12,8 @@
       }
     ],
     "additionalProbingPaths": [
-      "C:\\Users\\lenne\\.dotnet\\store\\|arch|\\|tfm|",
-      "C:\\Users\\lenne\\.nuget\\packages"
+      "C:\\Users\\Shaun\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\Shaun\\.nuget\\packages"
     ],
     "configProperties": {
       "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": true,

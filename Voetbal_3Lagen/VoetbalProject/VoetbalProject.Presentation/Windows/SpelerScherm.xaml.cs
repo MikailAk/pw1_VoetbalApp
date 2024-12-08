@@ -82,8 +82,10 @@ namespace VoetbalProject.Presentation.Windows
         private void UpdateList()
         {
             List<Speler> spelers = UseDomainManager._manager.GetAllSpelersByGroep(GeselecteerdeGroepClass.CurrentGroup);
-            PlayerList.ItemsSource = spelers;
-            RugNummerList.ItemsSource = spelers;
+            List<Speler> updatedAanwezigheidSpelers = UseDomainManager._manager.VulAanwezigheidsProcentIn(spelers);
+            PlayerList.ItemsSource = updatedAanwezigheidSpelers;
+            RugNummerList.ItemsSource = updatedAanwezigheidSpelers;
+            AanwezigheidsProcentList.ItemsSource = updatedAanwezigheidSpelers;
         }
     }
 }

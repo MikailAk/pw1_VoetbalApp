@@ -14,6 +14,7 @@ namespace VoetbalProject.Domain.Models
         private string _standaardAchterNaam = "Janssens";
         private string _voornaam;
         private string _achternaam;
+        private double _aanwezigheidsProcent;
 
         public string Voornaam
         {
@@ -53,6 +54,23 @@ namespace VoetbalProject.Domain.Models
         }
         public string VolleNaam => $"{Voornaam} {Achternaam}";
         public long RugNummer { get; set; }
+        public double AanwezigheidsProcent
+        {
+            get => _aanwezigheidsProcent;
+            set => _aanwezigheidsProcent = Math.Round(value); // Rond af naar boven/benden gebaseerd op de input
+        }
+        public string GeformatteerdeProcent
+        {
+            get
+            {
+                if (_aanwezigheidsProcent == -1)
+                {
+                    return "n.v.t."; //geef niet van toepassing als er geen trainingen gelinked zijn
+                }
+                return $"{_aanwezigheidsProcent}%";
+            }
+        }
+
 
         public Speler(long id, string voornaam, string achternaam, long rugNummer)
         {

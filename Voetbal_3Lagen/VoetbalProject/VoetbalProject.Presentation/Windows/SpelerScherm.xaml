@@ -88,7 +88,7 @@
             <ListBox Name="AanwezigheidsProcentList" FontSize="20" Grid.Column="2" Grid.Row="1" Background="Beige" IsHitTestVisible="False">
                 <ListBox.ItemTemplate>
                     <DataTemplate>
-                        <TextBlock Text="{Binding Aanwezigheidsprocent}" Margin="10" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="17" />
+                        <TextBlock Text="{Binding GeformatteerdeProcent}" Margin="10" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="17" />
                     </DataTemplate>
                 </ListBox.ItemTemplate>
             </ListBox>

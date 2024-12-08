@@ -107,5 +107,14 @@ namespace VoetbalProject.Domain
         {
             _aanwezigheidInterface.UpdateAanwezigheidStatus(speler, oudeStatus, nieuweStatus, training);
         }
+        public List<Speler> VulAanwezigheidsProcentIn(List<Speler> spelers)
+        {
+            foreach (Speler speler in spelers)
+            {
+                double percentage = _aanwezigheidInterface.GetPercentageBySpeler(speler);
+                speler.AanwezigheidsProcent = percentage;
+            }
+            return spelers;
+        }
     }
 }
