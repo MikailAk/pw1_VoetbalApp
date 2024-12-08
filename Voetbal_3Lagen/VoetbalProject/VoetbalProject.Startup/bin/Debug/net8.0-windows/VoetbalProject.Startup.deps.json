@@ -199,10 +199,7 @@
           "System.Data.SQLite": "1.0.119"
         },
         "runtime": {
-          "VoetbalProject.Domain.dll": {
-            "assemblyVersion": "1.0.0",
-            "fileVersion": "1.0.0.0"
-          }
+          "VoetbalProject.Domain.dll": {}
         }
       },
       "VoetbalProject.Persistence/1.0.0": {
@@ -211,10 +208,7 @@
           "VoetbalProject.Domain": "1.0.0"
         },
         "runtime": {
-          "VoetbalProject.Persistence.dll": {
-            "assemblyVersion": "1.0.0",
-            "fileVersion": "1.0.0.0"
-          }
+          "VoetbalProject.Persistence.dll": {}
         }
       },
       "VoetbalProject.Presentation/1.0.0": {
@@ -222,10 +216,7 @@
           "VoetbalProject.Domain": "1.0.0"
         },
         "runtime": {
-          "VoetbalProject.Presentation.dll": {
-            "assemblyVersion": "1.0.0",
-            "fileVersion": "1.0.0.0"
-          }
+          "VoetbalProject.Presentation.dll": {}
         }
       }
     }
