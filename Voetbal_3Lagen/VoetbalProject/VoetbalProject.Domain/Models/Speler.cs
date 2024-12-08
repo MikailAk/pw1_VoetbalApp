@@ -15,6 +15,7 @@ namespace VoetbalProject.Domain.Models
         private string _voornaam;
         private string _achternaam;
         private double _aanwezigheidsProcent;
+        private long _rugNummer;
 
         public string Voornaam
         {
@@ -53,7 +54,24 @@ namespace VoetbalProject.Domain.Models
             }
         }
         public string VolleNaam => $"{Voornaam} {Achternaam}";
-        public long RugNummer { get; set; }
+        public long RugNummer
+        {
+            get
+            {
+                return _rugNummer;
+            }
+            set
+            {
+                if (value < 1 || value > 99)
+                {
+                    throw new Exception("Rugnummer moet tussen 1 en 99 liggen");
+                }
+                else
+                {
+                    _rugNummer = value;
+                }
+            }
+        }
         public double AanwezigheidsProcent
         {
             get => _aanwezigheidsProcent;

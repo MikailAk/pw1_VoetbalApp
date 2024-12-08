@@ -110,5 +110,46 @@ namespace VoetbalProject.Presentation.Windows
                 }
             }
         }
+
+        // Synchroniseer scrollen bij ScrollChanged
+        private void ScrollViewer_ScrollChanged(object sender, ScrollChangedEventArgs e)
+        {
+            // Controleer of de verandering afkomstig is van de NaamScrollViewer
+            if (sender == NaamScrollViewer)
+            {
+                // Als de NaamScrollViewer verschuift, willen we dat de StatusScrollViewer
+                // hetzelfde doet. Dit gebeurt door de verticale offset van StatusScrollViewer
+                // gelijk te stellen aan de offset van NaamScrollViewer.
+                StatusScrollViewer.ScrollToVerticalOffset(e.VerticalOffset);
+            }
+            // Controleer of de verandering afkomstig is van de StatusScrollViewer
+            else if (sender == StatusScrollViewer)
+            {
+                // Als de StatusScrollViewer verschuift, willen we dat de NaamScrollViewer
+                // hetzelfde doet. Dit gebeurt door de verticale offset van NaamScrollViewer
+                // gelijk te stellen aan de offset van StatusScrollViewer.
+                NaamScrollViewer.ScrollToVerticalOffset(e.VerticalOffset);
+            }
+        }
+
+        // Synchroniseer scrollen bij muiswiel scrollen
+        private void ScrollViewer_PreviewMouseWheel(object sender, MouseWheelEventArgs e)
+        {
+            // Controleer of het muiswiel is gebruikt op de NaamScrollViewer
+            if (sender == NaamScrollViewer)
+            {
+                // Als het muiswiel naar beneden wordt gedraaid (Delta < 0), verschuif de StatusScrollViewer naar beneden
+                // Als het muiswiel naar boven wordt gedraaid (Delta > 0), verschuif de StatusScrollViewer naar boven
+                StatusScrollViewer.ScrollToVerticalOffset(NaamScrollViewer.VerticalOffset + (e.Delta > 0 ? -20 : 20));
+            }
+            // Controleer of het muiswiel is gebruikt op de StatusScrollViewer
+            else if (sender == StatusScrollViewer)
+            {
+                // Als het muiswiel naar beneden wordt gedraaid (Delta < 0), verschuif de NaamScrollViewer naar beneden
+                // Als het muiswiel naar boven wordt gedraaid (Delta > 0), verschuif de NaamScrollViewer naar boven
+                NaamScrollViewer.ScrollToVerticalOffset(StatusScrollViewer.VerticalOffset + (e.Delta > 0 ? -20 : 20));
+            }
+        }
+
     }
 }

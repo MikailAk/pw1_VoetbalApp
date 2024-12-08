@@ -61,15 +61,18 @@
             <TextBlock Grid.Column="0" Grid.Row="0" Margin="10,4,4,4" Text="Naam" FontFamily="Verdana" FontSize="16" FontWeight="Bold"/>
             <TextBlock Grid.Column="1" Grid.Row="0" Margin="10,4,4,4" Text="Status" FontFamily="Verdana" FontSize="16" FontWeight="Bold"/>
 
-
-            <ListBox Name="PlayerList" FontSize="20" Grid.Column="0" Grid.Row="1" Background="Beige" ScrollViewer.HorizontalScrollBarVisibility="Disabled" SelectionChanged="SelectionChangedListBox">
+            <ScrollViewer Grid.Column="0" Grid.Row="1" Name="NaamScrollViewer" VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Hidden" ScrollChanged="ScrollViewer_ScrollChanged" PreviewMouseWheel="ScrollViewer_PreviewMouseWheel">
+                <ListBox Name="PlayerList" FontSize="20" Grid.Column="0" Grid.Row="1" Background="Beige" ScrollViewer.HorizontalScrollBarVisibility="Disabled" SelectionChanged="SelectionChangedListBox">
                 <ListBox.ItemTemplate>
                     <DataTemplate>
                         <TextBlock Text="{Binding Key.VolleNaam}" Margin="5" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14"/>
                     </DataTemplate>
                 </ListBox.ItemTemplate>
             </ListBox>
+            </ScrollViewer>
 
+
+            <ScrollViewer Grid.Column="1" Grid.Row="1" Name="StatusScrollViewer" VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Hidden" ScrollChanged="ScrollViewer_ScrollChanged" PreviewMouseWheel="ScrollViewer_PreviewMouseWheel">
             <ListBox Name="AanwezigheidList" FontSize="20" Grid.Column="1" Grid.Row="1" Background="Beige"  SelectionChanged="AanwezigheidList_SelectionChanged" MouseDoubleClick="AanwezigheidList_MouseDoubleClick">
                 <ListBox.ItemTemplate>
                     <DataTemplate>
@@ -77,6 +80,7 @@
                     </DataTemplate>
                 </ListBox.ItemTemplate>
             </ListBox>
+            </ScrollViewer>
         </Grid>
 
 

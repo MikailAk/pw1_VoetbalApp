@@ -88,5 +88,47 @@ namespace VoetbalProject.Persistence.Repositories
             }
             return groep;
         }
+
+        public int GetGroupSpelerCount(Groep groep)
+        {
+            int spelerCount = 0;
+
+            try
+            {
+                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    string query = $@"
+                    SELECT COUNT(*) AS SpelerCount
+                    FROM Speler s
+                    INNER JOIN Groep g ON s.GroepId = g.Id
+                    WHERE g.GroepNaam = @GroepNaam
+                    AND s.IsDeleted = false"; // Alleen checken of de speler niet verwijderd is
+
+                    using (SQLiteCommand command = new SQLiteCommand(query, connection))
+                    {
+                        command.Parameters.AddWithValue("@GroepNaam", groep.GroepNaam);
+
+                        using (SQLiteDataReader reader = command.ExecuteReader())
+                        {
+                            if (reader.Read())
+                            {
+                                spelerCount = reader.GetInt32(0); // Het eerste veld bevat het aantal spelers
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Fout bij het ophalen van het aantal spelers in de groep '{groep.GroepNaam}': {ex.Message}");
+            }
+
+            return spelerCount;
+        }
+
+
+
     }
 }

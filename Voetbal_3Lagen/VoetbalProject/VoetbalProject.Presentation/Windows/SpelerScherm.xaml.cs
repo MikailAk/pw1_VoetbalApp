@@ -87,5 +87,71 @@ namespace VoetbalProject.Presentation.Windows
             RugNummerList.ItemsSource = updatedAanwezigheidSpelers;
             AanwezigheidsProcentList.ItemsSource = updatedAanwezigheidSpelers;
         }
+
+
+
+
+        // Synchroniseer scrollen bij ScrollChanged
+        // Synchroniseer scrollen bij ScrollChanged
+        private void ScrollViewer_ScrollChanged(object sender, ScrollChangedEventArgs e)
+        {
+            // Controleer of de verandering afkomstig is van de NaamScrollViewer
+            if (sender == NaamScrollViewer)
+            {
+                // Als de NaamScrollViewer verschuift, willen we dat de RugNrScrollViewer en AanwScrollViewer
+                // hetzelfde doen. Dit gebeurt door de verticale offset van RugNrScrollViewer en AanwScrollViewer
+                // gelijk te stellen aan de offset van NaamScrollViewer.
+                RugNrScrollViewer.ScrollToVerticalOffset(e.VerticalOffset);
+                AanwScrollViewer.ScrollToVerticalOffset(e.VerticalOffset);
+            }
+            // Controleer of de verandering afkomstig is van de RugNrScrollViewer
+            else if (sender == RugNrScrollViewer)
+            {
+                // Als de RugNrScrollViewer verschuift, willen we dat de NaamScrollViewer en AanwScrollViewer
+                // hetzelfde doen. Dit gebeurt door de verticale offset van NaamScrollViewer en AanwScrollViewer
+                // gelijk te stellen aan de offset van RugNrScrollViewer.
+                NaamScrollViewer.ScrollToVerticalOffset(e.VerticalOffset);
+                AanwScrollViewer.ScrollToVerticalOffset(e.VerticalOffset);
+            }
+            // Controleer of de verandering afkomstig is van de AanwScrollViewer
+            else if (sender == AanwScrollViewer)
+            {
+                // Als de AanwScrollViewer verschuift, willen we dat de NaamScrollViewer en RugNrScrollViewer
+                // hetzelfde doen. Dit gebeurt door de verticale offset van NaamScrollViewer en RugNrScrollViewer
+                // gelijk te stellen aan de offset van AanwScrollViewer.
+                NaamScrollViewer.ScrollToVerticalOffset(e.VerticalOffset);
+                RugNrScrollViewer.ScrollToVerticalOffset(e.VerticalOffset);
+            }
+        }
+
+        // Synchroniseer scrollen bij muiswiel scrollen
+        private void ScrollViewer_PreviewMouseWheel(object sender, MouseWheelEventArgs e)
+        {
+            // Controleer of het muiswiel is gebruikt op de NaamScrollViewer
+            if (sender == NaamScrollViewer)
+            {
+                // Als het muiswiel naar beneden wordt gedraaid (Delta < 0), verschuif de RugNrScrollViewer en AanwScrollViewer naar beneden
+                // Als het muiswiel naar boven wordt gedraaid (Delta > 0), verschuif de RugNrScrollViewer en AanwScrollViewer naar boven
+                RugNrScrollViewer.ScrollToVerticalOffset(NaamScrollViewer.VerticalOffset + (e.Delta > 0 ? -20 : 20));
+                AanwScrollViewer.ScrollToVerticalOffset(NaamScrollViewer.VerticalOffset + (e.Delta > 0 ? -20 : 20));
+            }
+            // Controleer of het muiswiel is gebruikt op de RugNrScrollViewer
+            else if (sender == RugNrScrollViewer)
+            {
+                // Als het muiswiel naar beneden wordt gedraaid (Delta < 0), verschuif de NaamScrollViewer naar beneden
+                // Als het muiswiel naar boven wordt gedraaid (Delta > 0), verschuif de NaamScrollViewer naar boven
+                NaamScrollViewer.ScrollToVerticalOffset(RugNrScrollViewer.VerticalOffset + (e.Delta > 0 ? -20 : 20));
+                RugNrScrollViewer.ScrollToVerticalOffset(RugNrScrollViewer.VerticalOffset + (e.Delta > 0 ? -20 : 20));
+            }
+            // Controleer of het muiswiel is gebruikt op de AanwScrollViewer
+            else if (sender == AanwScrollViewer)
+            {
+                // Als het muiswiel naar beneden wordt gedraaid (Delta < 0), verschuif de NaamScrollViewer en RugNrScrollViewer naar beneden
+                // Als het muiswiel naar boven wordt gedraaid (Delta > 0), verschuif de NaamScrollViewer en RugNrScrollViewer naar boven
+                NaamScrollViewer.ScrollToVerticalOffset(AanwScrollViewer.VerticalOffset + (e.Delta > 0 ? -20 : 20));
+                RugNrScrollViewer.ScrollToVerticalOffset(AanwScrollViewer.VerticalOffset + (e.Delta > 0 ? -20 : 20));
+            }
+        }
+
     }
 }

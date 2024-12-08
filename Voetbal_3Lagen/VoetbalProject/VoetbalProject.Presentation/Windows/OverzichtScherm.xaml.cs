@@ -26,6 +26,7 @@ namespace VoetbalProject.Presentation.Windows
             InitializeComponent();
             UpdateList();
         }
+
         private void NavigateToNextWindow(object sender, RoutedEventArgs e)
         {
             if (sender is Button button)
@@ -73,6 +74,52 @@ namespace VoetbalProject.Presentation.Windows
             List<Training> trainingList = UseDomainManager._manager.GetAlleTrainingenByGroep(GeselecteerdeGroepClass.CurrentGroup);
             TrainingenDatumList.ItemsSource = trainingList;
             TrainingInfoList.ItemsSource = trainingList;
+        }
+
+
+
+
+
+
+        // Synchroniseer scrollen bij ScrollChanged
+        private void ScrollViewer_ScrollChanged(object sender, ScrollChangedEventArgs e)
+        {
+            // Controleer of de verandering afkomstig is van de DatumScrollViewer
+            if (sender == DatumScrollViewer)
+            {
+                // Als de DatumScrollViewer verschuift, willen we dat de ThemaScrollViewer
+                // hetzelfde doet. Dit gebeurt door de verticale offset van ThemaScrollViewer
+                // gelijk te stellen aan de offset van DatumScrollViewer.
+                ThemaScrollViewer.ScrollToVerticalOffset(e.VerticalOffset);
+            }
+            // Controleer of de verandering afkomstig is van de ThemaScrollViewer
+            else if (sender == ThemaScrollViewer)
+            {
+                // Als de ThemaScrollViewer verschuift, willen we dat de DatumScrollViewer
+                // hetzelfde doet. Dit gebeurt door de verticale offset van DatumScrollViewer
+                // gelijk te stellen aan de offset van ThemaScrollViewer.
+                DatumScrollViewer.ScrollToVerticalOffset(e.VerticalOffset);
+            }
+        }
+
+
+        // Synchroniseer scrollen bij muiswiel scrollen
+        private void ScrollViewer_PreviewMouseWheel(object sender, MouseWheelEventArgs e)
+        {
+            // Controleer of het muiswiel is gebruikt op de DatumScrollViewer
+            if (sender == DatumScrollViewer)
+            {
+                // Als het muiswiel naar beneden wordt gedraaid (Delta < 0), verschuif de ThemaScrollViewer naar beneden
+                // Als het muiswiel naar boven wordt gedraaid (Delta > 0), verschuif de ThemaScrollViewer naar boven
+                ThemaScrollViewer.ScrollToVerticalOffset(DatumScrollViewer.VerticalOffset + (e.Delta > 0 ? -20 : 20));
+            }
+            // Controleer of het muiswiel is gebruikt op de ThemaScrollViewer
+            else if (sender == ThemaScrollViewer)
+            {
+                // Als het muiswiel naar beneden wordt gedraaid (Delta < 0), verschuif de DatumScrollViewer naar beneden
+                // Als het muiswiel naar boven wordt gedraaid (Delta > 0), verschuif de DatumScrollViewer naar boven
+                DatumScrollViewer.ScrollToVerticalOffset(ThemaScrollViewer.VerticalOffset + (e.Delta > 0 ? -20 : 20));
+            }
         }
     }
 }

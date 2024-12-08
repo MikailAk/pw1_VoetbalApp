@@ -55,22 +55,25 @@
             <TextBlock Grid.Column="0" Grid.Row="0" Margin="10,4,4,4" Text="Datum" FontFamily="Verdana" FontSize="16" FontWeight="Bold"/>
             <TextBlock Grid.Column="1" Grid.Row="0" Margin="10,4,4,4" Text="Thema" FontFamily="Verdana" FontSize="16" FontWeight="Bold"/>
 
-
-            <ListBox Name="TrainingenDatumList"  Grid.Column="0" Grid.Row="1" Background="Beige" ScrollViewer.HorizontalScrollBarVisibility="Disabled" IsHitTestVisible="False" >
+            <ScrollViewer Grid.Column="0" Grid.Row="1" Name="DatumScrollViewer" VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Hidden" ScrollChanged="ScrollViewer_ScrollChanged" PreviewMouseWheel="ScrollViewer_PreviewMouseWheel">
+                <ListBox Name="TrainingenDatumList"  Grid.Column="0" Grid.Row="1" Background="Beige" ScrollViewer.HorizontalScrollBarVisibility="Disabled" IsHitTestVisible="False" ScrollViewer.VerticalScrollBarVisibility="Disabled" >
                 <ListBox.ItemTemplate>
                     <DataTemplate>
                         <TextBlock Text="{Binding GeformatteerdeDatum}" Margin="2,10,2,10" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16"/>
                     </DataTemplate>
                 </ListBox.ItemTemplate>
             </ListBox>
-  
-            <ListBox Name="TrainingInfoList" Grid.Column="1" Grid.Row="1" Background="Beige" MouseDoubleClick="TraininInfoListItemClicked" SelectionChanged="SpelerListBoxSelected">
+            </ScrollViewer>
+
+            <ScrollViewer  Grid.Column="1" Grid.Row="1" Name="ThemaScrollViewer" VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Hidden" ScrollChanged="ScrollViewer_ScrollChanged" PreviewMouseWheel="ScrollViewer_PreviewMouseWheel">
+            <ListBox Name="TrainingInfoList" Background="Beige" MouseDoubleClick="TraininInfoListItemClicked" SelectionChanged="SpelerListBoxSelected" ScrollViewer.VerticalScrollBarVisibility="Disabled" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
                 <ListBox.ItemTemplate>
                     <DataTemplate>
                         <TextBlock Text="{Binding}" Margin="5,10,2,10" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16" />
                     </DataTemplate>
                 </ListBox.ItemTemplate>
             </ListBox>
+            </ScrollViewer>
         </Grid>
 
 

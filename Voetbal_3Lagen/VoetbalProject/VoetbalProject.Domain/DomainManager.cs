@@ -116,5 +116,9 @@ namespace VoetbalProject.Domain
             }
             return spelers;
         }
+        public int GetGroupSpelerCount(Groep groep)
+        {
+            return _groepInterface.GetGroupSpelerCount(groep);
+        }
     }
 }

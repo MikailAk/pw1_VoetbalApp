@@ -36,6 +36,16 @@ namespace VoetbalProject.Presentation.Windows
                     DateOnly dateOnly = DateOnly.FromDateTime(time.Value);
                     Training traininToCheck = UseDomainManager._manager.GetTrainingByDatum(dateOnly);
 
+                    if (time.Value.Date > DateTime.Now.Date)
+                    {
+                        MessageBox.Show(
+                            "Je kunt geen toekomstige datums selecteren.", // Bericht
+                            "Ongeldige Datum", // Titel van de MessageBox
+                            MessageBoxButton.OK, // Opties voor de gebruiker
+                            MessageBoxImage.Warning); // Pictogram voor waarschuwing
+                        return; // Stop de methode
+                    }
+
                     if (traininToCheck == null)
                     {
                         string formattedTime = time.Value.ToString("dd-MM-yyyy"); //formatteert de string in dag/maand/jaar formaat

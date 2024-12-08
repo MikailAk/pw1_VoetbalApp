@@ -24,22 +24,40 @@ namespace VoetbalProject.Presentation.Windows
         {
             InitializeComponent();
         }
+
+
+
+
         private void CreateSpeler(object sender, RoutedEventArgs e)
         {
-            string ingegevenVoornaam = IngegevenVoornaam.Text;
-            string ingegevenAchternaam = IngegevenAchternaam.Text;
-            int ingegevenRugnummer;
-
-            if (int.TryParse(IngegevenRugnummer.Text, out ingegevenRugnummer))
+            try
             {
+                string ingegevenVoornaam = IngegevenVoornaam.Text;
+                string ingegevenAchternaam = IngegevenAchternaam.Text;
+                int aantalSpelers = UseDomainManager._manager.GetGroupSpelerCount(GeselecteerdeGroepClass.CurrentGroup);
+                int maxAantalSpeler = 30;
+                int ingegevenRugnummer;
+                bool isGeldigRugnummer = int.TryParse(IngegevenRugnummer.Text, out ingegevenRugnummer);
+
+                if (!isGeldigRugnummer)
+                {
+                    throw new FormatException("Het rugnummer is niet geldig. Voer een geldig nummer in.");
+                }
+
+                if (aantalSpelers >= maxAantalSpeler)
+                {
+                    MessageBox.Show("De groep heeft al het maximale aantal spelers bereikt.", "Fout", MessageBoxButton.OK, MessageBoxImage.Error);
+                    return; //Stop de volgende methodes
+                }
+
                 Speler nieuweSpeler = new Speler(-1, ingegevenVoornaam, ingegevenAchternaam, ingegevenRugnummer);
                 UseDomainManager._manager.AddSpeler(nieuweSpeler);
                 MessageBox.Show("Speler was aangemaakt", "Success", MessageBoxButton.OK, MessageBoxImage.Information);
                 this.Close();
             }
-            else
+            catch (Exception ex)
             {
-                MessageBox.Show("Het rugnummer is niet geldig. Voer een geldig nummer in.", "Fout", MessageBoxButton.OK, MessageBoxImage.Error);
+                MessageBox.Show(ex.Message, "Fout", MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }
     }

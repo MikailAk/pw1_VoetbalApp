@@ -10,5 +10,6 @@ namespace VoetbalProject.Domain.Interfaces
     public interface IGroepInterface
     {
         List<Groep> GetGroepen();
+        int GetGroupSpelerCount(Groep groep);
     }
 }

@@ -73,8 +73,9 @@
                 </Button.Resources>
             </Button>
 
-            <Button Content="dribbelen" Margin="20" Padding="14" FontSize="25" FontFamily="Verdana" Background="ForestGreen" Foreground="White" Click="ThemaButtonClicked" >
+            <Button Content="Dribbelen" Margin="20" Padding="14" FontSize="25" FontFamily="Verdana" Background="ForestGreen" Foreground="White" Click="ThemaButtonClicked" >
                 <Button.Resources>
+                    
                     <Style TargetType="Border">
                         <Setter Property="CornerRadius" Value="10"/>
                     </Style>
@@ -82,7 +83,7 @@
             </Button>
 
             <TextBlock Text="Andere:" Margin="20,0,20,0" FontFamily="Verdana" FontSize="13"/>
-            <TextBox Padding="10" Margin="20,5,20,0" MaxWidth="320" AcceptsReturn="True" GotFocus="UserSelectesTextBox" SelectionChanged="CheckOfUserInputNietLeegIs" Name="OtherTextBox" />
+            <TextBox Padding="10" Margin="20,5,20,0" MaxWidth="320" AcceptsReturn="True" GotFocus="UserSelectesTextBox" SelectionChanged="CheckOfUserInputNietLeegIs" Name="OtherTextBox" MaxLength="20"/>
         </StackPanel>
 
         <Button Grid.Row="3" Name="VolgendeButton" Content="Volgende" FontSize="15" Background="ForestGreen" Foreground="White" IsEnabled="False" Click="VolgendeButtonClicked"/>
