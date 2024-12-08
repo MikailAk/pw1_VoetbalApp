@@ -67,7 +67,7 @@ namespace VoetbalProject.Presentation.Windows
                 if (radioButton != null && radioButton.DataContext is Speler speler)
                 {
                     _selectedSpeler = speler;
-                    AfwezigheidScherm afwezigheidScherm = new();
+                    AfwezigheidScherm afwezigheidScherm = new(false);
                     bool? SuccesfullyCLickedOnSave = SchermManager.OpenAfwezigheidDialog(this, speler, afwezigheidScherm);
 
                     if (SuccesfullyCLickedOnSave == true)

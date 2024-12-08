@@ -96,7 +96,7 @@ namespace VoetbalProject.Presentation.Windows
             {
                 Speler speler = selectedItem.Key;
                 string oudeStatus = selectedItem.Value;
-                AfwezigheidScherm afwezigheidScherm = new AfwezigheidScherm();
+                AfwezigheidScherm afwezigheidScherm = new AfwezigheidScherm(true);
                 bool? isGelukt = SchermManager.OpenAfwezigheidDialog(this, speler, afwezigheidScherm);
 
                 if (isGelukt == true)

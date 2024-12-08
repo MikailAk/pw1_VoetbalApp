@@ -92,7 +92,6 @@ namespace VoetbalProject.Presentation.Windows
 
 
         // Synchroniseer scrollen bij ScrollChanged
-        // Synchroniseer scrollen bij ScrollChanged
         private void ScrollViewer_ScrollChanged(object sender, ScrollChangedEventArgs e)
         {
             // Controleer of de verandering afkomstig is van de NaamScrollViewer

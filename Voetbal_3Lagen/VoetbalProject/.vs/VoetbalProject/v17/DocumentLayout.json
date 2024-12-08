@@ -3,92 +3,32 @@
   "WorkspaceRootPath": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\overzichtspelersscherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\overzichtspelersscherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\overzichtspelersscherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\overzichtspelersscherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9538606D-AEBB-44E3-839F-C8BFA46D4A6D}|VoetbalProject.Domain\\VoetbalProject.Domain.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.domain\\models\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9538606D-AEBB-44E3-839F-C8BFA46D4A6D}|VoetbalProject.Domain\\VoetbalProject.Domain.csproj|solutionrelative:voetbalproject.domain\\models\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9538606D-AEBB-44E3-839F-C8BFA46D4A6D}|VoetbalProject.Domain\\VoetbalProject.Domain.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.domain\\models\\speler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9538606D-AEBB-44E3-839F-C8BFA46D4A6D}|VoetbalProject.Domain\\VoetbalProject.Domain.csproj|solutionrelative:voetbalproject.domain\\models\\speler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\overzichtscherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\overzichtscherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\overzichtscherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\overzichtscherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\spelerscherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\spelerscherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\spelerscherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\spelerscherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\themaselectiescherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\themaselectiescherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\speleraanmakenscherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\speleraanmakenscherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\speleraanmakenscherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\speleraanmakenscherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\spelerbewerkscherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\spelerbewerkscherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3C40953D-2DD1-418F-86C8-619DC1C64022}|VoetbalProject.Persistence\\VoetbalProject.Persistence.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.persistence\\repositories\\groeprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3C40953D-2DD1-418F-86C8-619DC1C64022}|VoetbalProject.Persistence\\VoetbalProject.Persistence.csproj|solutionrelative:voetbalproject.persistence\\repositories\\groeprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3C40953D-2DD1-418F-86C8-619DC1C64022}|VoetbalProject.Persistence\\VoetbalProject.Persistence.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.persistence\\repositories\\spelerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3C40953D-2DD1-418F-86C8-619DC1C64022}|VoetbalProject.Persistence\\VoetbalProject.Persistence.csproj|solutionrelative:voetbalproject.persistence\\repositories\\spelerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\schermmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\schermmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\spelerbewerkscherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\spelerbewerkscherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9538606D-AEBB-44E3-839F-C8BFA46D4A6D}|VoetbalProject.Domain\\VoetbalProject.Domain.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.domain\\domainmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9538606D-AEBB-44E3-839F-C8BFA46D4A6D}|VoetbalProject.Domain\\VoetbalProject.Domain.csproj|solutionrelative:voetbalproject.domain\\domainmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\spelerscherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\spelerscherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3C40953D-2DD1-418F-86C8-619DC1C64022}|VoetbalProject.Persistence\\VoetbalProject.Persistence.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.persistence\\repositories\\aanwezigheidrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3C40953D-2DD1-418F-86C8-619DC1C64022}|VoetbalProject.Persistence\\VoetbalProject.Persistence.csproj|solutionrelative:voetbalproject.persistence\\repositories\\aanwezigheidrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9538606D-AEBB-44E3-839F-C8BFA46D4A6D}|VoetbalProject.Domain\\VoetbalProject.Domain.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.domain\\interfaces\\igroepinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9538606D-AEBB-44E3-839F-C8BFA46D4A6D}|VoetbalProject.Domain\\VoetbalProject.Domain.csproj|solutionrelative:voetbalproject.domain\\interfaces\\igroepinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9538606D-AEBB-44E3-839F-C8BFA46D4A6D}|VoetbalProject.Domain\\VoetbalProject.Domain.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.domain\\models\\groep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9538606D-AEBB-44E3-839F-C8BFA46D4A6D}|VoetbalProject.Domain\\VoetbalProject.Domain.csproj|solutionrelative:voetbalproject.domain\\models\\groep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\homescherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\homescherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\afwezigheidscherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\afwezigheidscherm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\themaselectiescherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\themaselectiescherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|c:\\non_ondrive_map\\vakken_sem3\\projectwerk1\\voetbal_app\\projectwerk\\voetbal_3lagen\\voetbalproject\\voetbalproject.presentation\\windows\\datumtrainingscherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0123989D-4C60-4042-AD43-EA6B0F2B1743}|VoetbalProject.Presentation\\VoetbalProject.Presentation.csproj|solutionrelative:voetbalproject.presentation\\windows\\datumtrainingscherm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -98,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -107,267 +47,101 @@
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Training.cs",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\Models\\Training.cs",
-              "RelativeDocumentMoniker": "VoetbalProject.Domain\\Models\\Training.cs",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\Models\\Training.cs",
-              "RelativeToolTip": "VoetbalProject.Domain\\Models\\Training.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAA5wC4AAAAJAAAAAAAAAA==",
+              "Title": "SchermManager.cs",
+              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\SchermManager.cs",
+              "RelativeDocumentMoniker": "VoetbalProject.Presentation\\SchermManager.cs",
+              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\SchermManager.cs",
+              "RelativeToolTip": "VoetbalProject.Presentation\\SchermManager.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAgwJYAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T02:48:49.41Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "OverzichtSpelersScherm.xaml.cs",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\OverzichtSpelersScherm.xaml.cs",
-              "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\OverzichtSpelersScherm.xaml.cs",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\OverzichtSpelersScherm.xaml.cs",
-              "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\OverzichtSpelersScherm.xaml.cs",
-              "ViewState": "AgIAAFUAAAAAAAAAAAAowHQAAABQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T02:44:39.391Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "OverzichtScherm.xaml.cs",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\OverzichtScherm.xaml.cs",
-              "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\OverzichtScherm.xaml.cs",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\OverzichtScherm.xaml.cs",
-              "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\OverzichtScherm.xaml.cs",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAowGUAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T01:21:12.916Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "OverzichtScherm.xaml",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\OverzichtScherm.xaml",
-              "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\OverzichtScherm.xaml",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\OverzichtScherm.xaml",
-              "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\OverzichtScherm.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2024-12-08T01:15:43.945Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "SpelerScherm.xaml.cs",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml.cs",
-              "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml.cs",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml.cs",
-              "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml.cs",
-              "ViewState": "AgIAAFMAAAAAAAAAAAAkwHcAAABgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T00:09:55.189Z",
+              "WhenOpened": "2024-12-08T03:47:12.121Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "OverzichtSpelersScherm.xaml",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\OverzichtSpelersScherm.xaml",
-              "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\OverzichtSpelersScherm.xaml",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\OverzichtSpelersScherm.xaml",
-              "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\OverzichtSpelersScherm.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2024-12-08T01:15:47.868Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Speler.cs",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\Models\\Speler.cs",
-              "RelativeDocumentMoniker": "VoetbalProject.Domain\\Models\\Speler.cs",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\Models\\Speler.cs",
-              "RelativeToolTip": "VoetbalProject.Domain\\Models\\Speler.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAmwEUAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T00:10:10.867Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "SpelerScherm.xaml",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml",
-              "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml",
-              "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2024-12-08T00:11:08.707Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ThemaSelectieScherm.xaml",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\ThemaSelectieScherm.xaml",
-              "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\ThemaSelectieScherm.xaml",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\ThemaSelectieScherm.xaml",
-              "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\ThemaSelectieScherm.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2024-12-08T00:22:30.133Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "SpelerAanmakenScherm.xaml",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerAanmakenScherm.xaml",
-              "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\SpelerAanmakenScherm.xaml",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerAanmakenScherm.xaml",
-              "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\SpelerAanmakenScherm.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2024-12-08T01:14:59.374Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "SpelerAanmakenScherm.xaml.cs",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerAanmakenScherm.xaml.cs",
-              "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\SpelerAanmakenScherm.xaml.cs",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerAanmakenScherm.xaml.cs",
-              "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\SpelerAanmakenScherm.xaml.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAQwCMAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T00:31:03.5Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
               "Title": "SpelerBewerkScherm.xaml.cs",
               "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerBewerkScherm.xaml.cs",
               "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\SpelerBewerkScherm.xaml.cs",
               "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerBewerkScherm.xaml.cs",
               "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\SpelerBewerkScherm.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwBgAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T00:57:10.834Z"
+              "WhenOpened": "2024-12-08T03:46:36.467Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 3,
               "Title": "SpelerBewerkScherm.xaml",
               "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerBewerkScherm.xaml",
               "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\SpelerBewerkScherm.xaml",
               "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerBewerkScherm.xaml",
               "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\SpelerBewerkScherm.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2024-12-08T00:48:02.824Z"
+              "WhenOpened": "2024-12-08T03:46:31.745Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "IGroepInterface.cs",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\Interfaces\\IGroepInterface.cs",
-              "RelativeDocumentMoniker": "VoetbalProject.Domain\\Interfaces\\IGroepInterface.cs",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\Interfaces\\IGroepInterface.cs",
-              "RelativeToolTip": "VoetbalProject.Domain\\Interfaces\\IGroepInterface.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "SpelerScherm.xaml.cs",
+              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml.cs",
+              "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml.cs",
+              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml.cs",
+              "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwB0AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T00:30:24.284Z"
+              "WhenOpened": "2024-12-08T03:46:17.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "GroepRepository.cs",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Persistence\\Repositories\\GroepRepository.cs",
-              "RelativeDocumentMoniker": "VoetbalProject.Persistence\\Repositories\\GroepRepository.cs",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Persistence\\Repositories\\GroepRepository.cs",
-              "RelativeToolTip": "VoetbalProject.Persistence\\Repositories\\GroepRepository.cs",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAYwGQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T00:29:02.963Z"
+              "DocumentIndex": 4,
+              "Title": "SpelerScherm.xaml",
+              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml",
+              "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml",
+              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml",
+              "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\SpelerScherm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-08T03:46:14.213Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "SpelerRepository.cs",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Persistence\\Repositories\\SpelerRepository.cs",
-              "RelativeDocumentMoniker": "VoetbalProject.Persistence\\Repositories\\SpelerRepository.cs",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Persistence\\Repositories\\SpelerRepository.cs",
-              "RelativeToolTip": "VoetbalProject.Persistence\\Repositories\\SpelerRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T00:29:02.16Z"
+              "DocumentIndex": 5,
+              "Title": "HomeScherm.xaml",
+              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\HomeScherm.xaml",
+              "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\HomeScherm.xaml",
+              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\HomeScherm.xaml",
+              "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\HomeScherm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-08T03:43:01.123Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "DomainManager.cs",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\DomainManager.cs",
-              "RelativeDocumentMoniker": "VoetbalProject.Domain\\DomainManager.cs",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\DomainManager.cs",
-              "RelativeToolTip": "VoetbalProject.Domain\\DomainManager.cs",
-              "ViewState": "AgIAAFsAAAAAAAAAAAAcwHgAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T00:10:56.489Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "AanwezigheidRepository.cs",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Persistence\\Repositories\\AanwezigheidRepository.cs",
-              "RelativeDocumentMoniker": "VoetbalProject.Persistence\\Repositories\\AanwezigheidRepository.cs",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Persistence\\Repositories\\AanwezigheidRepository.cs",
-              "RelativeToolTip": "VoetbalProject.Persistence\\Repositories\\AanwezigheidRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T00:34:37.199Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Groep.cs",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\Models\\Groep.cs",
-              "RelativeDocumentMoniker": "VoetbalProject.Domain\\Models\\Groep.cs",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Domain\\Models\\Groep.cs",
-              "RelativeToolTip": "VoetbalProject.Domain\\Models\\Groep.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T00:27:16.598Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 6,
               "Title": "AfwezigheidScherm.xaml",
               "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\AfwezigheidScherm.xaml",
               "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\AfwezigheidScherm.xaml",
               "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\AfwezigheidScherm.xaml",
               "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\AfwezigheidScherm.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2024-12-08T00:23:01.577Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "ThemaSelectieScherm.xaml.cs",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\ThemaSelectieScherm.xaml.cs",
-              "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\ThemaSelectieScherm.xaml.cs",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\ThemaSelectieScherm.xaml.cs",
-              "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\ThemaSelectieScherm.xaml.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T00:22:26.238Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "DatumTrainingScherm.xaml.cs",
-              "DocumentMoniker": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\DatumTrainingScherm.xaml.cs",
-              "RelativeDocumentMoniker": "VoetbalProject.Presentation\\Windows\\DatumTrainingScherm.xaml.cs",
-              "ToolTip": "C:\\non_ondrive_map\\Vakken_sem3\\Projectwerk1\\voetbal_app\\Projectwerk\\Voetbal_3Lagen\\VoetbalProject\\VoetbalProject.Presentation\\Windows\\DatumTrainingScherm.xaml.cs",
-              "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\DatumTrainingScherm.xaml.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAAwCMAAABBAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T00:20:05.937Z"
+              "WhenOpened": "2024-12-08T03:42:53.2Z",
+              "EditorCaption": ""
             }
           ]
         }

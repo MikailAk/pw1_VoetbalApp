@@ -53,14 +53,14 @@ namespace VoetbalProject.Domain
 
         public string Exporteer_NaarTextFile(Groep groep)
         {
-            Dictionary<string, double> aanwezigheidPercentages = new();
+            Dictionary<Speler, double> aanwezigheidPercentages = new();
             List<Speler> spelers = _spelerInterface.GetAllPlayerByGroup(groep);
             foreach (Speler speler in spelers)
             {
                 double percentage = _aanwezigheidInterface.GetPercentageBySpeler(speler);
                 if (percentage != _heeftNooitGetraint)
                 {
-                    aanwezigheidPercentages.Add(speler.VolleNaam, percentage);
+                    aanwezigheidPercentages.Add(speler, percentage);
                 }
             }
 
@@ -71,7 +71,7 @@ namespace VoetbalProject.Domain
 
             foreach (var aanwezigheidLine in aanwezigheidPercentages)
             {
-                string line = $"{aanwezigheidLine.Key};{aanwezigheidLine.Value:F2}";
+                string line = $"{aanwezigheidLine.Key.VolleNaam};{aanwezigheidLine.Value:F2}";
                 lines.Add(line);
             }
 

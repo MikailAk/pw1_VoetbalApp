@@ -25,6 +25,11 @@ namespace VoetbalProject.Domain.Models
             }
             set
             {
+                if (value.Length > 15)
+                {
+                    throw new Exception("Voornaam mag niet langer zijn dan 15 karakters");
+                }
+
                 if (string.IsNullOrWhiteSpace(value))
                 {
                     _voornaam = _standaardVoornaam;

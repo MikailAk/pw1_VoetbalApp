@@ -20,9 +20,15 @@ namespace VoetbalProject.Presentation.Windows
     public partial class AfwezigheidScherm : Window
     {
         public string AfwezigheidReden { get; set; }
-        public AfwezigheidScherm()
+        public AfwezigheidScherm(bool isEditMode)
         {
             InitializeComponent();
+            if (isEditMode) // dit zorgt ervoor dat de aanwezig button er is als we in edit mode zijn
+            {
+                AanwezigTextBlock.Visibility = Visibility.Visible;
+                AanwezigRadioButton.Visibility = Visibility.Visible;
+                OtherTextBox.Height = 45; // textblock beneden verkleinen voor meer plaats
+            }
         }
 
         private void RedenButtonSelected(object sender, RoutedEventArgs e)
