@@ -50,7 +50,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -59,14 +59,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:482719231:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:1456183910:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
             },
             {
               "$type": "Document",
@@ -78,8 +70,7 @@
               "RelativeToolTip": "VoetbalProject.Domain\\Interfaces\\ITrainingInterface.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAMwBAAAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T06:02:31.325Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-08T06:02:31.325Z"
             },
             {
               "$type": "Document",
@@ -91,8 +82,7 @@
               "RelativeToolTip": "VoetbalProject.Persistence\\Repositories\\TrainingRepository.cs",
               "ViewState": "AgIAAAYBAAAAAAAAAAA8wDoBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T06:02:53.522Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-08T06:02:53.522Z"
             },
             {
               "$type": "Document",
@@ -104,8 +94,7 @@
               "RelativeToolTip": "VoetbalProject.Presentation\\Windows\\DatumTrainingScherm.xaml.cs",
               "ViewState": "AgIAABUAAAAAAAAAAAAWwCQAAABQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T05:49:12.898Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-08T05:49:12.898Z"
             },
             {
               "$type": "Document",
@@ -121,10 +110,6 @@
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:1559133272:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
-            },
-            {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "GroepRepository.cs",
@@ -134,8 +119,7 @@
               "RelativeToolTip": "VoetbalProject.Persistence\\Repositories\\GroepRepository.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAADYAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T06:13:54.902Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-08T06:13:54.902Z"
             },
             {
               "$type": "Document",
@@ -147,8 +131,7 @@
               "RelativeToolTip": "VoetbalProject.Domain\\Interfaces\\IGroepInterface.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T06:15:33.116Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-08T06:15:33.116Z"
             },
             {
               "$type": "Document",
@@ -160,8 +143,7 @@
               "RelativeToolTip": "VoetbalProject.Domain\\Models\\Groep.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T06:11:25.182Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-08T06:11:25.182Z"
             },
             {
               "$type": "Document",
@@ -173,8 +155,7 @@
               "RelativeToolTip": "VoetbalProject.Domain\\Models\\GeselecteerdeGroepClass.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-08T06:12:08.789Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-12-08T06:12:08.789Z"
             },
             {
               "$type": "Document",
