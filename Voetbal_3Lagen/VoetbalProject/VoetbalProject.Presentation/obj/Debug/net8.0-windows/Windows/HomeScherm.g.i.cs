@@ -85,7 +85,7 @@ namespace VoetbalProject.Presentation.Windows {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/VoetbalProject.Presentation;component/windows/homescherm.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/VoetbalProject.Presentation;V1.0.0.0;component/windows/homescherm.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\Windows\HomeScherm.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);
