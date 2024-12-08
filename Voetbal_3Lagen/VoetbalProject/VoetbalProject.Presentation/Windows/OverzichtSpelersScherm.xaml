@@ -65,7 +65,7 @@
             <ListBox Name="PlayerList" FontSize="20" Grid.Column="0" Grid.Row="1" Background="Beige" ScrollViewer.HorizontalScrollBarVisibility="Disabled" SelectionChanged="SelectionChangedListBox">
                 <ListBox.ItemTemplate>
                     <DataTemplate>
-                        <TextBlock Text="{Binding Key.VolleNaam}" Margin="5" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="17"/>
+                        <TextBlock Text="{Binding Key.VolleNaam}" Margin="5" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14"/>
                     </DataTemplate>
                 </ListBox.ItemTemplate>
             </ListBox>
@@ -73,7 +73,7 @@
             <ListBox Name="AanwezigheidList" FontSize="20" Grid.Column="1" Grid.Row="1" Background="Beige"  SelectionChanged="AanwezigheidList_SelectionChanged" MouseDoubleClick="AanwezigheidList_MouseDoubleClick">
                 <ListBox.ItemTemplate>
                     <DataTemplate>
-                        <TextBlock Text="{Binding Value}" Margin="3,5,3,5" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="17" />
+                        <TextBlock Text="{Binding Value}" Margin="3,5,3,5" FontFamily="Verdana" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14" />
                     </DataTemplate>
                 </ListBox.ItemTemplate>
             </ListBox>

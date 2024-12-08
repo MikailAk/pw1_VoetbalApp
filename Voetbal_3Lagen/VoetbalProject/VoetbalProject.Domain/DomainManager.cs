@@ -103,11 +103,6 @@ namespace VoetbalProject.Domain
             return _trainingInterface.GetTrainingByDatum(trainingDatum);
         }
 
-        public double GetPercentageBySpeler(Speler speler)
-        {
-            return _aanwezigheidInterface.GetPercentageBySpeler(speler);
-        }
-
         public void UpdateAanwezigheidStatus(Speler speler, string oudeStatus, string nieuweStatus, Training training)
         {
             _aanwezigheidInterface.UpdateAanwezigheidStatus(speler, oudeStatus, nieuweStatus, training);

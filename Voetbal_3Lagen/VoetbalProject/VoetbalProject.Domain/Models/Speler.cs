@@ -10,10 +10,47 @@ namespace VoetbalProject.Domain.Models
     public class Speler
     {
         public long Id { get; set; }
-        private string constante = "gast";
+        private string _standaardVoornaam = "Jan";
+        private string _standaardAchterNaam = "Janssens";
+        private string _voornaam;
+        private string _achternaam;
 
-        public string Voornaam { get; set; }
-        public string Achternaam { get; set; }
+        public string Voornaam
+        {
+            get
+            {
+                return _voornaam;
+            }
+            set
+            {
+                if (string.IsNullOrWhiteSpace(value))
+                {
+                    _voornaam = _standaardVoornaam;
+                }
+                else
+                {
+                    _voornaam = value;
+                }
+            }
+        }
+        public string Achternaam 
+        {
+            get
+            {
+                return _achternaam;
+            }
+            set
+            {
+                if (string.IsNullOrWhiteSpace(value))
+                {
+                    _achternaam = _standaardAchterNaam;
+                }
+                else
+                {
+                    _achternaam = value;
+                }
+            }
+        }
         public string VolleNaam => $"{Voornaam} {Achternaam}";
         public long RugNummer { get; set; }
 

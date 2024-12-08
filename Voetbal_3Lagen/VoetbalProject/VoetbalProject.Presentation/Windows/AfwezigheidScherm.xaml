@@ -42,7 +42,7 @@
                 
                 <TextBlock Grid.Row="4" Margin="0,7,0,10">Overige</TextBlock>
                 <RadioButton  GroupName="1" Grid.Row="4" VerticalAlignment="Center"  Margin="300,0,0,35" Checked="OtherButtonSelected"/>
-                <TextBox Name="OtherTextBox" Grid.Row="5" Height="150" FontSize="20" MaxWidth="320" AcceptsReturn="True" IsEnabled="False"/>
+                <TextBox Name="OtherTextBox" Grid.Row="5" Height="150" FontSize="25" MaxWidth="320" AcceptsReturn="True" IsEnabled="False" MaxLength="15"/>
             </Grid>
 
         </ListBox>

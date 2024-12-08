@@ -58,8 +58,13 @@ namespace VoetbalProject.Presentation.Windows
         {
             if (TrainingInfoList.SelectedItem is Training training && TrainingInfoList.SelectedItem != null)
             {
-                UseDomainManager._manager.DeleteTraining(training);
-                UpdateList();
+                MessageBoxResult result = MessageBox.Show("Weet je zeker dat je deze training wilt verwijderen?", "Verwijderen", MessageBoxButton.YesNo, MessageBoxImage.Question);
+
+                if (result == MessageBoxResult.Yes)
+                {
+                    UseDomainManager._manager.DeleteTraining(training);
+                    UpdateList();
+                }
             }
         }
 

@@ -46,7 +46,7 @@
                 <Image Grid.Row="5" Source="Images/TrainingImage.png" Height="125" />
             </Button >
             <!--Training-->
-            <Button x:Name="TrainingButton" Content="Trainingen" Grid.Row="2" Width="190" Click="NavigateToNextWindow" Tag="DatumTrainingScherm" FontFamily="Verdana" Foreground="White" Background="ForestGreen" Margin="0 0 0 10">
+            <Button x:Name="TrainingButton" Content="Training aanmaken" Grid.Row="2" Width="190" Click="NavigateToNextWindow" Tag="DatumTrainingScherm" FontFamily="Verdana" Foreground="White" Background="ForestGreen" Margin="0 0 0 10">
                 <Button.Resources>
                     <Style TargetType="Border">
                         <Setter Property="CornerRadius" Value="10"/>
@@ -57,7 +57,7 @@
             <Button Grid.Row="3" Click="NavigateToNextWindow" HorizontalAlignment="Center" Background="Beige" BorderThickness="0" Tag="SpelerAanmakenScherm" >
                 <Image Grid.Row="3" Source="Images/AddPlayerImage.png" Height="125" />
             </Button>
-            <Button x:Name="CreateButton" Content="Create speler" Grid.Row="4" Width="190" Click="NavigateToNextWindow" Tag="SpelerAanmakenScherm"  FontFamily="Verdana" Foreground="White" Background="ForestGreen" Margin="0 0 0 10">
+            <Button x:Name="CreateButton" Content="Speler aanmaken" Grid.Row="4" Width="190" Click="NavigateToNextWindow" Tag="SpelerAanmakenScherm"  FontFamily="Verdana" Foreground="White" Background="ForestGreen" Margin="0 0 0 10">
                 <Button.Resources>
                     <Style TargetType="Border">
                         <Setter Property="CornerRadius" Value="10"/>

@@ -44,7 +44,6 @@ namespace VoetbalProject.Presentation.Windows
                 {
                     UpdateList();
                     this.Show();
-                    MessageBox.Show("Speler aanpassen succesvol!");
                 } else
                 {
                     this.Show();

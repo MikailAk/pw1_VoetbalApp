@@ -30,7 +30,7 @@ namespace VoetbalProject.Presentation.Windows
             string ingegevenAchternaam = IngegevenAchternaam.Text;
             int ingegevenRugnummer;
 
-            if (!string.IsNullOrWhiteSpace(ingegevenVoornaam) && int.TryParse(IngegevenRugnummer.Text, out ingegevenRugnummer))
+            if (int.TryParse(IngegevenRugnummer.Text, out ingegevenRugnummer))
             {
                 Speler nieuweSpeler = new Speler(-1, ingegevenVoornaam, ingegevenAchternaam, ingegevenRugnummer);
                 UseDomainManager._manager.AddSpeler(nieuweSpeler);
@@ -39,7 +39,7 @@ namespace VoetbalProject.Presentation.Windows
             }
             else
             {
-                MessageBox.Show("Speler was niet aangemaakt wegens verkeerde data.", "Input Error", MessageBoxButton.OK, MessageBoxImage.Warning);
+                MessageBox.Show("Het rugnummer is niet geldig. Voer een geldig nummer in.", "Fout", MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }
     }
