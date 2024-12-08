@@ -159,6 +159,43 @@ namespace VoetbalProject.Persistence.Repositories
             }
         }
 
+        public Speler GetSpelerById(long spelerId)
+        {
+            Speler speler = null;
 
+            try
+            {
+                using (SQLiteConnection connection = new SQLiteConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    string query = $@"SELECT Id, Voornaam, Achternaam, RugNummer FROM {_tableName} WHERE Id = @SpelerId AND IsDeleted = 0;";
+
+                    using (SQLiteCommand command = new SQLiteCommand(query, connection))
+                    {
+                        command.Parameters.AddWithValue("@SpelerId", spelerId);
+
+                        using (SQLiteDataReader reader = command.ExecuteReader())
+                        {
+                            if (reader.HasRows && reader.Read())
+                            {
+                                long id = (long)reader["Id"];
+                                string voornaam = (string)reader["Voornaam"];
+                                string achternaam = (string)reader["Achternaam"];
+                                long rugNummer = (long)reader["RugNummer"];
+
+                                speler = new Speler(id, voornaam, achternaam, rugNummer);
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Fout bij het ophalen van de speler: {ex.Message}");
+            }
+
+            return speler;
+        }
     }
 }

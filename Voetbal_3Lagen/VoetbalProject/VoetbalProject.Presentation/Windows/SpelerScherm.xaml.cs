@@ -36,20 +36,23 @@ namespace VoetbalProject.Presentation.Windows
 
         private void BewerkButtonClicked(object sender, RoutedEventArgs e)
         {
-            if (PlayerList.SelectedItem is Speler speler && PlayerList.SelectedItem != null)
+            if (PlayerList.SelectedItem is Speler speler)
             {
+                speler = UseDomainManager._manager.GetSpelerById(speler.Id); // Haal de nieuwste versie van de speler op
                 bool? isGelukt = SchermManager.GoToSpelerBewerkenScherm(this, speler);
 
-                if (isGelukt.Value) //value moet hier door de "?"
+                if (isGelukt.GetValueOrDefault(false))
                 {
-                    UpdateList();
+                    UpdateList(); // Lijst opnieuw updaten na succesvolle bewerking
                     this.Show();
-                } else
+                }
+                else
                 {
                     this.Show();
                 }
             }
         }
+
 
         private void VerwijderButton_Click(object sender, RoutedEventArgs e)
         {
@@ -87,9 +90,6 @@ namespace VoetbalProject.Presentation.Windows
             RugNummerList.ItemsSource = updatedAanwezigheidSpelers;
             AanwezigheidsProcentList.ItemsSource = updatedAanwezigheidSpelers;
         }
-
-
-
 
         // Synchroniseer scrollen bij ScrollChanged
         private void ScrollViewer_ScrollChanged(object sender, ScrollChangedEventArgs e)

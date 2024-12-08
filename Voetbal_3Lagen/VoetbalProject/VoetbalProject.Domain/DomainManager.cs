@@ -120,5 +120,9 @@ namespace VoetbalProject.Domain
         {
             return _groepInterface.GetGroupSpelerCount(groep);
         }
+        public Speler GetSpelerById(long spelerId)
+        {
+            return _spelerInterface.GetSpelerById(spelerId);
+        }
     }
 }

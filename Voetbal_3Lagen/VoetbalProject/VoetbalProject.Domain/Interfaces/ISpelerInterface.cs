@@ -14,5 +14,6 @@ namespace VoetbalProject.Domain.Interfaces
         List<Speler> GetAllPlayerByGroup(Groep group);
 
         void DeleteSpeler(long spelerId);
+        Speler GetSpelerById(long spelerId);
     }
 }
